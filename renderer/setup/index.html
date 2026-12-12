@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gazi Menü Kurulum</title>
+  <link rel="stylesheet" href="setup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="../assets/favicon.ico" alt="" class="logo" />
+      <h1>Gazi Menü</h1>
+      <p class="sub">Mağaza kurulum sihirbazı</p>
+    </header>
+
+    <main id="panel-setup">
+      <label>
+        <span>Panel adresi</span>
+        <input id="panelUrl" type="text" inputmode="url" autocomplete="url" placeholder="https://gazimenu.com.tr" value="https://gazimenu.com.tr" />
+      </label>
+
+      <section class="auth-section">
+        <p class="section-title">Giriş yöntemi</p>
+        <p class="section-hint">Kullanıcı + şifre <strong>veya</strong> Panel &gt; Ayarlar &gt; Güvenlik API anahtarı.</p>
+        <label class="radio-row">
+          <input type="radio" name="authMode" value="password" checked />
+          <span>Kullanıcı adı ve şifre</span>
+        </label>
+        <label class="radio-row">
+          <input type="radio" name="authMode" value="api_key" />
+          <span>Sadece API anahtarı yapıştır</span>
+        </label>
+        <label class="radio-row">
+          <input type="radio" name="authMode" value="sms" />
+          <span>SMS doğrulama kodu</span>
+        </label>
+      </section>
+
+      <section class="auth-section" id="deviceRoleSection">
+        <p class="section-title">Bu PC’nin görevi</p>
+        <p class="section-hint">Mekânda birden fazla Gazi Menü cihazı olabilir. Telefonlara kurulan garson uygulaması sayılmaz.</p>
+        <label class="radio-row">
+          <input type="radio" name="deviceRole" value="kasa" checked />
+          <span>Kasa / admin cihaz — ana kasa, LAN hub ve yazar kasa bu PC’de çalışabilir</span>
+        </label>
+        <label class="radio-row">
+          <input type="radio" name="deviceRole" value="garson" />
+          <span>Garson kiosk — sipariş istasyonu (LAN hub bu PC’de kapalı kalır)</span>
+        </label>
+        <p id="deviceRoleHint" class="section-hint">Kasa / admin cihaz: LAN hub ve yazar kasa ajanı bu PC’de çalışabilir.</p>
+        <label>
+          <span>Cihaz adı (isteğe bağlı)</span>
+          <input id="deviceLabel" type="text" placeholder="Örn. Garson kiosk 1" />
+        </label>
+        <p class="section-title" style="margin-top:8px">Mekândaki cihaz sayıları</p>
+        <p class="section-hint">Yalnızca bu uygulamanın kurulacağı bilgisayarlar. Garson telefon APK’sı dahil değil.</p>
+        <div class="count-grid">
+          <label>
+            <span>Kasa / admin</span>
+            <input id="venueKasaCount" type="number" min="1" max="20" value="1" />
+          </label>
+          <label>
+            <span>Garson kiosk</span>
+            <input id="venueGarsonCount" type="number" min="0" max="50" value="0" />
+          </label>
+        </div>
+      </section>
+
+      <div id="block-password">
+        <label>
+          <span>Panel kullanıcı adı</span>
+          <input id="username" type="text" autocomplete="username" />
+        </label>
+        <label>
+          <span>Panel şifre</span>
+          <input id="password" type="password" autocomplete="current-password" />
+        </label>
+        <label>
+          <span>SMS kodu (2FA açıksa, isteğe bağlı)</span>
+          <input id="smsCodeInline" type="text" inputmode="numeric" maxlength="6" placeholder="6 haneli kod" />
+        </label>
+      </div>
+
+      <div id="block-apikey" hidden>
+        <label>
+          <span>API anahtarı</span>
+          <input id="apiKey" type="text" autocomplete="off" placeholder="Panel > Ayarlar > Güvenlik" />
+        </label>
+        <p class="section-hint">Sadece anahtarı yapıştırın — kullanıcı/şifre gerekmez.</p>
+      </div>
+
+      <div id="block-sms" hidden>
+        <label>
+          <span>Panel kullanıcı adı (admin/sahip)</span>
+          <input id="smsUsername" type="text" autocomplete="username" />
+        </label>
+        <div class="sms-row">
+          <button type="button" id="btnSmsSend" class="btn-secondary">SMS kodu gönder</button>
+          <span id="smsStatus" class="sms-status"></span>
+        </div>
+        <label>
+          <span>Doğrulama kodu</span>
+          <input id="smsCode" type="text" inputmode="numeric" maxlength="6" placeholder="6 haneli kod" />
+        </label>
+      </div>
+
+      <section id="secondaryDisplaySection" class="display-section" hidden>
+        <p class="section-title">2. monitör algılandı</p>
+        <p class="section-hint">İkinci ekranda ne gösterilsin?</p>
+        <label class="radio-row">
+          <input type="radio" name="secondaryDisplay" value="ekran2" checked />
+          <span>Müşteri ekranı (ekran2)</span>
+        </label>
+        <label class="radio-row">
+          <input type="radio" name="secondaryDisplay" value="boarding" />
+          <span>TV board (boarding)</span>
+        </label>
+        <label class="radio-row">
+          <input type="radio" name="secondaryDisplay" value="none" />
+          <span>Şimdilik kullanma</span>
+        </label>
+      </section>
+
+      <button id="btnStart" type="button">Kurulumu başlat</button>
+      <p class="hint">Yapılandırma Windows kullanıcı profilinizde güvenli klasörde saklanır.</p>
+    </main>
+
+    <section id="panel-progress" hidden>
+      <div class="progress-bar"><div id="progressFill"></div></div>
+      <p id="progressText">Hazırlanıyor...</p>
+      <ul id="logList"></ul>
+    </section>
+
+    <section id="panel-done" hidden>
+      <p class="ok">Kurulum tamamlandı.</p>
+      <p id="doneDetail">Yazıcı ve Chrome ekranları başlatılıyor...</p>
+    </section>
+  </div>
+  <script src="setup.js"></script>
+</body>
+</html>

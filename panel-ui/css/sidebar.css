@@ -1,0 +1,314 @@
+/* kiosk live-flow sidebar */
+.ks-sidebar {
+        --ks-border: #e8ecf1;
+        --ks-muted: #64748b;
+        --ks-bg: #fff;
+    }
+    .ks-sidebar-inner {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        min-height: 0;
+        flex: 1;
+    }
+    .ks-slider-wrap {
+        margin-bottom: 1rem;
+        padding: 0 0.125rem;
+        flex-shrink: 0;
+    }
+    .ks-section {
+        flex-shrink: 0;
+    }
+    .ks-section + .ks-section {
+        margin-top: 1.25rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--ks-border);
+    }
+    .ks-section-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+        margin-bottom: 0.65rem;
+        padding: 0 0.125rem;
+    }
+    .ks-section-title {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #475569;
+    }
+    .ks-section-title-dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 999px;
+        background: #3b82f6;
+        flex-shrink: 0;
+    }
+    .ks-section-title-dot.is-live {
+        animation: ks-pulse 2s ease-in-out infinite;
+    }
+    @keyframes ks-pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.55; transform: scale(0.92); }
+    }
+    .ks-badge-new {
+        font-size: 9px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #fff;
+        background: #ef4444;
+        padding: 0.2rem 0.5rem;
+        border-radius: 999px;
+        line-height: 1.2;
+    }
+    .ks-badge-new.hidden { display: none !important; }
+    .ks-scroll {
+        overflow-y: auto;
+        flex: 1;
+        min-height: 0;
+        padding-right: 2px;
+        padding-bottom: 0.5rem;
+    }
+    .ks-stack {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+    }
+    .ks-flow-item {
+        display: flex;
+        align-items: center;
+        gap: 0.65rem;
+        padding: 0.65rem 0.7rem;
+        border-radius: 0.75rem;
+        background: var(--ks-bg);
+        border: 1px solid var(--ks-border);
+        cursor: pointer;
+        text-align: left;
+        transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .ks-flow-item:hover {
+        background: #f8fafc;
+        border-color: #dbeafe;
+    }
+    .ks-flow-item:active { transform: scale(0.99); }
+    .ks-flow-item.hidden { display: none !important; }
+    .ks-flow-icon {
+        width: 2rem;
+        height: 2rem;
+        border-radius: 0.55rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.8rem;
+        flex-shrink: 0;
+    }
+    .ks-flow-icon--blue { background: #eff6ff; color: #2563eb; }
+    .ks-flow-icon--purple { background: #f5f3ff; color: #7c3aed; }
+    .ks-flow-icon--rose { background: #fff1f2; color: #e11d48; }
+    .ks-flow-icon--emerald { background: #ecfdf5; color: #059669; }
+    .ks-flow-icon--indigo { background: #eef2ff; color: #4f46e5; }
+    .ks-flow-icon--amber { background: #fefce8; color: #ca8a04; }
+    .ks-flow-icon--solid-rose { background: #f43f5e; color: #fff; }
+    .ks-flow-icon--solid-emerald { background: #10b981; color: #fff; }
+    .ks-flow-icon--solid-indigo { background: #6366f1; color: #fff; }
+    .ks-flow-body { flex: 1; min-width: 0; }
+    .ks-flow-title {
+        font-size: 12px;
+        font-weight: 700;
+        color: #0f172a;
+        line-height: 1.25;
+    }
+    .ks-flow-meta {
+        font-size: 11px;
+        color: var(--ks-muted);
+        margin-top: 1px;
+        line-height: 1.35;
+    }
+    .ks-flow-meta strong { font-weight: 700; color: inherit; }
+    .ks-flow-chevron {
+        font-size: 9px;
+        color: #cbd5e1;
+        flex-shrink: 0;
+    }
+    .ks-flow-item--urgent {
+        border-color: #fecdd3;
+        background: #fffafb;
+    }
+    .ks-flow-block {
+        padding: 0.65rem 0.7rem;
+        border-radius: 0.75rem;
+        background: var(--ks-bg);
+        border: 1px solid var(--ks-border);
+    }
+    .ks-flow-block.hidden { display: none !important; }
+    .ks-stok-list {
+        margin-top: 0.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+    }
+    .ks-stok-row {
+        font-size: 10px;
+        font-weight: 600;
+        color: #92400e;
+        background: #fffbeb;
+        border: 1px solid #fde68a;
+        border-radius: 0.5rem;
+        padding: 0.35rem 0.45rem;
+        display: flex;
+        align-items: center;
+        gap: 0.35rem;
+    }
+    .ks-empty {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.65rem;
+        padding: 0.75rem 0.7rem;
+        border-radius: 0.75rem;
+        background: #f8fafc;
+        border: 1px solid #eef2f6;
+        text-align: left;
+    }
+    .ks-empty.hidden { display: none !important; }
+    .ks-empty-icon {
+        width: 1.75rem;
+        height: 1.75rem;
+        border-radius: 0.5rem;
+        background: #ecfdf5;
+        color: #10b981;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.7rem;
+        flex-shrink: 0;
+        margin-top: 1px;
+    }
+    .ks-empty-title {
+        font-size: 12px;
+        font-weight: 700;
+        color: #334155;
+        line-height: 1.3;
+    }
+    .ks-empty-sub {
+        font-size: 11px;
+        color: #94a3b8;
+        margin-top: 2px;
+        line-height: 1.35;
+    }
+    .ks-link-muted {
+        font-size: 9px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #94a3b8;
+        text-decoration: none;
+        transition: color 0.15s ease;
+    }
+    .ks-link-muted:hover { color: #6366f1; }
+    .ks-link-action {
+        font-size: 9px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #4f46e5;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 0.15rem 0.35rem;
+        border-radius: 0.35rem;
+    }
+    .ks-link-action:hover { background: #eef2ff; }
+    .ks-duyuru-card {
+        padding: 0.7rem 0.75rem;
+        border-radius: 0.75rem;
+        background: #fff;
+        border: 1px solid var(--ks-border);
+    }
+    .ks-duyuru-card:hover { border-color: #c7d2fe; }
+    .ks-duyuru-head {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-bottom: 0.45rem;
+    }
+    .ks-duyuru-icon {
+        width: 1.65rem;
+        height: 1.65rem;
+        border-radius: 0.45rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.65rem;
+        flex-shrink: 0;
+    }
+    .ks-duyuru-title {
+        font-size: 12px;
+        font-weight: 700;
+        color: #0f172a;
+        line-height: 1.25;
+    }
+    .ks-duyuru-date {
+        font-size: 9px;
+        font-weight: 600;
+        color: #94a3b8;
+        margin-top: 1px;
+    }
+    .ks-duyuru-body {
+        font-size: 11px;
+        color: #64748b;
+        line-height: 1.45;
+    }
+    .ks-duyuru-empty {
+        padding: 0.75rem;
+        border-radius: 0.75rem;
+        border: 1px dashed #e2e8f0;
+        background: #fafbfc;
+        text-align: left;
+    }
+    .ks-duyuru-empty p {
+        font-size: 11px;
+        font-weight: 600;
+        color: #64748b;
+        margin: 0;
+    }
+    .ks-duyuru-empty a {
+        display: inline-block;
+        margin-top: 0.35rem;
+        font-size: 10px;
+        font-weight: 700;
+        color: #4f46e5;
+        text-decoration: none;
+    }
+    .ks-sidebar-foot {
+        padding-top: 0.85rem;
+        margin-top: auto;
+        flex-shrink: 0;
+        border-top: 1px solid var(--ks-border);
+    }
+    .ks-support-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #64748b;
+        text-decoration: none;
+        padding: 0.35rem 0.125rem;
+        transition: color 0.15s ease;
+    }
+    .ks-support-link:hover { color: #334155; }
+    .ks-support-link i { font-size: 0.75rem; opacity: 0.75; }
+
+    @media (max-width: 1024px) {
+        .ks-sidebar {
+            max-height: none;
+        }
+    }

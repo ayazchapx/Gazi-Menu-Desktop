@@ -1,0 +1,442 @@
+/* kiosk-pro-destek-styles.php */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-destek-body {
+    --pro-ds-accent: #1976d2;
+    --pro-ds-accent-deep: #0d47a1;
+    --pro-ds-bg: #f4f6fc;
+    font-family: 'Poppins', system-ui, sans-serif !important;
+    background-color: #0a1f3f !important;
+    background-image:
+        repeating-linear-gradient(-28deg, transparent 0, transparent 18px, rgba(255,255,255,0.025) 18px, rgba(255,255,255,0.025) 19px),
+        radial-gradient(circle at 1px 1px, rgba(255,255,255,0.055) 1px, transparent 0),
+        radial-gradient(ellipse 70% 55% at 12% 18%, rgba(56,140,230,0.4) 0%, transparent 58%),
+        radial-gradient(ellipse 55% 45% at 88% 12%, rgba(25,118,210,0.32) 0%, transparent 55%),
+        linear-gradient(152deg, #1a5bb8 0%, #13407f 28%, #0c2a52 62%, #071428 100%) !important;
+    background-size: auto, 28px 28px, auto, auto, auto !important;
+    background-attachment: fixed !important;
+    color: #fff !important;
+    height: 100vh !important;
+    overflow: hidden !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-destek-body .kiosk-topbar {
+    display: none !important;
+}
+
+body.gm-pro-destek-body #app,
+body.gm-pro-destek-body .gm-app {
+    display: flex !important;
+    flex-direction: column !important;
+    height: 100vh !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    background: transparent !important;
+}
+
+.gm-pro-destek {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    height: 100%;
+    min-height: 0;
+    width: 100%;
+    overflow: hidden;
+    color: #fff;
+}
+
+.gm-pro-destek .gm-pro-ay-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 28px;
+    height: 78px;
+    flex-shrink: 0;
+    gap: 1rem;
+}
+.gm-pro-destek .gm-pro-ay-header-left {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-width: 0;
+}
+.gm-pro-destek .gm-pro-ay-back {
+    color: #fff;
+    font-size: 22px;
+    text-decoration: none;
+    transition: transform 0.25s ease;
+    line-height: 1;
+}
+.gm-pro-destek .gm-pro-ay-back:hover { transform: scale(1.08) translateX(-3px); color: #fff; }
+.gm-pro-destek .gm-pro-ay-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    min-width: 0;
+}
+.gm-pro-destek .gm-pro-ay-logo img { display: none !important; }
+.gm-pro-destek .gm-pro-ay-logo img.gm-brand-logo { display: block !important; }
+.gm-pro-destek .gm-pro-ay-brand {
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: #fff;
+    line-height: 1;
+}
+.gm-pro-destek .gm-pro-ay-brand span { color: #93c5fd; font-weight: 800; }
+.gm-pro-destek .gm-pro-ay-logo .pos {
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1.15rem;
+    opacity: 0.92;
+}
+.gm-pro-destek .gm-pro-ay-logo .subtitle {
+    font-size: 0.75rem;
+    font-weight: 500;
+    margin-left: 0.45rem;
+    opacity: 0.75;
+    border-left: 1px solid rgba(255,255,255,0.28);
+    padding-left: 0.85rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.gm-pro-destek .gm-pro-ay-header-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-shrink: 0;
+}
+.gm-pro-destek .gm-pro-ay-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+.gm-pro-destek .gm-pro-ay-status i {
+    font-size: 15px;
+    color: #10b981;
+    text-shadow: 0 0 8px rgba(16,185,129,0.6);
+}
+.gm-pro-destek .gm-pro-ay-status small {
+    font-size: 9px;
+    color: rgba(255,255,255,0.7);
+    display: block;
+}
+.gm-pro-destek .gm-pro-ay-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.2;
+    border-left: 1px solid rgba(255,255,255,0.2);
+    padding-left: 18px;
+    background: none;
+    border-top: 0;
+    border-right: 0;
+    border-bottom: 0;
+    color: #fff;
+    cursor: pointer;
+}
+.gm-pro-destek .gm-pro-ay-user small {
+    font-size: 10px;
+    color: rgba(255,255,255,0.7);
+    display: block;
+}
+.gm-pro-destek .gm-pro-ay-time {
+    font-size: 16px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Açık içerik kabuğu */
+.gm-pro-destek .destek-shell {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+    max-height: none !important;
+    margin: 0 14px 14px !important;
+    padding: 18px 20px !important;
+    background: var(--pro-ds-bg) !important;
+    border-radius: 18px !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    box-shadow: 0 18px 48px rgba(7, 20, 40, 0.35) !important;
+    color: #334155 !important;
+    overflow: hidden !important;
+}
+
+body.gm-pro-destek-body .destek-shell h1 {
+    color: #0f172a !important;
+}
+body.gm-pro-destek-body .destek-shell h1 .text-indigo-600 {
+    color: var(--pro-ds-accent) !important;
+}
+body.gm-pro-destek-body .destek-shell .text-slate-500,
+body.gm-pro-destek-body .destek-shell .text-slate-400 {
+    color: #64748b !important;
+}
+body.gm-pro-destek-body .destek-shell .text-indigo-600,
+body.gm-pro-destek-body .destek-shell .text-indigo-500 {
+    color: var(--pro-ds-accent) !important;
+}
+
+body.gm-pro-destek-body .destek-shell .bg-white {
+    background: #fff !important;
+    border-color: #e2e8f0 !important;
+}
+body.gm-pro-destek-body .destek-shell button.bg-slate-900 {
+    background: linear-gradient(145deg, #0d47a1 0%, #0a1f3f 100%) !important;
+    box-shadow: 0 10px 22px rgba(13, 71, 161, 0.28) !important;
+}
+body.gm-pro-destek-body .destek-shell button.bg-slate-900:hover,
+body.gm-pro-destek-body .destek-shell button.hover\:bg-indigo-600:hover {
+    background: var(--pro-ds-accent) !important;
+}
+body.gm-pro-destek-body .destek-shell button.bg-indigo-600,
+body.gm-pro-destek-body .destek-shell #chatSendBtn {
+    background: var(--pro-ds-accent) !important;
+    box-shadow: 0 8px 18px rgba(25, 118, 210, 0.22) !important;
+}
+body.gm-pro-destek-body .destek-shell button.bg-indigo-600:hover,
+body.gm-pro-destek-body .destek-shell #chatSendBtn:hover {
+    background: var(--pro-ds-accent-deep) !important;
+}
+
+body.gm-pro-destek-body .destek-layout {
+    min-height: 0 !important;
+    height: 100%;
+}
+body.gm-pro-destek-body .destek-list-col,
+body.gm-pro-destek-body .destek-chat-col {
+    border-radius: 16px !important;
+    border-color: #e2e8f0 !important;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05) !important;
+    max-height: none !important;
+}
+
+body.gm-pro-destek-body .ticket-item.active {
+    background: #eff6ff !important;
+    border-color: #93c5fd !important;
+}
+body.gm-pro-destek-body .ticket-item.active.border-indigo-500,
+body.gm-pro-destek-body a.ticket-item.border-indigo-500 {
+    border-left-color: var(--pro-ds-accent) !important;
+}
+body.gm-pro-destek-body .ticket-item:hover {
+    background: #f8fafc !important;
+}
+
+body.gm-pro-destek-body .destek-chat-messages {
+    background: linear-gradient(180deg, #eef4fb 0%, #f8fafc 100%) !important;
+}
+body.gm-pro-destek-body .msg-bubble.isletme {
+    background: var(--pro-ds-accent) !important;
+    box-shadow: 0 6px 16px rgba(25, 118, 210, 0.22);
+}
+body.gm-pro-destek-body .msg-bubble.admin {
+    border-color: #dbeafe !important;
+}
+body.gm-pro-destek-body #chatInput:focus {
+    border-color: var(--pro-ds-accent) !important;
+    box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.15) !important;
+}
+body.gm-pro-destek-body .gm-destek-attach-btn:hover {
+    background: #eff6ff !important;
+    color: var(--pro-ds-accent) !important;
+    border-color: #93c5fd !important;
+}
+body.gm-pro-destek-body .gm-destek-ek-doc i {
+    color: var(--pro-ds-accent) !important;
+}
+
+/* Modal */
+body.gm-pro-destek-body #modal_talep .bg-indigo-600 {
+    background: linear-gradient(135deg, #1976d2 0%, #0d47a1 100%) !important;
+}
+body.gm-pro-destek-body #modal_talep .text-indigo-200 {
+    color: #bfdbfe !important;
+}
+body.gm-pro-destek-body #modal_talep button.bg-indigo-600 {
+    background: var(--pro-ds-accent) !important;
+}
+body.gm-pro-destek-body #modal_talep button.bg-indigo-600:hover,
+body.gm-pro-destek-body #modal_talep button.hover\:bg-indigo-700:hover {
+    background: var(--pro-ds-accent-deep) !important;
+}
+body.gm-pro-destek-body #modal_talep input:focus,
+body.gm-pro-destek-body #modal_talep textarea:focus,
+body.gm-pro-destek-body #modal_talep select:focus {
+    border-color: var(--pro-ds-accent) !important;
+    box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.12) !important;
+}
+
+@media (max-width: 960px) {
+    .gm-pro-destek .destek-shell {
+        margin: 0 8px 8px !important;
+        padding: 12px !important;
+        border-radius: 14px !important;
+    }
+    .gm-pro-destek .gm-pro-ay-logo .subtitle {
+        display: none;
+    }
+    .gm-pro-destek .gm-pro-ay-status {
+        display: none;
+    }
+}
+
+.gm-ds-link {
+  color: rgba(255,255,255,0.9);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 12px;
+}
+.gm-ds-layout {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(240px, 320px) minmax(0, 1fr);
+  gap: 12px;
+  margin: 0 16px 16px;
+}
+@media (max-width: 860px) {
+  .gm-ds-layout { grid-template-columns: 1fr; }
+}
+.gm-ds-side, .gm-ds-chat {
+  background: #f4f6fc;
+  border-radius: 16px;
+  color: #0f172a;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+.gm-ds-side-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 14px 8px;
+}
+.gm-ds-side-head h2 {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #0d47a1;
+}
+.gm-ds-btn {
+  border: 0;
+  border-radius: 10px;
+  background: #1976d2;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+.gm-ds-list {
+  flex: 1;
+  overflow: auto;
+  padding: 8px;
+}
+.gm-ds-item {
+  width: 100%;
+  text-align: left;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.gm-ds-item.is-on {
+  border-color: #93c5fd;
+  background: #eff6ff;
+}
+.gm-ds-item strong { font-size: 13px; color: #0f172a; }
+.gm-ds-item span { font-size: 11px; color: #64748b; }
+.gm-ds-item small {
+  font-size: 11px;
+  color: #94a3b8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.gm-ds-chat-head {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e2e8f0;
+  font-weight: 700;
+  font-size: 14px;
+  background: #fff;
+}
+.gm-ds-msgs {
+  flex: 1;
+  overflow: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.gm-ds-bubble {
+  max-width: 78%;
+  align-self: flex-start;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px 14px 14px 4px;
+  padding: 10px 12px;
+}
+.gm-ds-bubble.is-mine {
+  align-self: flex-end;
+  background: #1976d2;
+  border-color: #1976d2;
+  color: #fff;
+  border-radius: 14px 14px 4px 14px;
+}
+.gm-ds-bubble small {
+  display: block;
+  margin-top: 4px;
+  opacity: 0.7;
+  font-size: 10px;
+}
+.gm-ds-form {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid #e2e8f0;
+  background: #fff;
+}
+.gm-ds-form[hidden] { display: none !important; }
+.gm-ds-form input {
+  flex: 1;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 11px 12px;
+  font: inherit;
+}
+.gm-ds-form button {
+  border: 0;
+  width: 44px;
+  border-radius: 12px;
+  background: #1976d2;
+  color: #fff;
+  cursor: pointer;
+}
+.gm-ds-empty {
+  color: #64748b;
+  font-size: 13px;
+  padding: 18px;
+  text-align: center;
+}

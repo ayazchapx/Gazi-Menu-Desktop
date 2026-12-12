@@ -1,0 +1,135 @@
+{
+  "name": "gazimenu",
+  "productName": "Gazi Menü",
+  "version": "2026.9.3",
+  "description": "Gazi Menü mağaza masaüstü — otomatik güncelleme (UI hot-update + Setup), Pro local SPA, panel API",
+  "main": "dist/main/app.js",
+  "author": "Gazi Menü",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "build:bundle": "node scripts/build.mjs",
+    "sync:php-mirrors": "node scripts/sync-php-mirrors.mjs",
+    "build:favicon": "node scripts/create-favicon.mjs",
+    "build:kiosk-identity": "node scripts/build-kiosk-identity.cjs",
+    "start": "node scripts/ensure-beko-wire-driver.cjs && npm run build:bundle && electron .",
+    "pack": "node scripts/ensure-beko-wire-driver.cjs && npm run build:bundle && npm run build:kiosk-identity && electron-builder --dir",
+    "dist": "node scripts/ensure-beko-wire-driver.cjs && npm run build:bundle && npm run build:kiosk-identity && electron-builder --win nsis",
+    "dist:setup": "npm run dist",
+    "dist:nsis": "node scripts/ensure-beko-wire-driver.cjs && npm run build:bundle && npm run build:kiosk-identity && electron-builder --win nsis",
+    "dist:portable": "node scripts/ensure-beko-wire-driver.cjs && npm run build:bundle && electron-builder --win portable",
+    "dist:all": "node scripts/ensure-beko-wire-driver.cjs && npm run build:bundle && npm run build:kiosk-identity && electron-builder --win nsis portable",
+    "publish:ui": "node scripts/publish-ui-update-win.cjs",
+    "publish:desktop": "node scripts/upload-desktop-setup2.cjs",
+    "publish:mobil": "node scripts/publish-mobil-apk-win.cjs",
+    "publish:check": "node scripts/check-update-endpoints.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "iconv-lite": "^0.6.3",
+    "js-yaml": "^4.3.2",
+    "pdf-to-printer": "^5.6.0",
+    "uuid": "^11.1.0",
+    "ws": "^8.18.2"
+  },
+  "devDependencies": {
+    "electron": "^35.1.5",
+    "electron-builder": "^25.1.8",
+    "esbuild": "^0.25.4",
+    "rcedit": "^5.0.2",
+    "sharp": "^0.34.5",
+    "to-ico": "^1.1.5"
+  },
+  "build": {
+    "appId": "com.gazimenu.desktop",
+    "productName": "Gazi Menü",
+    "icon": "assets/favicon.ico",
+    "afterPack": "scripts/after-pack.cjs",
+    "copyright": "Copyright © Gazi Menü",
+    "asar": true,
+    "asarUnpack": [
+      "assets/favicon.ico",
+      "assets/favicon.png",
+      "assets/favicon-32.png",
+      "assets/icon.ico"
+    ],
+    "compression": "maximum",
+    "directories": {
+      "output": "release",
+      "buildResources": "assets"
+    },
+    "files": [
+      "dist/**/*",
+      "renderer/**/*",
+      "panel-ui/**/*",
+      "assets/**/*",
+      "config.sample.yaml",
+      "setup/panel-base.url",
+      "package.json"
+    ],
+    "extraFiles": [
+      {
+        "from": "assets/kiosk-identity",
+        "to": "kiosk-identity",
+        "filter": [
+          "**/*",
+          "!certs/**",
+          "!out/**",
+          "!AppxManifest.xml.template"
+        ]
+      }
+    ],
+    "extraResources": [
+      {
+        "from": "dist/beko-wire-hub",
+        "to": "beko-wire-hub"
+      },
+      {
+        "from": "tools/sumatra",
+        "to": "sumatra"
+      }
+    ],
+    "extraMetadata": {
+      "name": "gazimenu",
+      "productName": "Gazi Menü"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/favicon.ico",
+      "executableName": "GaziMenu",
+      "artifactName": "GaziMenu-Setup-${version}.${ext}",
+      "legalTrademarks": "Gazi Menü",
+      "signAndEditExecutable": true,
+      "signingHashAlgorithms": [
+        "sha256"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": true,
+      "allowToChangeInstallationDirectory": true,
+      "allowElevation": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Gazi Menü",
+      "deleteAppDataOnUninstall": false,
+      "installerIcon": "assets/favicon.ico",
+      "uninstallerIcon": "assets/favicon.ico",
+      "artifactName": "GaziMenu-Setup-${version}.${ext}",
+      "include": "assets/installer.nsh"
+    },
+    "portable": {
+      "artifactName": "GaziMenu-${version}-portable.${ext}"
+    }
+  }
+}

@@ -1,0 +1,950 @@
+{
+  "summary": {
+    "ok": 0,
+    "issue": 75,
+    "pages": 75
+  },
+  "results": [
+    {
+      "label": "giriş 1440",
+      "url": "https://gazimenu.com.tr/panel/giris",
+      "title": "Kurumsal Giriş | GaziMenu",
+      "h1": "QR kod ile giriş",
+      "status": 200,
+      "issues": [
+        "giriş sayfasına düştü",
+        "düşük kontrast: GAZİMENU | POS"
+      ],
+      "shot": "tests/_out/web-live/00-giri_1440.png",
+      "textSnippet": "GAZİ MENÜ UYGULAMASI QR kod ile giriş Telefondaki Gazi Menü uygulamasından QR Okut’a girin ve bu kodu tarayın. Şifre yazmadan panele bağlanırsınız. Gazi Menü uygulamasından okutun Kodu yenile Şifre ile giriş sağdaki form"
+    },
+    {
+      "label": "giriş sonrası",
+      "url": "https://gazimenu.com.tr/panel/index.php",
+      "title": "Dashboard | GaziMenu",
+      "h1": "Gazi",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/01-giri_sonras.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Ayarlar fatura",
+      "url": "https://gazimenu.com.tr/panel/ayarlar?sekme=fatura",
+      "title": "İşletme Ayarları | GaziMenu",
+      "h1": "Fatura",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/02-Ayarlar_fatura.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Ayarlar genel",
+      "url": "https://gazimenu.com.tr/panel/ayarlar?sekme=genel",
+      "title": "İşletme Ayarları | GaziMenu",
+      "h1": "Genel",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/03-Ayarlar_genel.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Ayarlar konum",
+      "url": "https://gazimenu.com.tr/panel/ayarlar?sekme=konum",
+      "title": "İşletme Ayarları | GaziMenu",
+      "h1": "Konum",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/04-Ayarlar_konum.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Ayarlar güvenlik",
+      "url": "https://gazimenu.com.tr/panel/ayarlar?sekme=guvenlik",
+      "title": "İşletme Ayarları | GaziMenu",
+      "h1": "Güvenlik & API",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/05-Ayarlar_g_venlik.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Paket / abonelik",
+      "url": "https://gazimenu.com.tr/panel/paket",
+      "title": "Paket & Ürün Yönetimi | GaziMenu",
+      "h1": "Abonelik & Fatura",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3NDl9.QWSA9vPd-X5fYMc1LNDxbsR_lMQYnsH-c_ei5qF20oo' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/06-Paket_abonelik.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Teklifler",
+      "url": "https://gazimenu.com.tr/panel/teklifler",
+      "title": "Tekliflerim | GaziMenu",
+      "h1": "Tekliflerim",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3NTF9.PGzgcu7MEvU_aNt-pLTMlSF6PODv0Gl82OlMGNxID10' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/07-Teklifler.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü",
+      "url": "https://gazimenu.com.tr/panel/index",
+      "title": "Dashboard | GaziMenu",
+      "h1": "Gazi",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/08-Yeni_s_r_m_GaziMenu_v2_Yay_nda_Kurumsal_panel_ve_ak_ll_men.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi.",
+      "url": "https://gazimenu.com.tr/panel/bigelpanel/index",
+      "title": "Dashboard | GaziPaket",
+      "h1": "Komuta Merkezi",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Gazi Cafe, Komuta Merkezi, Sipariş Akışı (Pipeline), Gelir Analizi"
+      ],
+      "shot": "tests/_out/web-live/09-Canl_Bigel_Yemek_Aktif_Paket_sipari_ve_kurye_y_netimi..png",
+      "textSnippet": "G GAZIPAKET RESTORAN DURUMU Açık (Sipariş Alıyor) Yoğun Kapalı ANA MENU Dashboard OPERASYON Mutfak (KDS) Canli Siparisler Urun ve Menu Kampanyalar YONETİM Gecmis Siparisler Degerlendirmeler Ciro ve Raporlar Senkron Sağlı"
+    },
+    {
+      "label": "Masalar",
+      "url": "https://gazimenu.com.tr/panel/masalar",
+      "title": "Masa Yönetimi | GaziMenu",
+      "h1": "Masa Düzeni",
+      "status": 200,
+      "issues": [
+        "konsol: Connecting to 'http://127.0.0.1:8787/v1/health' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss: https:\". The action has b | Fetch API cannot load http://127.0.0.1:8787/v1/health. Refused to connect because it violates the document's Content Security Policy. | Connecting to 'http://192.168.1.109:8787/v1/health' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss: https:\". The action h",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/10-Masalar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Hızlı Sipariş",
+      "url": "https://gazimenu.com.tr/panel/hizli-siparis",
+      "title": "Toplu Sipariş Terminali | GaziMenu",
+      "h1": "",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Terminal, 0.00 ₺, Sıcak İçecekler"
+      ],
+      "shot": "tests/_out/web-live/11-H_zl_Sipari.png",
+      "textSnippet": "GAZIMENU Terminal Taslak Yok ● Terminal AKTİF G Gazi Admin Masa Seç İptal Et Tümünü Gönder Masa Seçiniz Bekleyen taslak sipariş yok. Önce bir masa seçin veya bekleyen taslaklara tıklayın. BU MASA TOPLAMI 0.00 ₺ Sadece bu"
+    },
+    {
+      "label": "Siparişler",
+      "url": "https://gazimenu.com.tr/panel/siparisler",
+      "title": "Sipariş Paneli | GaziMenu",
+      "h1": "SİPARİŞ ONAY MERKEZİ",
+      "status": 200,
+      "issues": [
+        "konsol: Connecting to 'http://127.0.0.1:8787/v1/health' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss: https:\". The action has b | Fetch API cannot load http://127.0.0.1:8787/v1/health. Refused to connect because it violates the document's Content Security Policy. | Connecting to 'http://192.168.1.109:8787/v1/health' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss: https:\". The action h",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/12-Sipari_ler.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Paket Siparişler",
+      "url": "https://gazimenu.com.tr/panel/paket-siparis",
+      "title": "Paket Servis | GaziMenu",
+      "h1": "",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: ₺0,00"
+      ],
+      "shot": "tests/_out/web-live/13-Paket_Sipari_ler.png",
+      "textSnippet": "Paket Servis · Operasyon Migros Yemek · — Yemeksepeti · — Gazi Cafe ADMIN Gelen 0 Giden 0 Filtreler Yeni Sipariş yok Bu listede görüntülenecek sipariş bulunmuyor. Gelen toplam ₺0,00 Sipariş seçin Soldaki listeden bir sip"
+    },
+    {
+      "label": "Çağrılar",
+      "url": "https://gazimenu.com.tr/panel/garson",
+      "title": "Garson Çağrıları | GaziMenu",
+      "h1": "GARSON ÇAĞRILARI",
+      "status": 200,
+      "issues": [
+        "konsol: Connecting to 'http://127.0.0.1:8787/v1/health' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss: https:\". The action has b | Fetch API cannot load http://127.0.0.1:8787/v1/health. Refused to connect because it violates the document's Content Security Policy. | Connecting to 'http://192.168.1.109:8787/v1/health' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss: https:\". The action h",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/14-a_r_lar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Hesap İstekleri",
+      "url": "https://gazimenu.com.tr/panel/hesap",
+      "title": "Hesap Talepleri | GaziMenu",
+      "h1": "Hesap Talepleri",
+      "status": 200,
+      "issues": [
+        "konsol: Connecting to 'http://127.0.0.1:8787/v1/health' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss: https:\". The action has b | Fetch API cannot load http://127.0.0.1:8787/v1/health. Refused to connect because it violates the document's Content Security Policy. | Connecting to 'http://192.168.1.109:8787/v1/health' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss: https:\". The action h",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/15-Hesap_stekleri.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "İstek Parçalar",
+      "url": "https://gazimenu.com.tr/panel/istek_parcalar",
+      "title": "İstek Parçalar & DJ Paneli | GaziMenu",
+      "h1": "DJ & İstek Parça",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/16-stek_Par_alar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Self Servis (Kasa)",
+      "url": "https://gazimenu.com.tr/panel/masa-detay",
+      "title": "Adisyon: Ana Salon · Masa 1 | GaziMenu",
+      "h1": "",
+      "status": 200,
+      "issues": [
+        "konsol: Connecting to 'http://127.0.0.1:8787/v1/health' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss: https:\". The action has b | Fetch API cannot load http://127.0.0.1:8787/v1/health. Refused to connect because it violates the document's Content Security Policy. | Connecting to 'http://192.168.1.109:8787/v1/health' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss: https:\". The action h",
+        "düşük kontrast: HESAP BOŞ, 0.00 ₺, Filtrele, 180.00\n₺"
+      ],
+      "shot": "tests/_out/web-live/17-Self_Servis_Kasa.png",
+      "textSnippet": "GAZIMENU POS ADİSYON ● İnternet BAĞLI ● ÖKC Entegrasyonu AKTİF ● Sunucu BAĞLI Gazi Cafe ADMIN Yeni İkram İade Böl İskonto Servis Yazdır İptal ANA SALON Masa 1 CANLI ○ BOŞ GEÇMİŞ NOT GARSON: demo a Demo buglem DJ Demo gar"
+    },
+    {
+      "label": "Ürünler",
+      "url": "https://gazimenu.com.tr/panel/urunler",
+      "title": "Ürünler | GaziMenu",
+      "h1": "Ürünler",
+      "status": 200,
+      "issues": [
+        "konsol: Connecting to 'http://127.0.0.1:8787/v1/health' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss: https:\". The action has b | Fetch API cannot load http://127.0.0.1:8787/v1/health. Refused to connect because it violates the document's Content Security Policy. | Connecting to 'http://192.168.1.109:8787/v1/health' violates the following Content Security Policy directive: \"connect-src 'self' ws: wss: https:\". The action h",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı",
+        "kırık görsel: /panel/urunler"
+      ],
+      "shot": "tests/_out/web-live/18-r_nler.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Nargile",
+      "url": "https://gazimenu.com.tr/panel/nargileler",
+      "title": "Nargile Yönetimi | GaziMenu",
+      "h1": "Nargile Takımları",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3Njh9.GrjDw8_Qc82-JE_y5ABwaEfN0YxjSZppEuj70MzMikE' failed: Error | WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3Njh9.GrjDw8_Qc82-JE_y5ABwaEfN0YxjSZppEuj70MzMikE' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/19-Nargile.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Ai Foto",
+      "url": "https://gazimenu.com.tr/panel/urun-gorsel-pro",
+      "title": "Ai Foto | GaziMenu",
+      "h1": "Ai Foto",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/20-Ai_Foto.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Reçeteler",
+      "url": "https://gazimenu.com.tr/panel/urun-recete-goruntule",
+      "title": "Reçeteler | GaziMenu",
+      "h1": "Reçeteler",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/21-Re_eteler.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Toplu Stok",
+      "url": "https://gazimenu.com.tr/panel/toplu-stok",
+      "title": "Toplu Stok | GaziMenu",
+      "h1": "TOPLU STOK",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/22-Toplu_Stok.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Toplu Ürün Aktar",
+      "url": "https://gazimenu.com.tr/panel/toplu-urun-aktar",
+      "title": "Toplu Ürün Aktar | GaziMenu",
+      "h1": "TOPLU ÜRÜN AKTAR",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/23-Toplu_r_n_Aktar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Kategoriler",
+      "url": "https://gazimenu.com.tr/panel/kategoriler",
+      "title": "Kategori Yönetimi | GaziMenu",
+      "h1": "KATEGORİLER",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3NzV9.WMC92Yk_F2knNYzrmlNJjeyZ72J2nMcQ-lkMkrCiMNY' failed: Error | WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3NzV9.WMC92Yk_F2knNYzrmlNJjeyZ72J2nMcQ-lkMkrCiMNY' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/24-Kategoriler.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Normal Varyasyonlar",
+      "url": "https://gazimenu.com.tr/panel/normal-varyasyonlar",
+      "title": "Hazır Seçenek Listesi | GaziMenu",
+      "h1": "Hazır seçenek listesi",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3NzZ9.5x3tO9_zIDJ_PhIjwa_oFdDOlLqb1c5p2pjJ2Fl2nfc' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/25-Normal_Varyasyonlar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "TV Menü Ayarları",
+      "url": "https://gazimenu.com.tr/panel/boarding-ayar",
+      "title": "TV Menü Ayarları | GaziMenu",
+      "h1": "TV MENÜ AYARLARI",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/26-TV_Men_Ayarlar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Menü Alerjen Ayarları",
+      "url": "https://gazimenu.com.tr/panel/menu-alerjen-ayar",
+      "title": "Menü Alerjen Ayarları | GaziMenu",
+      "h1": "MENÜ ALERJEN",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3Nzl9.nDOQpyyZnEt531opfm66O_f8uHiJRi67IsUuKLYCdVk' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/27-Men_Alerjen_Ayarlar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Menü Dilleri",
+      "url": "https://gazimenu.com.tr/panel/menu-diller",
+      "title": "Menü Dilleri | GaziMenu",
+      "h1": "MENÜ DİLLERİ",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3ODB9.biGz6WFj9VxV5qtWOjbjR4RHOsvK6LbBqbnGcpO-1as' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/28-Men_Dilleri.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Akıllı Analiz",
+      "url": "https://gazimenu.com.tr/panel/akilli-analiz",
+      "title": "Akıllı Analiz | GaziMenu",
+      "h1": "Akıllı Analiz & Tahmin",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/29-Ak_ll_Analiz.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Finansal Raporlar",
+      "url": "https://gazimenu.com.tr/panel/raporlar",
+      "title": "Canlı Analiz | GaziMenu",
+      "h1": "Finansal Analiz",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/30-Finansal_Raporlar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Gider Faturaları",
+      "url": "https://gazimenu.com.tr/panel/finans-giderler",
+      "title": "Gider Faturaları | GaziMenu",
+      "h1": "Gider Faturaları",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3ODV9.Vg7k_pQXExSPN9VMn6XSMnbBYbXORim-S0m0ccbYGt0' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/31-Gider_Faturalar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Geçmiş Adisyonlar",
+      "url": "https://gazimenu.com.tr/panel/gecmis-adisyonlar",
+      "title": "Geçmiş Adisyonlar | GaziMenu",
+      "h1": "Geçmiş Adisyonlar",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/32-Ge_mi_Adisyonlar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Personel Analizi",
+      "url": "https://gazimenu.com.tr/panel/personel-rapor",
+      "title": "Profesyonel Personel Raporu | GaziMenu",
+      "h1": "Personel Performansı",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm, Canlı, Gazi Cafe, Personel Performansı"
+      ],
+      "shot": "tests/_out/web-live/33-Personel_Analizi.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Menü Ziyaretçi Analizi",
+      "url": "https://gazimenu.com.tr/panel/menu-ziyaretci-analiz",
+      "title": "Menü Ziyaretçi Analizi | GaziMenu",
+      "h1": "Menü Ziyaretçi Analizi",
+      "status": 200,
+      "issues": [
+        "konsol: Failed to load resource: the server responded with a status of 404 (Not Found) | Refused to execute script from 'https://gazimenu.com.tr/panel/assets/vendor/chartjs/chart.umd.min.js@4.4.1/dist/chart.umd.min.js' because its MIME type ('text/h | Chart is not defined",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/34-Men_Ziyaret_i_Analizi.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Müşteri CRM",
+      "url": "https://gazimenu.com.tr/panel/musteriler",
+      "title": "Gelişmiş Müşteri CRM | GaziMenu",
+      "h1": "Müşteri Analizi (CRM)",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/35-M_teri_CRM.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Veresiye / Cari",
+      "url": "https://gazimenu.com.tr/panel/veresiye",
+      "title": "Veresiye | GaziMenu",
+      "h1": "Veresiye Cari",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3OTF9.s4Z-SnTGTPHGXn9ti8RBr-1tCCUuYCWGHtOXLKQvwl8' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/36-Veresiye_Cari.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Menü Geri Bildirimleri",
+      "url": "https://gazimenu.com.tr/panel/menu-geri-bildirimler",
+      "title": "Menü Geri Bildirim | GaziMenu",
+      "h1": "Menü Geri Bildirim",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3OTN9.UnYmPI4g3RKIxtuRgfxoBIeMEz3meTPlaOvsGB12e9c' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/37-Men_Geri_Bildirimleri.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Etkinlikler",
+      "url": "https://gazimenu.com.tr/panel/etkinlikler",
+      "title": "Etkinlik & Özel Gün Yönetimi | GaziMenu",
+      "h1": "Etkinlik & Tarifeler 🎪",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3OTR9.Jqa8xp4dlREsl4tp-zM6zE4KqVzzGJ3AynF8q7d1p_A' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/38-Etkinlikler.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Slider",
+      "url": "https://gazimenu.com.tr/panel/slider",
+      "title": "Slider Yönetimi | GaziMenu",
+      "h1": "SLIDER YÖNETİMİ",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3OTV9.79MdKFOONT3MUvSMP40qPvke67z6s6-Y7MbVGgNthNM' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/39-Slider.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Menü Popup",
+      "url": "https://gazimenu.com.tr/panel/menu-popup",
+      "title": "Menü Popup | GaziMenu",
+      "h1": "Menü Popup",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı",
+        "kırık görsel: /panel/menu-popup"
+      ],
+      "shot": "tests/_out/web-live/40-Men_Popup.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Kuponlar",
+      "url": "https://gazimenu.com.tr/panel/kuponlar",
+      "title": "Kuponlar | GaziMenu",
+      "h1": "KUPONLAR",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3OTh9.zt3UX0-HYHhbzS9TCJJthk_Umfw16xqsFr7DOwhwAYQ' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/41-Kuponlar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Sepet Kampanyaları",
+      "url": "https://gazimenu.com.tr/panel/sepet-kampanyalari",
+      "title": "Sepet Kampanyaları | GaziMenu",
+      "h1": "SEPET KAMPANYALARI",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc3OTl9.htO5gIhUMvaIRXneUBy17wFHe6ePk0XA6gJLT38-aXo' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/42-Sepet_Kampanyalar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Joker",
+      "url": "https://gazimenu.com.tr/panel/joker-ayarlar",
+      "title": "Joker Yönetimi | GaziMenu",
+      "h1": "JOKER SİSTEMİ",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4MDB9.Wf1EOkVcadMcueTF9DGy4d2irrntyroiup5l3XIJ_Ro' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/43-Joker.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Günün Menüsü",
+      "url": "https://gazimenu.com.tr/panel/gunun-menuleri",
+      "title": "Günün Menüsü | GaziMenu",
+      "h1": "GÜNÜN MENÜSÜ",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/44-G_n_n_Men_s.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Menü Asistanı",
+      "url": "https://gazimenu.com.tr/panel/menu-asistan",
+      "title": "Menü Asistanı | GaziMenu",
+      "h1": "MENÜ ASİSTANI",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4MDN9.b8eSoIUu9AcaGurDZDrk2ujQ16bVIZ43klcVlZwmA5g' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/45-Men_Asistan.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "İş İlanları",
+      "url": "https://gazimenu.com.tr/panel/is-basvuru-ilanlar",
+      "title": "İş İlanları | GaziMenu",
+      "h1": "İŞ İLANLARI",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4MDR9.H2GSHHp4uM2itbdC7SCl6OLvFp7D5684qudSIl3bHaI' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/46-lanlar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Başvurular",
+      "url": "https://gazimenu.com.tr/panel/is-basvuru-basvurular",
+      "title": "İş Başvuruları | GaziMenu",
+      "h1": "BAŞVURULAR",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4MDV9.6B7F4Mqh8fh-JwV9tPvMh2P7NGKh7vy8LFy14rGbHY4' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/47-Ba_vurular.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Genel Ayarlar",
+      "url": "https://gazimenu.com.tr/panel/sadakat-ayarlar",
+      "title": "Sadakat Ayarları | GaziMenu",
+      "h1": "SADAKAT SİSTEMİ",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4MDd9.S0-7zqH_juuB2MjeJfNorZ8ugLA3LGd7pP6dDCZwaFU' failed: Error | WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4MDd9.S0-7zqH_juuB2MjeJfNorZ8ugLA3LGd7pP6dDCZwaFU' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/48-Genel_Ayarlar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Statü Kademeleri",
+      "url": "https://gazimenu.com.tr/panel/sadakat-statu-kademeleri",
+      "title": "Statü Kademeleri | GaziMenu",
+      "h1": "STATÜ KADEMELERİ",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/49-Stat_Kademeleri.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Personel Görevleri",
+      "url": "https://gazimenu.com.tr/panel/personel-gorevler",
+      "title": "Personel Görevleri | GaziMenu",
+      "h1": "PERSONEL GÖREVLERİ",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/50-Personel_G_revleri.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Bildirim Ayarları",
+      "url": "https://gazimenu.com.tr/panel/personel-gorev-ayarlar",
+      "title": "Bildirim Ayarları | GaziMenu",
+      "h1": "BİLDİRİM AYARLARI",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4MTB9.BrV385WD5nVNa1QvKiJQ4nYaFoIl1fkKVXQ7IJDgddM' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/51-Bildirim_Ayarlar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Kampanya SMS",
+      "url": "https://gazimenu.com.tr/panel/kampanya-sms",
+      "title": "Kampanya SMS | GaziMenu",
+      "h1": "KAMPANYA SMS",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/52-Kampanya_SMS.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "SMS Kontör Yükle",
+      "url": "https://gazimenu.com.tr/panel/sms-bakiye",
+      "title": "SMS Kontör Yükle | GaziMenu",
+      "h1": "SMS KONTÖR YÜKLE",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/53-SMS_Kont_r_Y_kle.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Mutfak yazıcı",
+      "url": "https://gazimenu.com.tr/panel/yazicilar-mutfak",
+      "title": "Mutfak Yazıcıları | GaziMenu",
+      "h1": "MUTFAK\nYAZICILARI",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/54-Mutfak_yaz_c.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Fiş Şablonları",
+      "url": "https://gazimenu.com.tr/panel/fis-sablonlari",
+      "title": "Fiş şablonları | GaziMenu",
+      "h1": "Fiş Şablonları",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/55-Fi_ablonlar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Modül Durumu",
+      "url": "https://gazimenu.com.tr/panel/moduller",
+      "title": "Modüller | GaziMenu",
+      "h1": "Modül Yönetimi",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4MTh9.CzXxKaZe2YF6lW12XLrSfqpHOIzBTXW9WdBdIktCI_w' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/56-Mod_l_Durumu.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Modül Mağazası",
+      "url": "https://gazimenu.com.tr/panel/modul-magazasi",
+      "title": "Modül Mağazası | GaziMenu",
+      "h1": "Modül Mağazası",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4MTl9.BgXedMzhKgzVYELq5TPObxdKIiNfkenWPhwkCL--F4I' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/57-Mod_l_Ma_azas.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Market",
+      "url": "https://gazimenu.com.tr/panel/market",
+      "title": "Market | GaziMenu",
+      "h1": "Market",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı",
+        "kırık görsel: /panel/market"
+      ],
+      "shot": "tests/_out/web-live/58-Market.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Arkadaşını Davet Et",
+      "url": "https://gazimenu.com.tr/panel/davet",
+      "title": "Arkadaşını Davet Et | GaziMenu",
+      "h1": "ARKADAŞINI DAVET ET",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4MjJ9.dPtSX_RBJ0T0CWLeLwec5x4l6gOYfSdzUQsUkzBXojs' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/59-Arkada_n_Davet_Et.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Yardım",
+      "url": "https://gazimenu.com.tr/panel/wiki",
+      "title": "Yardım Merkezi | GaziMenu",
+      "h1": "Size nasıl yardımcı olalım?",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yardım Merkezi, Gazi Menü Panel, Adım adım, Kelime sözlüğü"
+      ],
+      "shot": "tests/_out/web-live/60-Yard_m.png",
+      "textSnippet": "Geri Yardım Merkezi Destek Gazi Menü Panel Size nasıl yardımcı olalım? Hiç panel kullanmamış biri için yazıldı: menü yolu, adım adım düğmeler, kelime sözlüğü, sık hatalar ve soru-cevap. Arayın veya aşağıdan bir konu seçi"
+    },
+    {
+      "label": "Destek",
+      "url": "https://gazimenu.com.tr/panel/destek",
+      "title": "Destek Merkezi | GaziMenu",
+      "h1": "Destek Merkezi",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4MjV9.14iY4vX6vXbtNCp28tQX4OctYxiF8kXA3b6Mgv7JSxk' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/61-Destek.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Yemeksepeti",
+      "url": "https://gazimenu.com.tr/panel/entegrasyon-yemeksepeti",
+      "title": "Yemek Sepeti | GaziMenu",
+      "h1": "Yemek Sepeti",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/62-Yemeksepeti.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Migros Yemek",
+      "url": "https://gazimenu.com.tr/panel/entegrasyon-migros",
+      "title": "Migros Yemek | GaziMenu",
+      "h1": "Migros Yemek",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4Mjd9.VqnoT1RcpHadMg3HX8Sii-zGNboXCgSMRfoXMlNOIKA' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/63-Migros_Yemek.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Menü Temaları",
+      "url": "https://gazimenu.com.tr/panel/menu-temalar",
+      "title": "Menü Temaları | GaziMenu",
+      "h1": "MENÜ TEMALARI",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4Mjl9.rYAVwDf67DA7N5L9eT05xrDMiGDIyNe_pjZSlcWjLVk' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/64-Men_Temalar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Yazarkasa (ÖKC)",
+      "url": "https://gazimenu.com.tr/panel/entegrasyon-paketleri",
+      "title": "Entegrasyon Paketleri | GaziMenu",
+      "h1": "ENTEGRASYON MERKEZİ",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/65-Yazarkasa_KC.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Paraşüt Muhasebe",
+      "url": "https://gazimenu.com.tr/panel/entegrasyon-parasut",
+      "title": "Paraşüt Muhasebe | GaziMenu",
+      "h1": "Paraşüt Muhasebe",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4MzF9.SM4E3l7n9oe9Mj6Z5gEnEgntBkp5oF9Q_cVcn81lijc' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/66-Para_t_Muhasebe.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Netgsm SMS",
+      "url": "https://gazimenu.com.tr/panel/entegrasyon-netgsm",
+      "title": "Netgsm SMS | GaziMenu",
+      "h1": "Netgsm SMS",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/67-Netgsm_SMS.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Personel Yönetimi",
+      "url": "https://gazimenu.com.tr/panel/kullanicilar",
+      "title": "İnsan Kaynakları & Personel | GaziMenu",
+      "h1": "PERSONEL YÖNETİMİ",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4MzR9.HfIJLdAIBQwT9tj0JJv3iHiMM5JEamT6M54_oW8mR7k' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/68-Personel_Y_netimi.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "QR Kod Yazdır",
+      "url": "https://gazimenu.com.tr/panel/qr-yazdir",
+      "title": "QR Yönetimi | GaziMenu",
+      "h1": "QR MERKEZİ",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/69-QR_Kod_Yazd_r.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "İşletme Ayarları",
+      "url": "https://gazimenu.com.tr/panel/ayarlar",
+      "title": "İşletme Ayarları | GaziMenu",
+      "h1": "Genel",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/70-letme_Ayarlar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Ödeme Yöntemleri",
+      "url": "https://gazimenu.com.tr/panel/odeme-yontemleri",
+      "title": "Ödeme Yöntemleri | GaziMenu",
+      "h1": "Ödeme Yöntemleri",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/71-deme_Y_ntemleri.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Rezervasyon Ayarları",
+      "url": "https://gazimenu.com.tr/panel/rezervasyon-ayarlar",
+      "title": "Rezervasyon Ayarları | GaziMenu",
+      "h1": "REZERVASYON AYARLARI",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4Mzl9.KrL7qYfNHcbZCm4WZFpREWKEGC4yTuk9eFWR-6eq69g' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/72-Rezervasyon_Ayarlar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Self Servis Ayarı",
+      "url": "https://gazimenu.com.tr/panel/ayarlar?sekme=self-servis",
+      "title": "İşletme Ayarları | GaziMenu",
+      "h1": "Self Servis",
+      "status": 200,
+      "issues": [
+        "konsol: WebSocket connection to 'wss://gazimenu.com.tr/ws-panel?token=v1.eyJzdWIiOjE1LCJleHAiOjE3ODc1OTc4NDF9.3YNeAHYAhc0s15ScLK7AsZD03OAd5r_Y32fqxyE-01A' failed: Error",
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/73-Self_Servis_Ayar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    },
+    {
+      "label": "Kiosk Sayfa Ayarı",
+      "url": "https://gazimenu.com.tr/panel/kiosk-sayfa-ayar",
+      "title": "Kiosk sayfa ayarları | GaziMenu",
+      "h1": "Kiosk sayfa ayarları",
+      "status": 200,
+      "issues": [
+        "düşük kontrast: Yeni sürüm\n\nGaziMenu v2 Yayında\n\nKurumsa, Yeni sürüm, Canlı\n\nBigel Yemek Aktif\n\nPaket sipariş , Canlı"
+      ],
+      "shot": "tests/_out/web-live/74-Kiosk_Sayfa_Ayar.png",
+      "textSnippet": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrı"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gazi Menü</title>
+  <style>
+    :root {
+      --bg0: #0b1220;
+      --bg1: #132038;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      height: 100%;
+      font-family: "Segoe UI", "Candara", system-ui, sans-serif;
+      background: linear-gradient(160deg, var(--bg0), var(--bg1));
+      color: var(--text);
+      overflow: hidden;
+      user-select: none;
+      -webkit-app-region: drag;
+      border-radius: 16px;
+    }
+    .wrap {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 24px;
+      text-align: center;
+      gap: 12px;
+    }
+    .logo {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      box-shadow: 0 10px 28px rgba(0,0,0,.35);
+      animation: float 2.4s ease-in-out infinite;
+    }
+    h1 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: 0.04em;
+      font-weight: 700;
+    }
+    .status {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      min-height: 1.35em;
+      max-width: 360px;
+      line-height: 1.4;
+    }
+    .bar {
+      width: 280px;
+      max-width: 86%;
+      height: 7px;
+      border-radius: 999px;
+      background: rgba(148,163,184,.2);
+      overflow: hidden;
+    }
+    .bar > i {
+      display: block;
+      height: 100%;
+      width: 8%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, #0ea5e9, #38bdf8, #7dd3fc);
+      transition: width .35s ease;
+      animation: shimmer 1.4s linear infinite;
+      background-size: 200% 100%;
+    }
+    .hint {
+      margin: 4px 0 0;
+      font-size: 11px;
+      color: #64748b;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes shimmer {
+      0% { background-position: 100% 0; }
+      100% { background-position: -100% 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="logo" src="../assets/favicon.ico" alt="" />
+    <h1>Gazi Menü</h1>
+    <p class="status" id="status">Önbellek hazırlanıyor…</p>
+    <div class="bar" aria-hidden="true"><i id="fill"></i></div>
+    <p class="hint">Hazır olunca panel açılır</p>
+  </div>
+  <script>
+    window.setSplashStatus = function (text, pct) {
+      var el = document.getElementById('status');
+      var fill = document.getElementById('fill');
+      if (el && text) el.textContent = String(text);
+      if (fill && pct != null) {
+        var n = Math.max(5, Math.min(100, Number(pct) || 5));
+        fill.style.width = n + '%';
+        fill.style.animation = n >= 100 ? 'none' : '';
+      }
+    };
+    window.setSplashStatus('Bağlantı kuruluyor…', 12);
+  </script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+/* Pro Tema — panel PHP embed (#/web/:page) */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-web-body,
+html[data-kiosk-theme="pro"] body.gm-pro-web-body,
+body.gm-pro-web-body {
+  --pro-web-accent: var(--pro-ms-accent, #1976d2);
+  --pro-web-accent-deep: var(--kd-brand-blue, #0d47a1);
+  --pro-web-bg: #f4f6fc;
+  font-family: 'Poppins', system-ui, sans-serif !important;
+  background-color: #0a1f3f !important;
+  background-image:
+    repeating-linear-gradient(-28deg, transparent 0, transparent 18px, rgba(255,255,255,0.025) 18px, rgba(255,255,255,0.025) 19px),
+    radial-gradient(circle at 1px 1px, rgba(255,255,255,0.055) 1px, transparent 0),
+    radial-gradient(ellipse 70% 55% at 12% 18%, rgba(56,140,230,0.4) 0%, transparent 58%),
+    radial-gradient(ellipse 55% 45% at 88% 12%, rgba(25,118,210,0.32) 0%, transparent 55%),
+    linear-gradient(152deg, var(--kd-accent, #1a5bb8) 0%, var(--kd-brand-blue, #13407f) 28%, #0c2a52 62%, #071428 100%) !important;
+  background-size: auto, 28px 28px, auto, auto, auto !important;
+  background-attachment: fixed !important;
+  color: #fff !important;
+  height: 100vh !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.gm-pro-web-body #gm-shell {
+  height: 100vh !important;
+  overflow: hidden !important;
+  background: transparent !important;
+}
+body.gm-pro-web-body .main-layout,
+body.gm-pro-web-body .kd-mlx-main {
+  display: block !important;
+  height: 100vh !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  justify-content: stretch !important;
+}
+body.gm-pro-web-body #app,
+body.gm-pro-web-body .gm-app {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100vh !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: transparent !important;
+}
+
+.gm-pro-web {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  height: 100%;
+  min-height: 0;
+  width: 100%;
+  overflow: hidden;
+  color: #fff;
+}
+
+.gm-pro-web .gm-pro-ay-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 28px;
+  height: 78px;
+  flex-shrink: 0;
+  gap: 1rem;
+}
+.gm-pro-web .gm-pro-ay-header-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+}
+.gm-pro-web .gm-pro-ay-back {
+  color: #fff;
+  font-size: 22px;
+  text-decoration: none;
+  line-height: 1;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.gm-pro-web .gm-pro-ay-back:hover { transform: scale(1.08) translateX(-3px); color: #fff; }
+.gm-pro-web .gm-pro-ay-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  min-width: 0;
+}
+.gm-pro-web .gm-pro-ay-brand {
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #fff;
+}
+.gm-pro-web .gm-pro-ay-brand span { color: #90caf9; }
+.gm-pro-web .gm-pro-ay-logo .pos {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.75);
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 6px;
+  padding: 2px 6px;
+}
+.gm-pro-web .gm-pro-ay-logo .subtitle {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.55);
+  margin-left: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.gm-pro-web .gm-pro-ay-header-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+.gm-pro-web .gm-pro-ay-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.15;
+}
+.gm-pro-web .gm-pro-ay-status i { font-size: 16px; opacity: 0.9; }
+.gm-pro-web .gm-pro-ay-status small {
+  display: block;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #81c784;
+}
+.gm-pro-web .gm-pro-ay-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 12px;
+  color: #fff;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.gm-pro-web .gm-pro-ay-user small {
+  display: block;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  opacity: 0.65;
+}
+.gm-pro-web .gm-pro-ay-time {
+  font-size: 1.35rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.gm-pro-web-frame-wrap {
+  flex: 1 1 auto;
+  min-height: 0;
+  margin: 0 16px 16px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--pro-web-bg);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.28);
+  border: 1px solid rgba(255,255,255,0.12);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.gm-pro-web-frame {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex: 1 1 auto;
+  border: 0;
+  display: block;
+  background: #f4f6fc;
+}
+.gm-pro-web-err {
+  color: #0f172a;
+  font-weight: 700;
+  padding: 2rem;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .gm-pro-web .gm-pro-ay-status { display: none; }
+  .gm-pro-web .gm-pro-ay-header { padding: 12px 14px; height: 64px; }
+  .gm-pro-web-frame-wrap { margin: 0 10px 10px; border-radius: 14px; }
+}

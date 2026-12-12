@@ -1,0 +1,1224 @@
+----- Log started at 2026-08-19 10:21:29 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------[2026-08-19 10:21:29] [I] ConnectionWrapper: createCommunication called
+
+[2026-08-19 10:21:29] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 10:21:29] [I] ConnectionWrapper: Connection Started
+[2026-08-19 10:21:29] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 10:21:29] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 10:21:29] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 10:21:29] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 10:21:29] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 10:21:29] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 10:21:29] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 10:21:29] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 10:21:29] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 10:21:29] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 10:21:29] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 10:21:29] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 10:21:29] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 10:21:29] [I] CvManager: **** waitAsObserved started
+[2026-08-19 10:21:29] [I] CvManager: **** waitAsObserved started
+[2026-08-19 10:21:29] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 10:21:29] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 10:21:29] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 10:21:29] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 10:21:29] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 10:21:29] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 10:21:29] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 10:21:29] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 10:21:29] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 10:21:29] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 10:21:29] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 10:21:29] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 10:21:29] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 10:21:29] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 10:21:29] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 10:22:13 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 10:22:13] [I] ConnectionWrapper: createCommunication called
+[2026-08-19 10:22:13] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 10:22:13] [I] ConnectionWrapper: Connection Started
+[2026-08-19 10:22:13] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 10:22:13] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 10:22:13] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 10:22:13] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 10:22:13] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 10:22:13] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 10:22:13] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 10:22:13] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 10:22:13] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 10:22:13] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 10:22:13] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 10:22:13] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 10:22:13] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 10:22:13] [I] CvManager: **** waitAsObserved started
+[2026-08-19 10:22:13] [I] CvManager: **** waitAsObserved started
+[2026-08-19 10:22:13] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 10:22:13] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 10:22:13] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 10:22:13] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 10:22:13] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 10:22:13] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 10:22:13] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 10:22:13] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 10:22:13] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 10:22:13] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 10:22:13] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 10:22:13] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 10:22:13] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 10:22:13] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 10:22:13] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 10:25:38 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 10:25:38] [I] ConnectionWrapper: createCommunication called
+[2026-08-19 10:25:38] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 10:25:38] [I] ConnectionWrapper: Connection Started
+[2026-08-19 10:25:38] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 10:25:38] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 10:25:38] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 10:25:38] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 10:25:38] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 10:25:38] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 10:25:38] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 10:25:38] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 10:25:38] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 10:25:38] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 10:25:38] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 10:25:38] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 10:25:38] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 10:25:38] [I] CvManager: **** waitAsObserved started
+[2026-08-19 10:25:38] [I] CvManager: **** waitAsObserved started
+[2026-08-19 10:25:38] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 10:25:38] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 10:25:38] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 10:25:38] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 10:25:38] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 10:25:38] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 10:25:38] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 10:25:38] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 10:25:38] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 10:25:38] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 10:25:38] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 10:25:38] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 10:25:38] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 10:25:38] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 10:25:38] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 10:48:55 ------
+[2026-08-19 10:48:55] [I] ConnectionWrapper: createCommunication calledToken Integration Hub Version: 
+2.5.5.0[2026-08-19 10:48:55] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+
+-------------------------------------------------
+[2026-08-19 10:48:55] [I] ConnectionWrapper: Connection Started
+[2026-08-19 10:48:55] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 10:48:55] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 10:48:55] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 10:48:55] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 10:48:55] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 10:48:55] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 10:48:55] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 10:48:55] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 10:48:55] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 10:48:55] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 10:48:55] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 10:48:55] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 10:48:55] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 10:48:55] [I] CvManager: **** waitAsObserved started
+[2026-08-19 10:48:55] [I] CvManager: **** waitAsObserved started
+[2026-08-19 10:48:55] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 10:48:55] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 10:48:55] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 10:48:55] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 10:48:55] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 10:48:55] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 10:48:55] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 10:48:55] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 10:48:55] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 10:48:55] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 10:48:55] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 10:48:55] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 10:48:55] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 10:48:55] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 10:48:55] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 11:01:02 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 11:01:02] [I] ConnectionWrapper: createCommunication called
+[2026-08-19 11:01:02] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 11:01:02] [I] ConnectionWrapper: Connection Started
+[2026-08-19 11:01:02] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 11:01:02] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 11:01:02] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 11:01:02] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 11:01:02] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 11:01:02] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 11:01:02] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 11:01:02] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 11:01:02] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 11:01:02] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 11:01:02] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 11:01:02] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 11:01:02] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 11:01:02] [I] CvManager: **** waitAsObserved started
+[2026-08-19 11:01:02] [I] CvManager: **** waitAsObserved started
+[2026-08-19 11:01:02] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 11:01:02] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 11:01:02] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 11:01:02] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 11:01:02] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 11:01:02] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 11:01:02] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 11:01:02] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 11:01:02] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 11:01:02] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 11:01:02] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 11:01:02] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 11:01:02] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 11:01:02] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 11:01:02] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 11:06:55 ------
+[2026-08-19 11:06:55] [I] ConnectionWrapper: createCommunication called
+Token Integration Hub Version: [2026-08-19 11:06:55] [I] ConnectionWrapper: Company Name: TOKEN FINTECH2.5.5.0
+
+-------------------------------------------------
+[2026-08-19 11:06:55] [I] ConnectionWrapper: Connection Started
+[2026-08-19 11:06:55] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 11:06:55] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 11:06:55] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 11:06:55] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 11:06:55] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 11:06:55] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 11:06:55] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 11:06:55] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 11:06:56] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 11:06:56] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 11:06:56] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 11:06:56] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 11:06:56] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 11:06:56] [I] CvManager: **** waitAsObserved started
+[2026-08-19 11:06:56] [I] CvManager: **** waitAsObserved started
+[2026-08-19 11:06:56] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 11:06:56] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 11:06:56] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 11:06:56] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 11:06:56] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 11:06:56] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 11:06:56] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 11:06:56] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 11:06:56] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 11:06:56] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 11:06:56] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 11:06:56] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 11:06:56] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 11:06:56] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 11:06:56] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 11:31:12 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 11:31:12] [I] ConnectionWrapper: createCommunication called
+[2026-08-19 11:31:12] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 11:31:12] [I] ConnectionWrapper: Connection Started
+[2026-08-19 11:31:12] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 11:31:12] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 11:31:12] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 11:31:12] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 11:31:12] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 11:31:12] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 11:31:12] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 11:31:12] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 11:31:12] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 11:31:12] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 11:31:12] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 11:31:12] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 11:31:12] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 11:31:12] [I] CvManager: **** waitAsObserved started
+[2026-08-19 11:31:12] [I] CvManager: **** waitAsObserved started
+[2026-08-19 11:31:12] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 11:31:12] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 11:31:12] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 11:31:12] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 11:31:12] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 11:31:12] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 11:31:12] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 11:31:12] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 11:31:12] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 11:31:12] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 11:31:12] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 11:31:12] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 11:31:12] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 11:31:12] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 11:31:12] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 12:24:13 ------
+[2026-08-19 12:24:13] [I] ConnectionWrapper: createCommunication calledToken Integration Hub Version: 
+2.5.5.0
+[2026-08-19 12:24:13] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+-------------------------------------------------
+[2026-08-19 12:24:13] [I] ConnectionWrapper: Connection Started
+[2026-08-19 12:24:13] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 12:24:13] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 12:24:13] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 12:24:13] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 12:24:13] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 12:24:13] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 12:24:13] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 12:24:13] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 12:24:13] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 12:24:13] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 12:24:13] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 12:24:13] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 12:24:13] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 12:24:13] [I] CvManager: **** waitAsObserved started
+[2026-08-19 12:24:13] [I] CvManager: **** waitAsObserved started
+[2026-08-19 12:24:13] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 12:24:13] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 12:24:13] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 12:24:13] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 12:24:13] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 12:24:13] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 12:24:13] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 12:24:13] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 12:24:13] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 12:24:13] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 12:24:13] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 12:24:13] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 12:24:13] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 12:24:13] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 12:24:13] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 12:30:31 ------
+[2026-08-19 12:30:31] [I] ConnectionWrapper: createCommunication calledToken Integration Hub Version: 2.5.5.0
+
+[2026-08-19 12:30:31] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+-------------------------------------------------
+[2026-08-19 12:30:31] [I] ConnectionWrapper: Connection Started
+[2026-08-19 12:30:31] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 12:30:31] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 12:30:31] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 12:30:31] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 12:30:31] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 12:30:31] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 12:30:31] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 12:30:31] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 12:30:31] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 12:30:31] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 12:30:31] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 12:30:31] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 12:30:31] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 12:30:31] [I] CvManager: **** waitAsObserved started
+[2026-08-19 12:30:31] [I] CvManager: **** waitAsObserved started
+[2026-08-19 12:30:31] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 12:30:31] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 12:30:31] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 12:30:31] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 12:30:31] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 12:30:31] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 12:30:31] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 12:30:31] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 12:30:31] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 12:30:31] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 12:30:31] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 12:30:31] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 12:30:31] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 12:30:31] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 12:30:31] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 13:35:43 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 13:35:43] [I] ConnectionWrapper: createCommunication called
+[2026-08-19 13:35:43] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 13:35:43] [I] ConnectionWrapper: Connection Started
+[2026-08-19 13:35:43] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 13:35:43] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 13:35:43] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 13:35:43] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 13:35:43] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 13:35:43] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 13:35:43] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 13:35:43] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 13:35:43] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 13:35:43] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 13:35:43] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 13:35:43] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 13:35:43] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 13:35:43] [I] CvManager: **** waitAsObserved started
+[2026-08-19 13:35:43] [I] CvManager: **** waitAsObserved started
+[2026-08-19 13:35:43] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 13:35:43] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 13:35:43] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 13:35:43] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 13:35:43] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 13:35:43] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 13:35:43] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 13:35:43] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 13:35:43] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 13:35:43] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 13:35:43] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 13:35:43] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 13:35:43] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 13:35:43] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 13:35:43] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 14:05:22 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 14:05:22] [I] ConnectionWrapper: createCommunication called
+[2026-08-19 14:05:22] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 14:05:22] [I] ConnectionWrapper: Connection Started
+[2026-08-19 14:05:22] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 14:05:22] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 14:05:22] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 14:05:22] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 14:05:22] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 14:05:22] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 14:05:22] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 14:05:22] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 14:05:22] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 14:05:22] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 14:05:22] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 14:05:22] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 14:05:22] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 14:05:22] [I] CvManager: **** waitAsObserved started
+[2026-08-19 14:05:22] [I] CvManager: **** waitAsObserved started
+[2026-08-19 14:05:22] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 14:05:22] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 14:05:22] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 14:05:22] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 14:05:22] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 14:05:22] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 14:05:22] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 14:05:22] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 14:05:22] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 14:05:22] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 14:05:22] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 14:05:22] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 14:05:22] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 14:05:22] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 14:05:22] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 14:51:46 ------
+Token Integration Hub Version: 2.5.5.0
+[2026-08-19 14:51:46] [I] ConnectionWrapper: createCommunication called-------------------------------------------------
+
+[2026-08-19 14:51:46] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 14:51:46] [I] ConnectionWrapper: Connection Started
+[2026-08-19 14:51:46] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 14:51:46] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 14:51:46] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 14:51:46] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 14:51:46] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 14:51:46] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 14:51:46] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 14:51:46] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 14:51:46] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 14:51:46] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 14:51:46] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 14:51:46] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 14:51:46] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 14:51:46] [I] CvManager: **** waitAsObserved started
+[2026-08-19 14:51:46] [I] CvManager: **** waitAsObserved started
+[2026-08-19 14:51:46] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 14:51:46] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 14:51:46] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 14:51:46] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 14:51:46] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 14:51:46] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 14:51:46] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 14:51:46] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 14:51:46] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 14:51:46] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 14:51:46] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 14:51:46] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 14:51:46] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 14:51:46] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 14:51:46] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 14:58:22 ------
+[2026-08-19 14:58:22] [I] ConnectionWrapper: createCommunication calledToken Integration Hub Version: 2.5.5.0
+
+[2026-08-19 14:58:22] [I] ConnectionWrapper: Company Name: TOKEN FINTECH-------------------------------------------------
+
+[2026-08-19 14:58:22] [I] ConnectionWrapper: Connection Started
+[2026-08-19 14:58:22] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 14:58:22] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 14:58:22] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 14:58:22] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 14:58:22] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 14:58:22] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 14:58:22] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 14:58:22] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 14:58:22] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 14:58:22] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 14:58:22] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 14:58:22] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 14:58:22] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 14:58:22] [I] CvManager: **** waitAsObserved started
+[2026-08-19 14:58:22] [I] CvManager: **** waitAsObserved started
+[2026-08-19 14:58:22] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 14:58:22] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 14:58:22] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 14:58:22] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 14:58:22] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 14:58:22] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 14:58:22] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 14:58:22] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 14:58:22] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 14:58:22] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 14:58:22] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 14:58:22] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 14:58:22] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 14:58:22] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 14:58:22] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 15:21:09 ------
+Token Integration Hub Version: [2026-08-19 15:21:09] [I] ConnectionWrapper: createCommunication called2.5.5.0
+
+[2026-08-19 15:21:09] [I] ConnectionWrapper: Company Name: TOKEN FINTECH-------------------------------------------------
+
+[2026-08-19 15:21:09] [I] ConnectionWrapper: Connection Started
+[2026-08-19 15:21:09] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 15:21:09] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 15:21:09] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 15:21:09] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 15:21:09] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 15:21:09] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 15:21:09] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 15:21:09] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 15:21:09] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 15:21:09] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 15:21:09] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 15:21:09] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 15:21:09] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 15:21:09] [I] CvManager: **** waitAsObserved started
+[2026-08-19 15:21:09] [I] CvManager: **** waitAsObserved started
+[2026-08-19 15:21:09] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 15:21:09] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 15:21:09] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 15:21:09] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 15:21:09] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 15:21:09] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 15:21:09] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 15:21:09] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 15:21:09] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 15:21:09] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 15:21:09] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 15:21:09] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 15:21:09] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 15:21:09] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 15:21:09] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 15:21:11 ------
+Token Integration Hub Version: [2026-08-19 15:21:11] [I] ConnectionWrapper: createCommunication called2.5.5.0
+
+-------------------------------------------------
+[2026-08-19 15:21:11] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 15:21:11] [I] ConnectionWrapper: Connection Started
+[2026-08-19 15:21:11] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 15:21:11] [I] ConnectionAndroid: Connected Device Count : 5
+[2026-08-19 15:21:11] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 15:21:11] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 15:21:11] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 15:21:11] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 15:21:11] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 15:21:11] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 15:21:11] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 15:21:11] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 15:21:11] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 15:21:11] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 15:21:11] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 15:21:11] [I] CvManager: **** waitAsObserved started
+[2026-08-19 15:21:11] [I] CvManager: **** waitAsObserved started
+[2026-08-19 15:21:11] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 15:21:11] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 15:21:11] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 15:21:11] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 15:21:11] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 15:21:11] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 15:21:11] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 15:21:11] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 15:21:11] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 15:21:11] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 15:21:11] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 15:21:11] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 15:21:11] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 15:21:11] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 15:21:11] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 17:05:15 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 17:05:15] [I] ConnectionWrapper: Connection Started
+[2026-08-19 17:05:15] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 17:05:15] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 17:05:15] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 17:05:15] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 17:05:15] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 17:05:15] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 17:05:15] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 17:05:15] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 17:05:15] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 17:05:15] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 17:05:15] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 17:05:15] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 17:05:15] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 17:05:15] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 17:05:15] [I] CvManager: **** waitAsObserved started
+[2026-08-19 17:05:15] [I] CvManager: **** waitAsObserved started
+[2026-08-19 17:05:15] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 17:05:15] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 17:05:15] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 17:05:15] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 17:05:15] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 17:05:15] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 17:05:15] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 17:05:15] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 17:05:15] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 17:05:15] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 17:05:15] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 17:05:15] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 17:05:15] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 17:05:15] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 17:05:15] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 17:05:15] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+[2026-08-19 17:33:24] [I] ConnectionAndroid: Device Removed With VID: 1256 PID: 26724
+[2026-08-19 17:33:24] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26720
+[2026-08-19 17:35:43] [I] ConnectionAndroid: Device Removed With VID: 1256 PID: 26720
+[2026-08-19 17:47:06] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26720
+[2026-08-19 17:47:11] [I] ConnectionAndroid: Device Removed With VID: 1256 PID: 26720
+[2026-08-19 17:47:11] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+----- Log started at 2026-08-19 17:48:25 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 17:48:25] [I] ConnectionWrapper: Connection Started
+[2026-08-19 17:48:25] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 17:48:25] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 17:48:25] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 17:48:25] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 17:48:25] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 17:48:25] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 17:48:25] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 17:48:25] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 17:48:25] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 17:48:25] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 17:48:25] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 17:48:25] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 17:48:25] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 17:48:25] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 17:48:25] [I] CvManager: **** waitAsObserved started
+[2026-08-19 17:48:25] [I] CvManager: **** waitAsObserved started
+[2026-08-19 17:48:25] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 17:48:25] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 17:48:25] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 17:48:25] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 17:48:25] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 17:48:25] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 17:48:25] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 17:48:25] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 17:48:25] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 17:48:25] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 17:48:25] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 17:48:25] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 17:48:25] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 17:48:25] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 17:48:25] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 17:48:25] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 17:57:31 ------
+Token Integration Hub Version: [2026-08-19 17:57:31] [I] ConnectionWrapper: createCommunication called2.5.5.0
+
+[2026-08-19 17:57:31] [I] ConnectionWrapper: Company Name: TOKEN FINTECH-------------------------------------------------
+
+[2026-08-19 17:57:31] [I] ConnectionWrapper: Connection Started
+[2026-08-19 17:57:31] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 17:57:32] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 17:57:32] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 17:57:32] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 17:57:32] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 17:57:32] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 17:57:32] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 17:57:32] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 17:57:32] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 17:57:32] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 17:57:32] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 17:57:32] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 17:57:32] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 17:57:32] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 17:57:32] [I] CvManager: **** waitAsObserved started
+[2026-08-19 17:57:32] [I] CvManager: **** waitAsObserved started
+[2026-08-19 17:57:32] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 17:57:32] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 17:57:32] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 17:57:32] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 17:57:32] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 17:57:32] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 17:57:32] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 17:57:32] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 17:57:32] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 17:57:32] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 17:57:32] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 17:57:32] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 17:57:32] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 17:57:32] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 17:57:32] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 17:57:32] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 18:07:28 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 18:07:28] [I] ConnectionWrapper: createCommunication called
+[2026-08-19 18:07:28] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 18:07:28] [I] ConnectionWrapper: Connection Started
+[2026-08-19 18:07:28] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 18:07:28] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 18:07:28] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 18:07:28] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 18:07:28] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 18:07:28] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 18:07:28] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 18:07:28] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 18:07:28] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 18:07:28] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 18:07:28] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 18:07:28] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 18:07:28] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 18:07:28] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 18:07:28] [I] CvManager: **** waitAsObserved started
+[2026-08-19 18:07:28] [I] CvManager: **** waitAsObserved started
+[2026-08-19 18:07:28] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 18:07:28] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 18:07:28] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 18:07:28] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 18:07:28] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 18:07:28] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 18:07:28] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 18:07:28] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 18:07:28] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 18:07:28] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 18:07:28] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 18:07:28] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 18:07:28] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 18:07:28] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 18:07:28] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 18:07:28] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 18:15:23 ------
+Token Integration Hub Version: [2026-08-19 18:15:23] [I] ConnectionWrapper: createCommunication called2.5.5.0
+
+-------------------------------------------------
+[2026-08-19 18:15:23] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 18:15:23] [I] ConnectionWrapper: Connection Started
+[2026-08-19 18:15:23] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 18:15:23] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 18:15:23] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 18:15:23] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 18:15:23] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 18:15:23] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 18:15:23] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 18:15:23] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 18:15:23] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 18:15:23] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 18:15:23] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 18:15:23] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 18:15:23] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 18:15:23] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 18:15:23] [I] CvManager: **** waitAsObserved started
+[2026-08-19 18:15:23] [I] CvManager: **** waitAsObserved started
+[2026-08-19 18:15:23] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 18:15:23] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 18:15:23] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 18:15:23] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 18:15:23] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 18:15:23] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 18:15:23] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 18:15:23] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 18:15:23] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 18:15:23] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 18:15:24] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 18:15:24] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 18:15:24] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 18:15:24] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 18:15:24] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 18:15:24] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 18:20:11 ------
+Token Integration Hub Version: [2026-08-19 18:20:11] [I] ConnectionWrapper: createCommunication called2.5.5.0
+
+-------------------------------------------------
+[2026-08-19 18:20:11] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 18:20:11] [I] ConnectionWrapper: Connection Started
+[2026-08-19 18:20:11] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 18:20:11] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 18:20:11] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 18:20:11] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 18:20:11] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 18:20:11] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 18:20:11] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 18:20:11] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 18:20:11] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 18:20:11] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 18:20:11] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 18:20:11] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 18:20:11] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 18:20:11] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 18:20:11] [I] CvManager: **** waitAsObserved started
+[2026-08-19 18:20:11] [I] CvManager: **** waitAsObserved started
+[2026-08-19 18:20:11] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 18:20:11] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 18:20:11] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 18:20:11] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 18:20:11] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 18:20:11] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 18:20:11] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 18:20:11] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 18:20:11] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 18:20:11] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 18:20:11] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 18:20:11] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 18:20:11] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 18:20:11] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 18:20:11] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 18:20:11] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 18:29:45 ------
+Token Integration Hub Version: 2.5.5.0[2026-08-19 18:29:45] [I] ConnectionWrapper: createCommunication called
+
+-------------------------------------------------
+[2026-08-19 18:29:45] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 18:29:45] [I] ConnectionWrapper: Connection Started
+[2026-08-19 18:29:45] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 18:29:45] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 18:29:45] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 18:29:45] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 18:29:45] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 18:29:45] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 18:29:45] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 18:29:45] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 18:29:45] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 18:29:45] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 18:29:45] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 18:29:45] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 18:29:45] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 18:29:45] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 18:29:45] [I] CvManager: **** waitAsObserved started
+[2026-08-19 18:29:45] [I] CvManager: **** waitAsObserved started
+[2026-08-19 18:29:45] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 18:29:45] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 18:29:45] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 18:29:45] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 18:29:45] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 18:29:45] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 18:29:45] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 18:29:45] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 18:29:45] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 18:29:45] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 18:29:45] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 18:29:45] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 18:29:45] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 18:29:45] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 18:29:45] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 18:29:45] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 18:45:28 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 18:45:28] [I] ConnectionWrapper: Connection Started
+[2026-08-19 18:45:28] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 18:45:28] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 18:45:28] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 18:45:28] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 18:45:28] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 18:45:28] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 18:45:28] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 18:45:28] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 18:45:28] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 18:45:28] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 18:45:28] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 18:45:28] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 18:45:28] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 18:45:28] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 18:45:28] [I] CvManager: **** waitAsObserved started
+[2026-08-19 18:45:28] [I] CvManager: **** waitAsObserved started
+[2026-08-19 18:45:28] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 18:45:28] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 18:45:28] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 18:45:28] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 18:45:28] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 18:45:28] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 18:45:28] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 18:45:28] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 18:45:28] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 18:45:28] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 18:45:28] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 18:45:28] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 18:45:28] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 18:45:28] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 18:45:28] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 18:45:28] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 18:55:24 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 18:55:24] [I] ConnectionWrapper: createCommunication called
+[2026-08-19 18:55:24] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 18:55:24] [I] ConnectionWrapper: Connection Started
+[2026-08-19 18:55:24] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 18:55:24] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 18:55:24] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 18:55:24] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 18:55:24] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 18:55:24] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 18:55:24] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 18:55:24] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 18:55:24] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 18:55:24] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 18:55:24] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 18:55:24] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 18:55:24] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 18:55:24] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 18:55:24] [I] CvManager: **** waitAsObserved started
+[2026-08-19 18:55:24] [I] CvManager: **** waitAsObserved started
+[2026-08-19 18:55:24] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 18:55:24] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 18:55:24] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 18:55:24] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 18:55:24] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 18:55:24] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 18:55:24] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 18:55:24] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 18:55:24] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 18:55:24] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 18:55:24] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 18:55:24] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 18:55:24] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 18:55:24] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 18:55:24] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 18:55:24] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 18:57:37 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 18:57:37] [I] ConnectionWrapper: createCommunication called
+[2026-08-19 18:57:37] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 18:57:37] [I] ConnectionWrapper: Connection Started
+[2026-08-19 18:57:37] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 18:57:37] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 18:57:37] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 18:57:37] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 18:57:37] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 18:57:37] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 18:57:37] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 18:57:37] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 18:57:37] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 18:57:37] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 18:57:37] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 18:57:37] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 18:57:37] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 18:57:37] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 18:57:37] [I] CvManager: **** waitAsObserved started
+[2026-08-19 18:57:37] [I] CvManager: **** waitAsObserved started
+[2026-08-19 18:57:37] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 18:57:37] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 18:57:37] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 18:57:37] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 18:57:37] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 18:57:37] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 18:57:37] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 18:57:37] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 18:57:37] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 18:57:37] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 18:57:37] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 18:57:37] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 18:57:37] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 18:57:37] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 18:57:37] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 18:57:37] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 19:03:34 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 19:03:34] [I] ConnectionWrapper: createCommunication called
+[2026-08-19 19:03:34] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 19:03:34] [I] ConnectionWrapper: Connection Started
+[2026-08-19 19:03:34] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 19:03:34] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 19:03:34] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 19:03:34] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 19:03:34] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 19:03:34] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 19:03:34] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 19:03:34] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 19:03:34] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 19:03:34] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 19:03:34] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 19:03:34] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 19:03:34] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 19:03:34] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 19:03:34] [I] CvManager: **** waitAsObserved started
+[2026-08-19 19:03:34] [I] CvManager: **** waitAsObserved started
+[2026-08-19 19:03:34] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 19:03:34] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 19:03:34] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 19:03:34] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 19:03:34] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 19:03:34] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 19:03:34] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 19:03:34] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 19:03:34] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 19:03:34] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 19:03:34] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 19:03:34] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 19:03:34] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 19:03:34] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 19:03:34] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 19:03:34] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 19:13:57 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 19:13:57] [I] ConnectionWrapper: createCommunication called
+[2026-08-19 19:13:57] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 19:13:57] [I] ConnectionWrapper: Connection Started
+[2026-08-19 19:13:57] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 19:13:57] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 19:13:57] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 19:13:57] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 19:13:57] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 19:13:57] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 19:13:57] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 19:13:57] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 19:13:57] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 19:13:57] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 19:13:57] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 19:13:57] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 19:13:57] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 19:13:57] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 19:13:57] [I] CvManager: **** waitAsObserved started
+[2026-08-19 19:13:57] [I] CvManager: **** waitAsObserved started
+[2026-08-19 19:13:57] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 19:13:57] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 19:13:57] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 19:13:57] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 19:13:57] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 19:13:57] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 19:13:57] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 19:13:57] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 19:13:57] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 19:13:57] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 19:13:57] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 19:13:57] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 19:13:57] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 19:13:57] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 19:13:57] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 19:13:57] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 19:21:05 ------
+Token Integration Hub Version: [2026-08-19 19:21:05] [I] ConnectionWrapper: createCommunication called2.5.5.0
+
+[2026-08-19 19:21:05] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+-------------------------------------------------
+[2026-08-19 19:21:05] [I] ConnectionWrapper: Connection Started
+[2026-08-19 19:21:05] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 19:21:05] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 19:21:05] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 19:21:05] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 19:21:05] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 19:21:05] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 19:21:05] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 19:21:05] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 19:21:05] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 19:21:05] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 19:21:05] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 19:21:05] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 19:21:05] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 19:21:05] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 19:21:05] [I] CvManager: **** waitAsObserved started
+[2026-08-19 19:21:05] [I] CvManager: **** waitAsObserved started
+[2026-08-19 19:21:05] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 19:21:05] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 19:21:05] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 19:21:05] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 19:21:05] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 19:21:05] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 19:21:05] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 19:21:05] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 19:21:05] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 19:21:05] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 19:21:05] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 19:21:05] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 19:21:05] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 19:21:05] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 19:21:05] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 19:21:05] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 19:32:55 ------
+Token Integration Hub Version: 2.5.5.0
+-------------------------------------------------
+[2026-08-19 19:32:55] [I] ConnectionWrapper: createCommunication called
+[2026-08-19 19:32:55] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 19:32:55] [I] ConnectionWrapper: Connection Started
+[2026-08-19 19:32:55] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 19:32:55] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 19:32:55] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 19:32:55] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 19:32:55] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 19:32:55] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 19:32:55] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 19:32:55] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 19:32:55] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 19:32:55] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 19:32:55] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 19:32:55] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 19:32:55] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 19:32:55] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 19:32:55] [I] CvManager: **** waitAsObserved started
+[2026-08-19 19:32:55] [I] CvManager: **** waitAsObserved started
+[2026-08-19 19:32:55] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 19:32:55] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 19:32:55] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 19:32:55] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 19:32:55] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 19:32:55] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 19:32:55] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 19:32:55] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 19:32:55] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 19:32:55] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 19:32:55] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 19:32:55] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 19:32:55] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 19:32:55] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 19:32:55] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 19:32:55] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 19:41:18 ------
+Token Integration Hub Version: [2026-08-19 19:41:18] [I] ConnectionWrapper: createCommunication called2.5.5.0
+
+-------------------------------------------------
+[2026-08-19 19:41:18] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 19:41:18] [I] ConnectionWrapper: Connection Started
+[2026-08-19 19:41:18] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 19:41:18] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 19:41:18] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 19:41:18] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 19:41:18] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 19:41:18] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 19:41:18] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 19:41:18] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 19:41:18] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 19:41:18] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 19:41:18] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 19:41:18] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 19:41:18] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 19:41:18] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 19:41:18] [I] CvManager: **** waitAsObserved started
+[2026-08-19 19:41:18] [I] CvManager: **** waitAsObserved started
+[2026-08-19 19:41:18] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 19:41:18] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 19:41:18] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 19:41:18] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 19:41:18] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 19:41:18] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 19:41:18] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 19:41:18] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 19:41:18] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 19:41:18] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 19:41:18] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 19:41:18] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 19:41:18] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 19:41:18] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 19:41:18] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 19:41:18] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 20:07:29 ------
+[2026-08-19 20:07:29] [I] ConnectionWrapper: createCommunication calledToken Integration Hub Version: 2.5.5.0
+
+-------------------------------------------------
+[2026-08-19 20:07:29] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 20:07:29] [I] ConnectionWrapper: Connection Started
+[2026-08-19 20:07:29] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 20:07:29] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 20:07:29] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 20:07:29] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 20:07:29] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 20:07:29] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 20:07:29] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 20:07:29] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 20:07:29] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 20:07:29] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 20:07:29] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 20:07:29] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 20:07:29] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 20:07:29] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 20:07:29] [I] CvManager: **** waitAsObserved started
+[2026-08-19 20:07:29] [I] CvManager: **** waitAsObserved started
+[2026-08-19 20:07:29] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 20:07:29] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 20:07:29] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 20:07:29] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 20:07:29] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 20:07:29] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 20:07:29] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 20:07:29] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 20:07:29] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 20:07:29] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 20:07:29] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 20:07:29] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 20:07:29] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 20:07:29] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 20:07:29] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 20:07:29] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 20:14:01 ------
+Token Integration Hub Version: [2026-08-19 20:14:01] [I] ConnectionWrapper: createCommunication called2.5.5.0
+
+-------------------------------------------------
+[2026-08-19 20:14:01] [I] ConnectionWrapper: Company Name: TOKEN FINTECH
+[2026-08-19 20:14:01] [I] ConnectionWrapper: Connection Started
+[2026-08-19 20:14:01] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 20:14:01] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 20:14:01] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 20:14:01] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 20:14:01] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 20:14:01] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 20:14:01] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 20:14:01] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 20:14:01] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 20:14:01] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 20:14:01] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 20:14:01] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 20:14:01] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 20:14:01] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 20:14:01] [I] CvManager: **** waitAsObserved started
+[2026-08-19 20:14:01] [I] CvManager: **** waitAsObserved started
+[2026-08-19 20:14:01] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 20:14:01] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 20:14:01] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 20:14:01] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 20:14:01] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 20:14:01] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 20:14:01] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 20:14:01] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 20:14:01] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 20:14:01] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 20:14:01] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 20:14:01] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 20:14:01] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 20:14:01] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 20:14:01] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 20:14:01] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+----- Log started at 2026-08-19 20:29:37 ------
+Token Integration Hub Version: [2026-08-19 20:29:37] [I] ConnectionWrapper: createCommunication called2.5.5.0
+
+[2026-08-19 20:29:37] [I] ConnectionWrapper: Company Name: TOKEN FINTECH-------------------------------------------------
+
+[2026-08-19 20:29:37] [I] ConnectionWrapper: Connection Started
+[2026-08-19 20:29:37] [I] ConnectionWrapper: DLL Version: 2.5.5.0
+[2026-08-19 20:29:37] [I] ConnectionAndroid: Connected Device Count : 6
+[2026-08-19 20:29:37] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-19 20:29:37] [I] ConnectionAndroid: VID: 1256 PID: 26724
+[2026-08-19 20:29:37] [I] ConnectionAndroid: VID: 1008 PID: 2967
+[2026-08-19 20:29:37] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 20:29:37] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 20:29:37] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-19 20:29:37] [I] ConnectionAndroid: Handle Part Called
+[2026-08-19 20:29:37] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-19 20:29:37] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-19 20:29:37] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-19 20:29:37] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-19 20:29:37] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-19 20:29:37] [I] CvManager: **** waitAsObserved started
+[2026-08-19 20:29:37] [I] CvManager: **** waitAsObserved started
+[2026-08-19 20:29:37] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-19 20:29:37] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-19 20:29:37] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 20:29:37] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-19 20:29:37] [I] Connection: Device State Callback Is Initialized
+[2026-08-19 20:29:37] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-19 20:29:37] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-19 20:29:37] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 20:29:37] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-19 20:29:37] [I] Connection: Serial In Callback Is Initialized
+[2026-08-19 20:29:37] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-19 20:29:37] [I] ConnectionAndroid: Device Added With VID: 1256 PID: 26724
+[2026-08-19 20:29:37] [I] ConnectionAndroid: Device Added With VID: 1008 PID: 2967
+[2026-08-19 20:29:37] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-19 20:29:37] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-19 20:29:37] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973

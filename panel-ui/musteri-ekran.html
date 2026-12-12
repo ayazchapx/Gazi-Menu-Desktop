@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: gm-media:; font-src 'self' data:; media-src 'self' blob: gm-media:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Müşteri Ekranı | Gazi Menü</title>
+  <link rel="stylesheet" href="css/vendor/tailwind-panel.css">
+  <link rel="stylesheet" href="css/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/vendor/plus-jakarta-sans.css">
+  <style>
+    html, body { touch-action: manipulation; width: 100%; height: 100%; margin: 0; padding: 0; overflow: hidden; }
+    html { position: fixed; inset: 0; }
+    body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background-color: #f8fafc; height: 100vh; height: 100dvh; width: 100vw; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .fade-enter { animation: gmMeFadeIn 0.4s ease-in forwards; }
+    @keyframes gmMeFadeIn { from { opacity: 0; transform: scale(0.98); } to { opacity: 1; transform: scale(1); } }
+    @keyframes gmMeBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+    .gm-me-bounce { animation: gmMeBounce 1.4s ease-in-out infinite; }
+    .is-hidden { display: none !important; }
+    .rounded-\[40px\] { border-radius: 40px; }
+    .shadow-indigo-500\/50 { --tw-shadow-color: rgb(99 102 241 / 0.5); box-shadow: 0 25px 50px -12px var(--tw-shadow-color, rgb(99 102 241 / 0.5)); }
+    .rotate-3 { transform: rotate(3deg); }
+    .-rotate-3 { transform: rotate(-3deg); }
+    #gm-me-adisyon {
+      min-height: 0;
+      height: 100%;
+    }
+    #gm-me-panel {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      min-height: 0;
+      overflow: hidden;
+    }
+    #gm-me-list {
+      flex: 1 1 0% !important;
+      height: 0 !important;
+      min-height: 0 !important;
+      overflow: hidden !important;
+      position: relative;
+    }
+    #gm-me-list-inner {
+      transform: translate3d(0, 0, 0);
+      transition: none;
+    }
+    .gm-me-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      background: #0f172a;
+      z-index: 1;
+    }
+    .gm-me-has-video #gm-me-idle-welcome,
+    .gm-me-has-video #gm-me-idle-footer,
+    .gm-me-has-video #gm-me-left-thanks {
+      display: none !important;
+    }
+    .gm-me-brand-foot {
+      margin-top: 0.65rem;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #cbd5e1;
+    }
+    .gm-me-brand-header {
+      margin: 0;
+      padding-left: 1.5rem;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.78);
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body class="flex bg-slate-100 h-screen w-screen relative">
+
+  <!-- Boşta -->
+  <div id="gm-me-idle" class="w-full h-full flex flex-col items-center justify-center bg-white fade-enter absolute inset-0 z-50 overflow-hidden">
+    <video id="gm-me-idle-video" class="gm-me-video is-hidden" muted loop playsinline autoplay preload="auto"></video>
+    <div id="gm-me-idle-welcome" class="text-center relative z-10">
+      <div class="w-32 h-32 bg-indigo-600 rounded-[40px] shadow-2xl shadow-indigo-500/50 flex items-center justify-center mx-auto mb-8 transform rotate-3">
+        <i class="fa-solid fa-mug-hot text-6xl text-white -rotate-3"></i>
+      </div>
+      <h1 class="text-6xl font-black text-slate-800 tracking-tighter mb-4">HOŞGELDİNİZ</h1>
+      <p id="gm-me-isletme" class="text-2xl font-bold text-slate-400 uppercase tracking-widest is-hidden"></p>
+    </div>
+    <div id="gm-me-idle-footer" class="absolute bottom-10 text-center w-full z-10">
+      <p class="text-sm font-bold text-slate-300 uppercase tracking-widest">Siparişleriniz bu ekrana yansıtılacaktır</p>
+      <p class="gm-me-brand-foot">Gazi Menü</p>
+    </div>
+  </div>
+
+  <!-- Sipariş: sol video/teşekkür + sağ adisyon -->
+  <div id="gm-me-adisyon" class="w-full h-full flex is-hidden absolute inset-0 fade-enter min-h-0">
+    <div id="gm-me-left" class="w-1/2 h-full bg-slate-900 flex flex-col items-center justify-center relative overflow-hidden">
+      <video id="gm-me-left-video" class="gm-me-video is-hidden" muted loop playsinline autoplay preload="auto"></video>
+      <div class="absolute inset-0 opacity-20 z-0" id="gm-me-left-pattern" style="background-image:repeating-linear-gradient(45deg,transparent,transparent 12px,rgba(255,255,255,.06) 12px,rgba(255,255,255,.06) 24px)"></div>
+      <div id="gm-me-left-thanks" class="relative z-10 text-center px-6">
+        <i class="fa-solid fa-receipt text-8xl text-indigo-500 mb-8 gm-me-bounce"></i>
+        <h2 class="text-5xl font-black text-white tracking-tighter uppercase">SİPARİŞİNİZ</h2>
+        <p class="text-xl text-slate-400 font-bold mt-2">Bizi tercih ettiğiniz için teşekkürler!</p>
+      </div>
+    </div>
+
+    <div id="gm-me-panel" class="w-1/2 h-full bg-white flex flex-col border-l border-slate-200 min-h-0 overflow-hidden">
+      <div class="p-8 bg-indigo-600 text-white flex justify-between items-center shadow-md z-10 flex-shrink-0">
+        <div>
+          <span id="gm-me-kat" class="text-sm font-black uppercase tracking-widest text-indigo-200 block mb-1 is-hidden"></span>
+          <span class="text-xs font-bold uppercase tracking-widest text-indigo-200 block">Masa</span>
+          <h2 id="gm-me-masa" class="text-3xl font-black uppercase">MASA --</h2>
+        </div>
+        <p class="gm-me-brand-header">Gazi Menü</p>
+      </div>
+
+      <div id="gm-me-list" class="flex-1 min-h-0 overflow-hidden no-scrollbar p-8 bg-slate-50">
+        <div id="gm-me-list-inner" class="space-y-4 will-change-transform"></div>
+      </div>
+
+      <div class="p-8 bg-white shadow-[0_-10px_40px_rgba(0,0,0,0.05)] z-10 border-t border-slate-100 flex-shrink-0">
+        <div class="flex justify-between items-center mb-2">
+          <span class="text-lg font-bold text-slate-400 uppercase tracking-wider">Ara Toplam</span>
+          <span id="gm-me-ara" class="text-xl font-bold text-slate-600">0.00 ₺</span>
+        </div>
+        <div class="flex justify-between items-center mb-4">
+          <span class="text-lg font-bold text-rose-400 uppercase tracking-wider">İndirim</span>
+          <span id="gm-me-ind" class="text-xl font-bold text-rose-500">- 0.00 ₺</span>
+        </div>
+        <div id="gm-me-row-srv" class="flex justify-between items-center mb-2 is-hidden">
+          <span class="text-lg font-bold text-slate-400 uppercase tracking-wider">Servis</span>
+          <span id="gm-me-srv" class="text-xl font-bold text-slate-600">0.00 ₺</span>
+        </div>
+        <div id="gm-me-row-odenen" class="flex justify-between items-center mb-4 is-hidden">
+          <span class="text-lg font-bold text-slate-400 uppercase tracking-wider">Ödenen</span>
+          <span id="gm-me-odenen" class="text-xl font-bold text-slate-600">0.00 ₺</span>
+        </div>
+        <div class="flex justify-between items-end border-t border-slate-200 pt-4">
+          <span class="text-2xl font-black text-slate-800 uppercase tracking-tighter">ÖDENECEK TUTAR</span>
+          <span id="gm-me-kalan" class="text-6xl font-black text-indigo-600">0.00 ₺</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/gm-esc.js"></script>
+  <script src="js/musteri-ekran.js"></script>
+</body>
+</html>

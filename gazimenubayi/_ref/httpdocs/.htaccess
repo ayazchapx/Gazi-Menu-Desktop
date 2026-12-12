@@ -1,0 +1,118 @@
+# BiFatura API — POST gövdesi 301 yönlendirmede kaybolmasın
+RewriteRule ^api/(orderStatus|paymentMethods|orders|invoiceLinkUpdate|orderCargoUpdate)/?$ api/$1/index.php [L,QSA,NC]
+
+# BiFatura OpenCart REST Admin API (opencart/ modülü ile aynı yollar)
+RewriteRule ^api/rest_admin/orders/invoice/([0-9]+)/?$ api/rest_admin/index.php?action=invoice&id=$1 [L,QSA,NC]
+RewriteRule ^api/rest_admin/trackingnumber/([0-9]+)/?$ api/rest_admin/index.php?action=tracking&id=$1 [L,QSA,NC]
+RewriteRule ^api/rest_admin/order_status/([0-9]+)/?$ api/rest_admin/index.php?action=orderstatus&id=$1 [L,QSA,NC]
+RewriteRule ^api/rest_admin/orders/details/?$ api/rest_admin/index.php?action=orders_details [L,QSA,NC]
+RewriteRule ^api/rest_admin/orders/([0-9]+)/?$ api/rest_admin/index.php?action=order&id=$1 [L,QSA,NC]
+RewriteRule ^api/rest_admin/paymentmethods/?$ api/rest_admin/index.php?action=paymentmethods [L,QSA,NC]
+RewriteRule ^api/rest_admin/orders/?$ api/rest_admin/index.php?action=orders [L,QSA,NC]
+
+RewriteEngine On
+
+# Markalı HTTP hata sayfaları
+ErrorDocument 400 /error.php
+ErrorDocument 401 /error.php
+ErrorDocument 403 /error.php
+ErrorDocument 404 /404.php
+ErrorDocument 405 /error.php
+ErrorDocument 408 /error.php
+ErrorDocument 413 /error.php
+ErrorDocument 429 /error.php
+ErrorDocument 500 /error.php
+ErrorDocument 501 /error.php
+ErrorDocument 502 /error.php
+ErrorDocument 503 /error.php
+ErrorDocument 504 /error.php
+
+# 2026-08-24 güvenlik: test-seed, bak*, md, panel vendor
+RewriteRule ^test-seed-siparis-musteri - [F,L,NC]
+RewriteRule \.bak - [F,L,NC]
+RewriteRule \.(md)$ - [F,L,NC]
+
+
+# Hassas dosyalar — doğrudan HTTP erişimini engelle (.env sızıntısı vb.)
+<IfModule mod_authz_core.c>
+    <FilesMatch "^\.env">
+        Require all denied
+    </FilesMatch>
+    <FilesMatch "\.(sql|bak|old|log|ini|conf|config|yml|yaml)$">
+        Require all denied
+    </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+    <FilesMatch "^\.env">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+</IfModule>
+RewriteRule (^|/)\.env(\.|$) - [F,L,NC]
+RewriteRule (^|/)composer\.(json|lock)$ - [F,L,NC]
+
+# Include-only bootstrap dosyalarına doğrudan erişim
+RewriteRule ^(?:panel|bayi)/baglan\.php$ - [F,L,NC]
+
+# Tarayıcı varsayılan /favicon.ico → admin panel favicon dosyası
+RewriteRule ^favicon\.ico$ favicon.php [L]
+
+# Dinamik sitemap (statik sitemap.xml yok / yok sayılır)
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+# _system icinde sadece kritik migration/bootstrap scriptlerini kapat
+RewriteRule ^_system/(?:migrate_admin_users|migrate_reklam_alani|migrate_duyurular|migrate_iletisim|migrate_urunler|update_settings_schema|update_admin_roles|seed_modules|setup_logs|setup_security)\.php$ - [F,L,NC]
+
+# Eski URL'ler — tarayıcı adres çubuğunda /panel/... görünsün (Apache)
+RewriteRule ^panel/pos(?:/(.*))?$ /panel/$1 [R=301,L,NC,QSA]
+RewriteRule ^poscift/(.*)$ /panel/$1 [R=301,L,NC,QSA]
+RewriteRule ^pos38/(.*)$ /panel/$1 [R=301,L,NC,QSA]
+RewriteRule ^pos/(.*)$ /panel/$1 [R=301,L,NC,QSA]
+RewriteRule ^pos/?$ /panel/ [R=301,L,NC,QSA]
+
+# Eski .php URL'leri uzantısız adrese yönlendir (panel/admin/bayi/menu/api hariç)
+RewriteCond %{THE_REQUEST} \s/+index\.php[\s?] [NC]
+RewriteRule ^ / [R=301,L,QSA]
+
+RewriteRule ^cozum-ortaklarimiz/?$ /referanslar [R=301,L,NC,QSA]
+
+# Blog yazı detayı: /blog/yazi-slug
+RewriteRule ^blog/([a-z0-9][a-z0-9-]*)/?$ blog-detay.php?slug=$1 [L,QSA,NC]
+
+RewriteCond %{THE_REQUEST} \s/+([^\s?]+)\.php[\s?] [NC]
+RewriteCond %1 !^(panel|admin|bayi|hub|menu|api|_system)(/|$) [NC]
+RewriteCond %1 !^favicon$ [NC]
+RewriteCond %1 !^og$ [NC]
+RewriteCond %1 !^sitemap$ [NC]
+RewriteRule ^ /%1 [R=301,L,NE,QSA]
+
+# 1. Dosya var mı kontrol et, yoksa arkada .php ekle
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [L]
+
+PassengerEnabled off
+
+# Gzip / sıkıştırma
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+# Statik asset önbelleği (CSS/JS/font/görsel)
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 7 days"
+    ExpiresByType application/javascript "access plus 7 days"
+    ExpiresByType image/png "access plus 30 days"
+    ExpiresByType image/jpeg "access plus 30 days"
+    ExpiresByType image/webp "access plus 30 days"
+    ExpiresByType image/svg+xml "access plus 30 days"
+    ExpiresByType image/gif "access plus 30 days"
+    ExpiresByType font/woff2 "access plus 30 days"
+    ExpiresByType font/woff "access plus 30 days"
+</IfModule>
+<IfModule mod_headers.c>
+    <FilesMatch "\.(css|js|png|jpe?g|gif|webp|svg|woff2?|ico)$">
+        Header set Cache-Control "public, max-age=604800, stale-while-revalidate=86400"
+    </FilesMatch>
+</IfModule>

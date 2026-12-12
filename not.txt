@@ -1,0 +1,6 @@
+iyzico sanal pos eklenecek iframe olmayacak
+
+
+mutfak fişinde garson adı yazacak
+
+personel yönetimi kısmından personel hesabı pasife alınırsa, mobilden webden falan otomatik çıkış yaptırılacak.

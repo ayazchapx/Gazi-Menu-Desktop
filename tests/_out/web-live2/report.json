@@ -1,0 +1,183 @@
+[
+  {
+    "label": "giris-mobil-390",
+    "url": "https://gazimenu.com.tr/panel/giris",
+    "title": "Kurumsal Giriş | GaziMenu",
+    "body": "Ana Sayfaya Dön GAZİMENU | POS Yönetim paneline erişmek için giriş yapın. QR ile giriş yalnızca bilgisayarda görünür. Telefondaki Gazi Menü uygulamasından bilgisayardaki kodu okutun veya aşağıdan şifre ile girin. Kullanıcı Adı Şifre Şifremi Unuttum? Oturumumu açık tut Sisteme Giriş Yap Hesabınız yok mu? Kayıt olun © 2026 GaziMenu Tüm Hakları Saklıdır",
+    "shot": "tests/_out/web-live2/00-giris-mobil-390.png",
+    "qr": {
+      "hasQrText": false,
+      "display": "no-el"
+    }
+  },
+  {
+    "label": "dashboard-sayilar",
+    "url": "https://gazimenu.com.tr/panel/index.php",
+    "title": "Dashboard | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/01-dashboard-sayilar.png",
+    "dash": {
+      "bekleyen57": true,
+      "snippet": [
+        "BEKLEYEN SİPARİŞ\n\n57\n\nMasa Durumu\n3 DOLU · 37 BO",
+        "BEKLEYEN\nBigel\nPaket sipariş\nTrendyol Go Yemek\nG"
+      ],
+      "ciro": [
+        "2.444,00"
+      ]
+    }
+  },
+  {
+    "label": "ayarlar-2fa",
+    "url": "https://gazimenu.com.tr/panel/ayarlar?sekme=2fa",
+    "title": "İşletme Ayarları | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/02-ayarlar-2fa.png"
+  },
+  {
+    "label": "ayarlar-hub",
+    "url": "https://gazimenu.com.tr/panel/ayarlar?sekme=hub",
+    "title": "İşletme Ayarları | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/03-ayarlar-hub.png"
+  },
+  {
+    "label": "ayarlar-platform",
+    "url": "https://gazimenu.com.tr/panel/ayarlar?sekme=platform",
+    "title": "İşletme Ayarları | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/04-ayarlar-platform.png"
+  },
+  {
+    "label": "ayarlar-platform-kampanya",
+    "url": "https://gazimenu.com.tr/panel/ayarlar?sekme=platform-kampanya",
+    "title": "İşletme Ayarları | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/05-ayarlar-platform-kampanya.png"
+  },
+  {
+    "label": "ayarlar-self-servis",
+    "url": "https://gazimenu.com.tr/panel/ayarlar?sekme=self-servis",
+    "title": "İşletme Ayarları | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/06-ayarlar-self-servis.png"
+  },
+  {
+    "label": "ayarlar-mutfak-yazici",
+    "url": "https://gazimenu.com.tr/panel/ayarlar?sekme=mutfak-yazici",
+    "title": "İşletme Ayarları | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/07-ayarlar-mutfak-yazici.png"
+  },
+  {
+    "label": "ayarlar-kiosk",
+    "url": "https://gazimenu.com.tr/panel/ayarlar?sekme=kiosk",
+    "title": "İşletme Ayarları | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/08-ayarlar-kiosk.png"
+  },
+  {
+    "label": "fatura-kurumsal",
+    "url": "https://gazimenu.com.tr/panel/ayarlar?sekme=fatura",
+    "title": "İşletme Ayarları | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/09-fatura-kurumsal.png"
+  },
+  {
+    "label": "fatura-sahis",
+    "url": "https://gazimenu.com.tr/panel/ayarlar?sekme=fatura",
+    "title": "İşletme Ayarları | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/10-fatura-sahis.png"
+  },
+  {
+    "label": "recete-goruntule-modal",
+    "url": "https://gazimenu.com.tr/panel/urun-recete-goruntule",
+    "title": "Reçeteler | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/11-recete-goruntule-modal.png"
+  },
+  {
+    "label": "mutfak-ekrani",
+    "url": "https://gazimenu.com.tr/panel/index.php?durum=yetkisiz_erisim",
+    "title": "Dashboard | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/12-mutfak-ekrani.png"
+  },
+  {
+    "label": "mutfak-siparis-tahta",
+    "url": "https://gazimenu.com.tr/panel/mutfak-siparis-tahta",
+    "title": "",
+    "body": "Sayfa bulunamadi.xxx",
+    "shot": "tests/_out/web-live2/13-mutfak-siparis-tahta.png"
+  },
+  {
+    "label": "masa-3-detay",
+    "url": "https://gazimenu.com.tr/panel/masa-detay?id=159",
+    "title": "Adisyon: Ana Salon · Masa 3 | GaziMenu",
+    "body": "GAZIMENU POS ADİSYON ● İnternet BAĞLI ● ÖKC Entegrasyonu AKTİF ● Sunucu BAĞLI Gazi Cafe ADMIN Yeni İkram İade Böl İskonto Servis Yazdır İptal ANA SALON Masa 3 CANLI ○ BOŞ GEÇMİŞ NOT GARSON: demo a Demo buglem DJ Demo garson demo Gazi Cafe Kasiyer Payn Kolay Ürün 1 adet × 200,00 ₺ Gazi Cafe 11:30 200,00 ₺ Öde Ürün 1 adet × 200,00 ₺ Gazi Cafe 11:30 200,00 ₺ Öde Ürün 1 adet × 300,00 ₺ Gazi Cafe 11:30",
+    "shot": "tests/_out/web-live2/14-masa-3-detay.png"
+  },
+  {
+    "label": "urun-detay-ilk",
+    "url": "https://gazimenu.com.tr/panel/urunler",
+    "title": "Ürünler | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/15-urun-detay-ilk.png"
+  },
+  {
+    "label": "ziyaretci-analiz-chart",
+    "url": "https://gazimenu.com.tr/panel/menu-ziyaretci-analiz",
+    "title": "Menü Ziyaretçi Analizi | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/16-ziyaretci-analiz-chart.png",
+    "chartHits": [
+      {
+        "url": "https://gazimenu.com.tr/panel/assets/vendor/chartjs/chart.umd.min.js@4.4.1/dist/chart.umd.min.js",
+        "status": 404
+      },
+      {
+        "url": "https://gazimenu.com.tr/panel/assets/vendor/apexcharts/apexcharts.min.js",
+        "status": 200
+      },
+      {
+        "url": "https://gazimenu.com.tr/panel/assets/vendor/chartjs/chart.umd.min.js",
+        "status": 200
+      }
+    ]
+  },
+  {
+    "label": "bigel-alt-sayfa",
+    "url": "https://gazimenu.com.tr/panel/bigelpanel/kitchen.php",
+    "title": "Mutfak (KDS) | GaziPaket",
+    "body": "G GAZIPAKET RESTORAN DURUMU Açık (Sipariş Alıyor) Yoğun Kapalı ANA MENU Dashboard OPERASYON Mutfak (KDS) Canli Siparisler Urun ve Menu Kampanyalar YONETİM Gecmis Siparisler Degerlendirmeler Ciro ve Raporlar Senkron Sağlığı KVKK / Uyum Denetim Günlüğü Sistem Ayarlari Hizmet bölgeleri PANEL GaziMenuye Don B Gazi Cafe BİGEL YONETİM MUTFAK Hazırlık Ekranı (KDS) Sadece onaylı ve hazırlanmakta olan sipa",
+    "shot": "tests/_out/web-live2/17-bigel-alt-sayfa.png"
+  },
+  {
+    "label": "personel-tarih",
+    "url": "https://gazimenu.com.tr/panel/personel-rapor",
+    "title": "Profesyonel Personel Raporu | GaziMenu",
+    "body": "GAZİMENU Yeni sürüm GaziMenu v2 Yayında Kurumsal panel ve akıllı menü deneyimi. Canlı Bigel Yemek Aktif Paket sipariş ve kurye yönetimi. YÖNETİM Dashboard Operasyon Masalar Hızlı Sipariş Siparişler Paket Siparişler Çağrılar Hesap İstekleri İstek Parçalar Self Servis (Kasa) İçerik Yönetimi Ürünler Nargile Ai Foto Reçeteler Toplu Stok Toplu Ürün Aktar Kategoriler Normal Varyasyonlar TV Menü Ayarları",
+    "shot": "tests/_out/web-live2/18-personel-tarih.png",
+    "dates": {
+      "inputs": [
+        {
+          "name": "filtre",
+          "value": "ozel",
+          "type": "hidden"
+        },
+        {
+          "name": "baslangic",
+          "value": "2026-08-01",
+          "type": "date"
+        },
+        {
+          "name": "bitis",
+          "value": "2026-08-24",
+          "type": "date"
+        }
+      ],
+      "text": null
+    }
+  }
+]

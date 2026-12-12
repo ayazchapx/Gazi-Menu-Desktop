@@ -1,0 +1,160 @@
+2026-05-23 15:56:13,999 - ERROR - PageSpeed Hatası: http://www.kayserimobilya.net/ - Kod: 400
+2026-05-23 15:58:53,284 - ERROR - PageSpeed Hatası: http://www.elitra.com.tr/ - Kod: 400
+2026-05-23 16:01:55,164 - ERROR - PageSpeed Hatası: http://www.haconceptmobilya.com/ - Kod: 400
+2026-05-23 16:04:02,083 - ERROR - PageSpeed Hatası: http://www.baykan.com.tr/ - Kod: 500
+2026-05-23 16:07:59,688 - ERROR - PageSpeed Hatası: http://www.yargiofis.com/ - Kod: 400
+2026-05-23 16:09:27,333 - ERROR - PageSpeed Hatası: https://m.facebook.com/843713125826324/ - Kod: 500
+2026-05-23 16:11:37,974 - ERROR - PageSpeed Asenkron Patlama (https://www.enzahome.com.tr/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)
+2026-05-23 16:11:57,849 - ERROR - PageSpeed Hatası: http://nessihome.com/ - Kod: 400
+2026-05-23 16:12:17,364 - ERROR - PageSpeed Hatası: https://vindamobilya.com/ - Kod: 400
+2026-05-23 16:14:15,186 - ERROR - PageSpeed Asenkron Patlama (http://www.kaymek.com.tr/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)
+2026-05-23 16:15:58,470 - ERROR - PageSpeed Asenkron Patlama (http://www.kaymek.com/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)
+2026-05-23 16:16:18,248 - ERROR - PageSpeed Hatası: https://www.kaymek.com.tr/tr/10/Iletisim-Bilgileri.html - Kod: 400
+2026-05-23 16:18:05,371 - ERROR - PageSpeed Hatası: https://www.instagram.com/mobilyatamiri.kayseri - Kod: 500
+2026-05-23 16:18:25,531 - ERROR - PageSpeed Hatası: http://asyamobilyamontajteknikservis.net/?utm_source=gmb&utm_medium=referral - Kod: 400
+2026-05-23 16:31:33,239 - ERROR - PageSpeed Asenkron Patlama (http://www.yatasbedding.com.tr/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)
+2026-05-23 16:38:10,554 - ERROR - PageSpeed Hatası: http://www.damlamutfak.com.tr/ - Kod: 400
+2026-05-23 16:39:15,165 - ERROR - PageSpeed Hatası: https://www.instagram.com/sarmaskmobilya_tr?igsh=djZxMGVrYTF4eHo1 - Kod: 500
+2026-05-23 16:39:43,268 - ERROR - PageSpeed Hatası: https://www.kelebekmutfak.com.tr/ - Kod: 400
+2026-05-23 16:42:40,722 - ERROR - PageSpeed Hatası: http://www.fatihahsap.com/ - Kod: 400
+2026-05-23 16:46:01,640 - ERROR - PageSpeed Asenkron Patlama (http://www.memorial.com.tr/hastane-ve-tip-merkezleri/kayseri/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)
+2026-05-23 16:47:34,259 - ERROR - PageSpeed Hatası: https://www.facebook.com/groups/759399941327892 - Kod: 500
+2026-05-23 16:47:55,122 - ERROR - PageSpeed Hatası: http://www.profiksmedikal.com/ - Kod: 400
+2026-05-23 16:50:45,979 - ERROR - PageSpeed Asenkron Patlama (https://dentermis.com.tr/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)
+2026-05-23 16:54:27,656 - ERROR - PageSpeed Hatası: http://meysuoutlet.com.tr/ - Kod: 400
+2026-05-23 16:54:56,781 - ERROR - PageSpeed Hatası: http://www.kayseriacil.com/ - Kod: 400
+2026-05-23 16:56:51,190 - ERROR - PageSpeed Hatası: http://www.erciyeshastanesi.com.tr/ - Kod: 400
+2026-05-23 16:59:26,217 - ERROR - PageSpeed Hatası: http://www.haticeacademy.com/ - Kod: 400
+2026-05-23 17:03:50,450 - ERROR - PageSpeed Hatası: https://kayseri.sekaguzellikmerkezi.com/ - Kod: 400
+2026-05-23 17:04:30,385 - ERROR - PageSpeed Hatası: https://www.hospitadent.com/ - Kod: 500
+2026-05-23 17:06:15,208 - ERROR - PageSpeed Hatası: https://instagram.com/cepcilinic?igshid=OGQ5ZDc2ODk2ZA%3D%3D&utm_source=qr - Kod: 500
+2026-05-23 17:29:47,160 - ERROR - PageSpeed Hatası: https://www.implantart.com.tr/ - Kod: 400
+2026-05-23 17:35:38,621 - ERROR - PageSpeed Hatası: https://www.instagram.com/dermavisekayseri/ - Kod: 500
+2026-05-23 17:37:58,488 - ERROR - PageSpeed Hatası: https://www.instagram.com/enlivaluxury_/ - Kod: 500
+2026-05-23 17:38:20,411 - ERROR - PageSpeed Hatası: http://www.instagram.com/beautyportkayseri - Kod: 500
+2026-05-23 17:40:03,162 - ERROR - PageSpeed Hatası: https://www.deryabuldukbeauty.com/ - Kod: 400
+2026-05-23 17:42:52,568 - ERROR - PageSpeed Hatası: http://instagram.com/nasipticaretkayseri - Kod: 500
+2026-05-23 17:43:27,283 - ERROR - PageSpeed Hatası: http://www.salihaguzellikmerkezi.com.tr/ - Kod: 400
+2026-05-23 17:45:01,061 - ERROR - PageSpeed Hatası: http://www.kubrayaba.com/ - Kod: 400
+2026-05-23 17:53:47,405 - ERROR - PageSpeed Hatası: http://akdivithukuk.com/ - Kod: 400
+2026-05-23 17:55:51,565 - ERROR - PageSpeed Hatası: http://www.xn--grkanhukuk-9db.com.tr/ - Kod: 400
+2026-05-23 17:58:18,186 - ERROR - PageSpeed Hatası: http://www.murataltay.av.tr/ - Kod: 400
+2026-05-23 18:01:59,471 - ERROR - PageSpeed Asenkron Patlama (https://abkdilkursu.com/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)
+2026-05-23 18:03:27,484 - ERROR - PageSpeed Hatası: http://suleymantopak.av.tr/ - Kod: 400
+2026-05-23 18:16:55,115 - ERROR - PageSpeed Hatası: https://www.facebook.com/alizedeluxe/ - Kod: 429
+2026-05-23 18:18:25,752 - ERROR - PageSpeed Asenkron Patlama (http://www.moonlight.com.tr/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)
+2026-05-23 18:18:45,485 - ERROR - PageSpeed Hatası: https://safirdeluxetalas.com/ - Kod: 400
+2026-05-23 18:22:51,073 - ERROR - PageSpeed Hatası: https://tulparkayseri.com/ - Kod: 400
+2026-05-23 18:24:07,882 - ERROR - PageSpeed Hatası: https://www.instagram.com/organizasyonkonseptturkiye/ - Kod: 500
+2026-05-23 18:26:31,858 - ERROR - PageSpeed Hatası: https://extraorganizasyon.com.tr/ - Kod: 400
+2026-05-23 18:26:32,740 - ERROR - PageSpeed Hatası: https://www.instagram.com/arvenorganizasyonkayseri/ - Kod: 500
+2026-05-23 18:26:33,489 - ERROR - PageSpeed Hatası: https://www.instagram.com/efmorganizasyonkayseri - Kod: 500
+2026-05-23 18:26:34,225 - ERROR - PageSpeed Hatası: http://instagram.com/oguzdugunstore - Kod: 500
+2026-05-23 18:26:45,806 - ERROR - PageSpeed Hatası: https://instagram.com/sihirbaz_sidora?utm_medium=copy_link - Kod: 500
+2026-05-23 18:29:26,194 - ERROR - PageSpeed Hatası: http://www.gulasyemek.com/ - Kod: 400
+2026-05-23 18:30:29,811 - ERROR - PageSpeed Hatası: https://www.kayserihayirlokmacisi.com/ - Kod: 400
+2026-05-23 18:31:13,174 - ERROR - PageSpeed Hatası: http://www.korkmazyemekhizmetleri.com/ - Kod: 400
+2026-05-23 18:33:07,729 - ERROR - PageSpeed Hatası: https://xn--kaysericenazeyemei-2qc.com/ - Kod: 400
+2026-05-23 18:33:27,824 - ERROR - PageSpeed Hatası: https://kismetimyemek.com/ - Kod: 400
+2026-05-23 18:34:58,461 - ERROR - PageSpeed Asenkron Patlama (http://www.kaymek.com.tr/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)
+2026-05-23 18:36:29,113 - ERROR - PageSpeed Asenkron Patlama (http://www.kaymek.com.tr/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)
+2026-05-23 18:38:13,417 - ERROR - PageSpeed Hatası: https://www.facebook.com/profile.php?id=61562787857708 - Kod: 429
+2026-05-23 18:38:32,714 - ERROR - PageSpeed Hatası: http://www.efeyemekhizmetleri.com.tr/ - Kod: 400
+2026-05-23 18:38:54,673 - ERROR - PageSpeed Hatası: http://sabriustaninmutfagi.com/ - Kod: 400
+2026-05-23 18:41:03,845 - ERROR - PageSpeed Hatası: http://www.ilguntekstil.com.tr/ - Kod: 400
+2026-05-23 18:49:16,892 - ERROR - PageSpeed Hatası: http://altinolukozelegitim.com/ - Kod: 400
+2026-05-23 18:49:49,226 - ERROR - PageSpeed Hatası: http://www.libertacademy.com/ - Kod: 400
+2026-05-23 18:58:52,044 - ERROR - PageSpeed Asenkron Patlama (http://www.enzimjeans.com/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)
+2026-05-23 18:59:16,588 - ERROR - PageSpeed Hatası: http://www.hisarciklioglu.k12.tr/ - Kod: 500
+2026-05-23 18:59:37,058 - ERROR - PageSpeed Hatası: https://kayseriosbanaokulu.com/ - Kod: 400
+2026-05-23 19:06:39,217 - ERROR - PageSpeed Hatası: http://ahsapkumbaram.com/?utm_source=gmb&utm_medium=referral - Kod: 400
+2026-05-23 19:08:50,142 - ERROR - PageSpeed Hatası: https://ozelminikkesifleranaokulu.com.tr/ - Kod: 400
+2026-05-23 19:11:13,801 - ERROR - PageSpeed Hatası: http://ahilmigucluanaokulu.meb.k12.tr/tema/index.php - Kod: 400
+2026-05-23 19:15:42,763 - ERROR - PageSpeed Hatası: https://www.instagram.com/trendkurs/ - Kod: 500
+2026-05-23 19:16:03,862 - ERROR - PageSpeed Hatası: http://hikmetmadazlianaokulu.meb.k12.tr/ - Kod: 400
+2026-05-23 19:17:13,668 - ERROR - PageSpeed Hatası: http://www.fidanakpinaranaokulu.com/ - Kod: 400
+2026-05-23 19:19:32,208 - ERROR - PageSpeed Asenkron Patlama (http://www.yakamozsurucukursu.com.tr/): unsupported operand type(s) for *: 'NoneType' and 'int'
+2026-05-23 19:21:17,880 - ERROR - PageSpeed Asenkron Patlama (http://www.dunyasurucukursu.com.tr/): unsupported operand type(s) for *: 'NoneType' and 'int'
+2026-05-23 19:23:16,213 - ERROR - PageSpeed Asenkron Patlama (http://www.buyuksehirsurucukursu.com/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)
+2026-05-23 19:24:12,980 - ERROR - PageSpeed Hatası: http://www.sidesurucukursu.com/ - Kod: 400
+2026-05-23 19:24:44,585 - ERROR - PageSpeed Asenkron Patlama (https://www.ceylanmtsk.com/): unsupported operand type(s) for *: 'NoneType' and 'int'
+2026-05-23 19:27:55,100 - ERROR - PageSpeed Hatası: https://baktiroglulojistik.com/ - Kod: 500
+2026-05-23 19:31:53,913 - ERROR - PageSpeed Hatası: https://akkanlojistik.com.tr/ - Kod: 400
+2026-05-23 19:32:14,742 - ERROR - PageSpeed Hatası: http://erciyeskargo.com/ - Kod: 500
+2026-05-23 19:32:34,226 - ERROR - PageSpeed Hatası: http://www.horoz.com.tr/ - Kod: 400
+2026-05-23 19:38:26,092 - ERROR - PageSpeed Hatası: https://4genlojistik.com/ - Kod: 500
+2026-05-23 19:40:40,538 - ERROR - PageSpeed Hatası: http://rttoktayinsaatyapimalzemeleri.com.tr/ - Kod: 400
+2026-05-23 19:41:04,221 - ERROR - PageSpeed Hatası: http://www.ekertransport.com.tr/ - Kod: 400
+2026-05-23 19:45:35,319 - ERROR - PageSpeed Hatası: http://www.seyficannakliyat.com/ - Kod: 400
+2026-05-23 19:49:45,499 - ERROR - PageSpeed Hatası: http://www.ozbabacan.com.tr/ - Kod: 400
+2026-05-23 19:50:05,774 - ERROR - PageSpeed Hatası: https://oktaytransport.com.tr/ - Kod: 400
+2026-05-23 19:50:25,487 - ERROR - PageSpeed Hatası: http://www.derinlogistic.com/ - Kod: 400
+2026-05-23 19:52:22,551 - ERROR - PageSpeed Hatası: http://yukselenplastik.com/ - Kod: 400
+2026-05-23 19:53:16,984 - ERROR - PageSpeed Hatası: https://mesaplastikkayseri.com/ - Kod: 400
+2026-05-23 19:53:37,772 - ERROR - PageSpeed Hatası: http://www.mekaplastik.com.tr/ - Kod: 400
+2026-05-23 19:54:22,317 - ERROR - PageSpeed Hatası: http://detaykalipmakina.com.tr/ - Kod: 400
+2026-05-23 19:54:42,380 - ERROR - PageSpeed Hatası: http://www.tekplas.com/ - Kod: 400
+2026-05-23 19:56:36,843 - ERROR - PageSpeed Hatası: https://www.xn--mukatasarm-5ub.com.tr/ - Kod: 400
+2026-05-23 20:00:08,325 - ERROR - PageSpeed Hatası: http://kemerli.com.tr/ - Kod: 400
+2026-05-23 20:00:51,535 - ERROR - PageSpeed Hatası: https://www.akcdokum.com/ - Kod: 400
+2026-05-23 20:02:13,010 - ERROR - PageSpeed Hatası: https://kaymet.com/ - Kod: 500
+2026-05-23 20:04:48,296 - ERROR - PageSpeed Hatası: http://www.tntyapi.com/ - Kod: 400
+2026-05-23 20:06:00,573 - ERROR - PageSpeed Hatası: http://www.denkametal.com.tr/ - Kod: 400
+2026-05-23 20:08:06,236 - ERROR - PageSpeed Hatası: http://www.palm.com.tr/ - Kod: 400
+2026-05-23 20:08:27,647 - ERROR - PageSpeed Hatası: http://odmem.meb.k12.tr/ - Kod: 400
+2026-05-23 20:09:15,961 - ERROR - PageSpeed Hatası: http://www.lioonart.com/ - Kod: 400
+2026-05-23 20:10:36,984 - ERROR - PageSpeed Hatası: https://elmasgroup.com.tr/ - Kod: 400
+2026-05-23 20:12:18,302 - ERROR - PageSpeed Hatası: http://www.metashirdavat.com.tr/ - Kod: 400
+2026-05-23 20:18:03,649 - ERROR - PageSpeed Hatası: https://www.facebook.com/bereketcelikkapi - Kod: 500
+2026-05-23 20:18:24,383 - ERROR - PageSpeed Hatası: https://www.besadoorcelikkapi.com/ - Kod: 400
+2026-05-23 20:19:40,134 - ERROR - PageSpeed Hatası: https://setcelikkapi.com/ - Kod: 400
+2026-05-23 20:24:30,411 - ERROR - PageSpeed Hatası: http://www.erol-metal.com/ - Kod: 400
+2026-05-23 20:29:45,214 - ERROR - PageSpeed Hatası: http://www.dizaynkalip.com/ - Kod: 400
+2026-05-23 20:33:03,126 - ERROR - PageSpeed Hatası: http://www.ersenmakina.com/ - Kod: 500
+2026-05-23 20:33:21,352 - ERROR - PageSpeed Hatası: https://m.facebook.com/Can-Torna-Kal%C4%B1p-Makina-232815190500453 - Kod: 500
+2026-05-23 20:42:42,954 - ERROR - PageSpeed Hatası: https://www.instagram.com/simadikisnakis1?igsh=MXV6aGFtdWdscjYxcQ== - Kod: 500
+2026-05-23 20:46:19,586 - ERROR - PageSpeed Hatası: https://www.vevons.com/ - Kod: 400
+2026-05-23 20:48:08,459 - ERROR - PageSpeed Hatası: https://gizemtekstil.com/ - Kod: 400
+2026-05-23 20:55:24,115 - ERROR - PageSpeed Hatası: http://www.ambalajcity.com/ - Kod: 400
+2026-05-23 20:55:45,660 - ERROR - PageSpeed Hatası: http://www.mayambalaj.com.tr/ - Kod: 400
+2026-05-23 21:04:36,722 - ERROR - PageSpeed Hatası: http://www.facebook.com/OrhanInsaat - Kod: 500
+2026-05-23 21:05:47,520 - ERROR - PageSpeed Hatası: https://www.sirgyo.com.tr/ - Kod: 400
+2026-05-23 21:05:56,791 - ERROR - PageSpeed Hatası: https://www.facebook.com/goktugyapikayseri - Kod: 429
+2026-05-23 21:06:58,282 - ERROR - PageSpeed Hatası: http://davsanyapi.com/ - Kod: 400
+2026-05-23 21:08:52,660 - ERROR - PageSpeed Hatası: http://www.kayserituran.com.tr/ - Kod: 400
+2026-05-23 21:10:52,667 - ERROR - PageSpeed Hatası: http://www.caninsaat.com.tr/ - Kod: 400
+2026-05-23 21:13:37,889 - ERROR - PageSpeed Hatası: http://www.yucellerinsaat.com.tr/ - Kod: 400
+2026-05-23 21:16:55,799 - ERROR - PageSpeed Hatası: http://www.muhendislerelektronik.com/ - Kod: 400
+2026-05-23 21:19:00,011 - ERROR - PageSpeed Hatası: https://kursatsumer.com/ - Kod: 400
+2026-05-23 21:22:00,691 - ERROR - PageSpeed Hatası: https://www.instagram.com/bek_art_sanatsal_tasarim?igsh=MWFhcWpxamxjdHNs - Kod: 500
+2026-05-23 21:22:20,740 - ERROR - PageSpeed Hatası: http://www.kayserimantolamaboya.com.tr/ - Kod: 400
+2026-05-23 21:23:36,535 - ERROR - PageSpeed Hatası: https://www.instagram.com/holartmimarlik?igsh=N205a3ljazBhbng2&utm_source=qr - Kod: 500
+2026-05-23 21:24:17,344 - ERROR - PageSpeed Hatası: http://www.pikusmimarlik.com/ - Kod: 400
+2026-05-23 21:24:37,314 - ERROR - PageSpeed Hatası: https://www.archlabmimarlik.com/ - Kod: 400
+2026-05-23 21:25:28,188 - ERROR - PageSpeed Hatası: https://www.mimarfeyzagurbet.com/ - Kod: 400
+2026-05-23 21:27:58,172 - ERROR - PageSpeed Hatası: https://www.origomimarlik.com/ - Kod: 500
+2026-05-23 21:29:59,811 - ERROR - PageSpeed Hatası: https://www.gulsumboya.com.tr/ - Kod: 400
+2026-05-23 21:32:09,420 - ERROR - PageSpeed Hatası: http://www.erciyesparke.com/ - Kod: 400
+2026-05-23 21:32:10,344 - ERROR - PageSpeed Hatası: https://www.facebook.com/cavdaroglumimarlik/?ref=bookmarks - Kod: 500
+2026-05-23 21:34:00,567 - ERROR - PageSpeed Hatası: https://www.grafftasarim.com/ - Kod: 400
+2026-05-23 21:34:44,091 - ERROR - PageSpeed Hatası: https://www.caworks.com.tr/ - Kod: 500
+2026-05-23 21:36:47,501 - ERROR - PageSpeed Hatası: http://fitasarimmimarlik.com/ - Kod: 400
+2026-05-23 21:39:57,928 - ERROR - PageSpeed Hatası: http://www.kayseripeyzaj.net/ - Kod: 400
+2026-05-23 21:45:44,039 - ERROR - PageSpeed Hatası: http://www.otosunuc.com/ - Kod: 400
+2026-05-23 21:49:34,777 - ERROR - PageSpeed Hatası: https://kayserigarantiotoekspertiz.com/ - Kod: 400
+2026-05-23 22:00:33,635 - ERROR - PageSpeed Hatası: https://yilmazotobakim.com/ - Kod: 400
+2026-05-23 22:05:09,793 - ERROR - PageSpeed Asenkron Patlama (https://togg.com.tr/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)
+2026-05-23 22:05:30,673 - ERROR - PageSpeed Hatası: https://www.dkgrup.com/ - Kod: 400
+2026-05-23 22:05:31,493 - ERROR - PageSpeed Hatası: https://www.instagram.com/ssotodoseme/ - Kod: 500
+2026-05-23 22:05:32,483 - ERROR - PageSpeed Hatası: https://instagram.com/ylcn_garage?igshid=MWI4MTIyMDE= - Kod: 500
+2026-05-23 22:05:50,290 - ERROR - PageSpeed Hatası: https://www.instagram.com/kayseri_direksiyon_servisi?igsh=MTBoenp0c3p5OXdmYQ== - Kod: 500
+2026-05-23 22:07:45,416 - ERROR - PageSpeed Hatası: https://www.instagram.com/cakirbeyli_auto_galery/ - Kod: 500
+2026-05-23 22:10:03,624 - ERROR - PageSpeed Asenkron Patlama (https://karacarentacar.com.tr/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)
+2026-05-23 22:10:16,256 - ERROR - PageSpeed Hatası: https://www.instagram.com/kaysericarplus/ - Kod: 500
+2026-05-23 22:11:14,522 - ERROR - PageSpeed Hatası: https://www.sixt.com.tr/?utm_source=google&utm_medium=gmb&utm_campaign=website-button&utm_content=kayseri-havalimani - Kod: 500
+2026-05-23 22:11:51,334 - ERROR - PageSpeed Hatası: https://www.mobilup.com.tr/ - Kod: 500
+2026-05-23 22:19:19,125 - ERROR - PageSpeed Hatası: https://caseriakonukevi.com/ - Kod: 400
+2026-05-23 22:19:45,874 - ERROR - PageSpeed Hatası: https://www.vedapalace.com/ - Kod: 500
+2026-05-23 22:21:09,643 - ERROR - PageSpeed Hatası: https://www.ilgegayrimenkul.com/ - Kod: 400
+2026-05-23 22:22:26,265 - ERROR - PageSpeed Hatası: https://www.youtube.com/watch?v=Pucg8MZA4Zg&feature=youtu.be - Kod: 429
+2026-05-23 22:26:23,623 - ERROR - PageSpeed Asenkron Patlama (http://villa3917erciyes.com/): HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=90)

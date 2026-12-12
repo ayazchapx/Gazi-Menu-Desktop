@@ -1,0 +1,131 @@
+/**
+ * Düşük donanım / entegre GPU — ağır efektleri kapat.
+ * index.html'de en sonda yüklenir; blur/animasyon iGPU'yu kilitler.
+ */
+
+/* Cam blur = her frame yeniden örnekleme — tamamen kapat */
+*,
+*::before,
+*::after {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Sabit çok katmanlı arka plan + filter animasyonu pahalı */
+html[data-kiosk-theme="pro"] body,
+html[data-kiosk-theme="pro"].kd-menulux-body,
+html[data-kiosk-theme="pro"] body.kd-menulux-body {
+  background-attachment: scroll !important;
+  background-image: linear-gradient(152deg, #1a5bb8 0%, #13407f 38%, #0c2a52 72%, #071428 100%) !important;
+  background-size: auto !important;
+}
+
+/* Grid / kart gölgelerini düzleştir — soft shadow × N kart = fill rate */
+html[data-kiosk-theme="pro"] .kd-mlx-card,
+html[data-kiosk-theme="pro"] .kd-mlx-card:hover,
+.urun-kart,
+.urun-kart:hover,
+.masa-kart,
+.masa-kart:hover,
+.masa-card,
+.masa-card:hover,
+#drag-container .masa-card,
+#drag-container .masa-card:hover,
+.product-card,
+.product-card:hover {
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.06) !important;
+  transform: none !important;
+  filter: none !important;
+  transition: none !important;
+}
+
+/* Sonsuz shimmer / pulse / spin — sürekli GPU boyaması */
+.urun-kart-placeholder::before,
+.gazi-qr-check-ring::before,
+.gm-live-pulse,
+.gm-adisyon-live__dot,
+.ks-pulse,
+.gm-sip-ping,
+.gm-okc-spin,
+.gm-okc-dots,
+.gm-okc-pay-dots,
+[class*="shimmer"],
+[class*="Shimmer"],
+[class*="animate-spin"],
+[class*="animate-pulse"] {
+  animation: none !important;
+}
+
+.urun-kart-placeholder::before {
+  display: none !important;
+}
+
+/* Animated blur geçişi */
+.gazi-qr-wait,
+.gazi-qr-wait.is-hiding {
+  filter: none !important;
+  transition: opacity 0.2s ease !important;
+}
+
+/* will-change yanlış kullanımda katman şişirir */
+html[data-kiosk-theme="pro"] .kd-pro-pager {
+  will-change: auto !important;
+}
+
+/* Liste / grid boyama sınırla */
+#urun-grid,
+#adisyon-listesi,
+#drag-container,
+.kd-mlx-grid,
+.masa-grid {
+  contain: layout paint style;
+}
+
+#drag-container .masa-card,
+.masa-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 140px;
+}
+
+.urun-kart-img {
+  /* img'de content-visibility yok — kart seviyesinde yeterli */
+}
+
+/* Placeholder wordmark — ilk boyamada hafif kalsın */
+.urun-kart-placeholder .gm-ph-wordmark {
+  transform: none !important;
+  filter: none !important;
+}
+
+/* Overlay: blur yerine düz koyu katman */
+.gm-personel-lock-overlay,
+.gm-okc-pay-container.swal2-container,
+.swal2-container.swal2-backdrop-show,
+.swal2-container.gm-notify-dialog-wrap.swal2-backdrop-show,
+body.gm-pro-hizli-body .gm-hs-root .modal-overlay,
+body.gm-pro-hizli-body .gm-hs-root .mobile-cart-overlay {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Kiosk: scroll yumusatma pahali olabilir */
+html,
+body {
+  scroll-behavior: auto !important;
+}
+
+.adisyon-ozet-body,
+.adisyon-ozet-wrap.is-collapsed .adisyon-ozet-body,
+.adisyon-ozet-toggle i {
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

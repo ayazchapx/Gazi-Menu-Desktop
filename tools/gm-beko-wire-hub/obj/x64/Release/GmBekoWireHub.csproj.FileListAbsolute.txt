@@ -1,0 +1,6 @@
+C:\Users\Emin\Desktop\gazioffline\v14\tools\gm-beko-wire-hub\obj\x64\Release\GmBekoWireHub.csprojResolveAssemblyReference.cache
+C:\Users\Emin\Desktop\gazioffline\v14\tools\gm-beko-wire-hub\bin\Release\gm-beko-wire-hub.exe
+C:\Users\Emin\Desktop\gazioffline\v14\tools\gm-beko-wire-hub\bin\Release\gm-beko-wire-hub.pdb
+C:\Users\Emin\Desktop\gazioffline\v14\tools\gm-beko-wire-hub\bin\Release\IntegrationHub.dll
+C:\Users\Emin\Desktop\gazioffline\v14\tools\gm-beko-wire-hub\obj\x64\Release\gm-beko-wire-hub.exe
+C:\Users\Emin\Desktop\gazioffline\v14\tools\gm-beko-wire-hub\obj\x64\Release\gm-beko-wire-hub.pdb

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="tr" class="gm-kiosk-otologin-nav gm-personel-lock-active" data-kiosk-theme="pro">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: gm-media: https:; font-src 'self' data:; media-src 'self' blob: gm-media:; connect-src 'self' https: http: wss: ws:; object-src 'none'; base-uri 'self'; form-action 'self' https://gazimenu.com.tr https://*.nkolayislem.com.tr https://*.paynkolay.com.tr https://*.tosla.com https://*.paycell.com.tr https://*.param.com.tr; frame-src 'self' https://gazimenu.com.tr https:; frame-ancestors 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Gazi Menü</title>
+  <style id="gm-lock-critical">
+    html,body{margin:0;background:#0a1f3f;min-height:100%;}
+    /* Personel PIN kritik — üstte kalsın */
+    .gm-personel-lock-overlay{position:fixed;inset:0;z-index:2147483646;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(15,23,42,.92);pointer-events:auto!important;}
+    .gm-personel-lock-overlay.open{display:flex;}
+    html.gm-personel-lock-active body>*:not(#gmPersonelLockOverlay):not(.gm-personel-lock-overlay){pointer-events:none!important;}
+    html.gm-personel-lock-active #gmPersonelLockOverlay,html.gm-personel-lock-active .gm-personel-lock-overlay,html.gm-personel-lock-active .gm-personel-lock-overlay *{pointer-events:auto!important;}
+    html.gm-personel-lock-active .swal2-container,html.gm-personel-lock-active #gm-paket-kilit-overlay{display:none!important;pointer-events:none!important;}
+    .gm-personel-lock-panel{width:min(760px,100%);max-height:min(94vh,860px);overflow:auto;border-radius:16px;background:#fff;border:1px solid rgba(15,23,42,.08);box-shadow:0 24px 48px rgba(15,23,42,.22);font-family:system-ui,sans-serif;color:#0f172a;}
+    .gm-personel-lock-head{padding:18px 18px 14px;border-bottom:1px solid #f1f5f9;}
+    .gm-personel-lock-title{margin:0;font-size:1.05rem;font-weight:700;}
+    .gm-personel-lock-sub{margin:4px 0 0;color:#64748b;font-size:.8rem;}
+    .gm-personel-lock-body{padding:16px 18px 18px;}
+    .gm-personel-lock-empty{color:#64748b;font-size:.85rem;padding:8px 0;}
+  </style>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/personel-lock.css">
+</head>
+<body class="kd-menulux-body gm-spa-body">
+  <div id="gmPersonelLockOverlay" class="gm-personel-lock-overlay open is-forced" role="dialog" aria-modal="true" aria-label="Kullanıcı değiştir">
+    <div class="gm-personel-lock-panel">
+      <div class="gm-personel-lock-head">
+        <div class="gm-personel-lock-head-row">
+          <div class="gm-personel-lock-head-text">
+            <h2 class="gm-personel-lock-title">Kullanıcı Değiştir</h2>
+            <p class="gm-personel-lock-sub">Personel seçin, 6 haneli PIN girin</p>
+          </div>
+          <div class="gm-personel-lock-head-actions">
+            <button type="button" class="gm-personel-lock-qr-btn" id="gmPersonelLockQrBtn" hidden>
+              <i class="fa-solid fa-qrcode"></i><span>QR okut</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="gm-personel-lock-body">
+        <div id="gmPersonelLockStepUsers">
+          <div class="gm-personel-lock-tools">
+            <div class="gm-personel-lock-search-wrap">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <input type="search" id="gmPersonelLockSearch" class="gm-personel-lock-search" placeholder="İsim veya kullanıcı adı yazın…" autocomplete="off" />
+            </div>
+            <div class="gm-personel-lock-rol-tabs" id="gmPersonelLockRolTabs" role="tablist">
+              <button type="button" class="gm-personel-rol-tab is-active" data-rol="tumu">Hepsi</button>
+              <button type="button" class="gm-personel-rol-tab" data-rol="admin">Yönetici</button>
+              <button type="button" class="gm-personel-rol-tab" data-rol="garson">Garson</button>
+              <button type="button" class="gm-personel-rol-tab" data-rol="kasiyer">Kasiyer</button>
+              <button type="button" class="gm-personel-rol-tab" data-rol="diger">Diğer</button>
+            </div>
+          </div>
+          <div id="gmPersonelLockUsers" class="gm-personel-lock-users"></div>
+          <div id="gmPersonelLockEmpty" class="gm-personel-lock-empty">Personel listesi yükleniyor…</div>
+          <p class="gm-personel-lock-hint" id="gmPersonelLockHint"></p>
+        </div>
+        <div id="gmPersonelLockStepPin" class="gm-personel-lock-step-pin" hidden>
+          <button type="button" class="gm-personel-lock-back" id="gmPersonelLockBackBtn">
+            <i class="fa-solid fa-arrow-left"></i> Kullanıcı listesine dön</button>
+          <div id="gmPersonelLockSelectedUser" class="gm-personel-lock-selected"></div>
+          <div class="gm-personel-pin-dots" id="gmPersonelPinDots" aria-hidden="true">
+            <span class="gm-personel-pin-dot"></span><span class="gm-personel-pin-dot"></span><span class="gm-personel-pin-dot"></span>
+            <span class="gm-personel-pin-dot"></span><span class="gm-personel-pin-dot"></span><span class="gm-personel-pin-dot"></span>
+          </div>
+          <div id="gmPersonelLockMsg" class="gm-personel-lock-msg"></div>
+          <div class="gm-personel-numpad">
+            <button type="button" class="gm-personel-numpad-btn" data-key="1">1</button>
+            <button type="button" class="gm-personel-numpad-btn" data-key="2">2</button>
+            <button type="button" class="gm-personel-numpad-btn" data-key="3">3</button>
+            <button type="button" class="gm-personel-numpad-btn" data-key="4">4</button>
+            <button type="button" class="gm-personel-numpad-btn" data-key="5">5</button>
+            <button type="button" class="gm-personel-numpad-btn" data-key="6">6</button>
+            <button type="button" class="gm-personel-numpad-btn" data-key="7">7</button>
+            <button type="button" class="gm-personel-numpad-btn" data-key="8">8</button>
+            <button type="button" class="gm-personel-numpad-btn" data-key="9">9</button>
+            <button type="button" class="gm-personel-numpad-btn ghost" data-action="clear" aria-label="Sil">
+              <i class="fa-solid fa-delete-left"></i></button>
+            <button type="button" class="gm-personel-numpad-btn" data-key="0">0</button>
+            <button type="button" class="gm-personel-numpad-btn ghost" data-action="clear-all" aria-label="Temizle">
+              <i class="fa-solid fa-xmark"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="gmPersonelLockQrModal" class="gm-personel-lock-qr-modal" hidden>
+      <div class="gm-personel-lock-qr-card" role="dialog" aria-label="Personel QR">
+        <button type="button" class="gm-personel-lock-qr-close" id="gmPersonelLockQrClose" title="Kapat">
+          <i class="fa-solid fa-xmark"></i></button>
+        <p class="gm-personel-lock-qr-kicker">Personel QR</p>
+        <div id="gmPersonelLockQrBox" class="gm-personel-lock-qr-box"><p>QR hazırlanıyor…</p></div>
+        <p id="gmPersonelLockQrHint" class="gm-personel-lock-qr-hint">Aynı QR giriş ve çıkış içindir. Telefondan okutun.</p>
+        <button type="button" class="gm-personel-lock-qr-yenile" id="gmPersonelLockQrYenile">Kodu yenile</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/lock-paint.js"></script>
+  <link rel="stylesheet" href="css/vendor/tailwind-panel.css">
+  <link rel="stylesheet" href="css/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/vendor/inter.css">
+  <link rel="stylesheet" href="css/vendor/plus-jakarta-sans.css">
+  <link rel="stylesheet" href="css/vendor/poppins.css">
+  <link rel="stylesheet" href="css/vendor/caveat.css">
+  <link rel="stylesheet" href="css/theme-pro.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+  <link rel="stylesheet" href="css/shell.css">
+  <link rel="stylesheet" href="css/pages/masalar.css">
+  <link rel="stylesheet" href="css/pages/is-gunu.css">
+  <link rel="stylesheet" href="css/pages/masa-detay.css">
+  <link rel="stylesheet" href="css/pages/okc-pay-ui.css">
+  <link rel="stylesheet" href="css/pages/pro-siparisler.css">
+  <link rel="stylesheet" href="css/pages/pro-urunler.css">
+  <link rel="stylesheet" href="css/pages/pro-urun-varyasyon.css">
+  <link rel="stylesheet" href="css/pages/pro-recete.css">
+  <link rel="stylesheet" href="css/pages/pro-menu-alerjen.css">
+  <link rel="stylesheet" href="css/pages/pro-kategoriler.css">
+  <link rel="stylesheet" href="css/pages/pro-personel.css">
+  <link rel="stylesheet" href="css/pages/pro-raporlar.css">
+  <link rel="stylesheet" href="css/pages/pro-gecmis-adisyonlar.css">
+  <link rel="stylesheet" href="css/pages/pro-ayarlar.css">
+  <link rel="stylesheet" href="css/pages/pro-garson.css">
+  <link rel="stylesheet" href="css/pages/pro-hesap.css">
+  <link rel="stylesheet" href="css/pages/pro-paket.css">
+  <link rel="stylesheet" href="css/pages/paket-siparis-base.css">
+  <link rel="stylesheet" href="css/pages/hizli-siparis-base.css">
+  <link rel="stylesheet" href="css/pages/pro-hizli-siparis.css">
+  <link rel="stylesheet" href="css/pages/pro-musteriler.css">
+  <link rel="stylesheet" href="css/pages/pro-veresiye.css">
+  <link rel="stylesheet" href="css/pages/pro-toplu-stok.css">
+  <link rel="stylesheet" href="css/pages/pro-destek.css">
+  <link rel="stylesheet" href="css/pages/pro-yazicilar-mutfak.css">
+  <link rel="stylesheet" href="css/pages/pro-fis-sablonlari.css">
+  <link rel="stylesheet" href="css/pages/pro-self-servis-ayar.css">
+  <link rel="stylesheet" href="css/pages/pro-istek-parcalar.css">
+  <link rel="stylesheet" href="css/pages/pro-abonelik.css">
+  <link rel="stylesheet" href="css/pages/paket-sayfa.css">
+  <link rel="stylesheet" href="css/pages/wiki.css">
+  <link rel="stylesheet" href="css/pages/pro-web-panel.css">
+  <link rel="stylesheet" href="css/pages/pages.css">
+  <link rel="stylesheet" href="css/perf.css">
+  <div id="gm-shell" class="gm-shell flex flex-col h-screen">
+    <header class="kd-pro-header" id="gm-header">
+      <div class="kd-pro-logo">
+        <span class="gm-brand"><img class="gm-brand-logo" src="img/gazimenu-logo.png" alt="gazimenü" decoding="async"></span>
+        <span class="kd-pro-pos">Pos</span>
+        <span class="kd-pro-subtitle" id="kd-page-subtitle">Ana Sayfa</span>
+      </div>
+      <div class="kd-pro-header-right">
+        <div class="kd-pro-status gm-hdr-status">
+          <i class="fas fa-wifi"></i>
+          <span>Internet<small id="kd-net-lbl" class="gm-hdr-net-lbl">ONLINE</small></span>
+        </div>
+        <div class="kd-pro-status gm-hdr-status">
+          <i class="fas fa-server"></i>
+          <span>Server<small id="kd-status" class="gm-hdr-srv-lbl">…</small></span>
+        </div>
+        <div class="kd-pro-status kd-pro-status--lan gm-hdr-lan-status" id="kd-lan-status" data-gm-need="lan" title="LAN hub">
+          <i class="fas fa-network-wired" aria-hidden="true"></i>
+          <span>LAN<small id="kd-lan-lbl" class="gm-hdr-lan-lbl">…</small></span>
+        </div>
+        <button type="button" class="kd-pro-status kd-pro-status--soft" id="kd-soft-status-btn" data-gm-need="yazilim" title="Yazılım güncellemesini kontrol et">
+          <i class="fas fa-microchip" aria-hidden="true"></i>
+          <span>Yazılım<small id="kd-soft-lbl">…</small></span>
+        </button>
+        <button type="button" class="kd-pro-user" id="kd-user-btn">
+          <i class="fas fa-user"></i>
+          <span id="kd-user-name">Personel<small>Değiştir</small></span>
+        </button>
+        <a class="kd-pro-icon-btn expand" href="#/ayarlar" data-gm-need="ayarlar" title="Ayarlar"><i class="fas fa-cog"></i></a>
+      </div>
+    </header>
+
+    <div class="main-layout flex flex-1 gap-8 md:gap-12 h-full overflow-hidden" id="gm-layout-dashboard">
+      <aside class="left-sidebar ks-sidebar" id="gm-sidebar">
+        <div class="ks-sidebar-inner">
+          <div class="kd-brand-panel">
+            <p class="kd-date" id="kd-date-label"></p>
+            <div class="kd-time-weather">
+              <p class="kd-clock tabular-nums" id="kd-clock">--:--</p>
+              <div class="kd-weather">
+                <div class="kd-weather-top">
+                  <i class="fas fa-cloud-sun" aria-hidden="true"></i>
+                  <span id="kd-weather-temp">—°</span>
+                </div>
+                <div class="kd-weather-desc" id="kd-weather-desc">Gazi Menü</div>
+              </div>
+            </div>
+          </div>
+          <div class="ks-section flex flex-col min-h-0 flex-1">
+            <div class="ks-section-head kd-live-label">
+              <span class="ks-section-title"><i class="fas fa-bell" style="margin-right:0.35rem;opacity:.85"></i> BİLDİRİMLER</span>
+              <span id="kd-bildirim-badge" class="ks-badge-new hidden">0 yeni</span>
+            </div>
+            <div class="ks-stack flex-1 min-h-0 overflow-y-auto" id="kd-bildirim-list">
+              <div id="bildirim-yok" class="ks-empty">
+                <div class="ks-empty-icon"><i class="fas fa-check"></i></div>
+                <div class="ks-empty-title">Bildirim yok</div>
+                <div class="ks-empty-sub">Bekleyen işlem bulunmuyor</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <main class="right-grid kd-mlx-main">
+        <div id="app" class="gm-app"></div>
+      </main>
+    </div>
+
+    <footer class="kd-pro-footer" id="gm-footer">
+      <div class="kd-pro-footer-left">
+        <a href="#/destek" class="kd-footer-support"><i class="fas fa-headset"></i><span>Müşteri Hizmetleri</span></a>
+        <div class="kd-footer-version">GAZİMENU Pos Local</div>
+      </div>
+      <div class="kd-pro-footer-right">
+        <a href="#/is-gunu" class="kd-settings-btn" data-gm-need="is_gunu" title="İş günü"><i class="fas fa-calendar-day"></i> İş günü</a>
+        <a href="#/ayarlar" class="kd-settings-btn" data-gm-need="ayarlar"><i class="fas fa-cog"></i> Ayarlar</a>
+        <div class="kd-pro-venue" id="kd-isletme-adi">Gazi Menü</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Çekirdek POS: soğuk açılışta yalnız bunlar parse edilir. Geri kalan lazy-pages ile gelir. -->
+  <script src="js/vendor/jquery-3.6.0.min.js"></script>
+  <script src="js/vendor/sweetalert2.all.min.js"></script>
+  <script src="js/ui-notify.js"></script>
+  <script src="js/panel-siparis-ses.js"></script>
+  <script src="js/vendor/qrious.min.js"></script>
+  <script src="js/build-stamp.js"></script>
+  <script src="js/brand.js"></script>
+  <script src="js/header-status.js"></script>
+  <script src="js/theme-arayuz.js"></script>
+  <script src="js/gm-esc.js"></script>
+  <script src="js/gm-schema.js"></script>
+  <script src="js/gm-access.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/is-gunu.js"></script>
+  <script src="js/paket-kilit.js"></script>
+  <script src="js/personel-lock.js"></script>
+  <script src="js/personel-mesai-gate.js"></script>
+  <script src="js/error-boundary.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/lazy-pages.js"></script>
+  <script src="js/setup-admin-banner.js"></script>
+  <script src="js/pages/dashboard.js"></script>
+  <script src="js/pages/masalar.js"></script>
+  <script src="js/okc-pay-ui.js"></script>
+  <script src="js/pages/siparisler.js"></script>
+  <script src="js/pages/garson.js"></script>
+  <script src="js/pages/hesap.js"></script>
+  <script src="js/pages/hizli-siparis.js"></script>
+  <script src="js/pages/yazicilar.js"></script>
+  <script src="js/pages/fis-tasarimci.js"></script>
+  <script src="js/pages/katlar.js"></script>
+  <script src="js/pages/kullanicilar.js"></script>
+  <script src="js/pages/is-gunu.js"></script>
+  <script src="js/pages/paket-siparis.js"></script>
+  <script src="js/pages/cariler.js"></script>
+  <script src="js/pages/musteriler.js"></script>
+  <script src="js/pages/generic.js"></script>
+  <script src="js/pages/web-panel.js"></script>
+  <script src="js/pages/destek.js"></script>
+  <script src="js/pages/istek-parcalar.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

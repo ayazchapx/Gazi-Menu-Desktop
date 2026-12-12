@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gazi Menü Ayarlar</title>
+  <link rel="stylesheet" href="settings.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="../assets/favicon.ico" alt="" class="logo" />
+      <h1>Gazi Menü</h1>
+      <p class="sub">Ayarlar</p>
+    </header>
+
+    <main>
+      <label>
+        <span>Panel adresi</span>
+        <input id="panelUrl" type="url" />
+      </label>
+      <label>
+        <span>Kiosk klasörü</span>
+        <input id="gaziRoot" type="text" placeholder="C:\Program Files\GaziMenu" />
+      </label>
+
+      <section class="display-section">
+        <p class="section-title">Bu PC’nin görevi</p>
+        <p class="section-hint">Mekândaki Electron kiosk’lar. Telefon APK sayısı yazılmaz.</p>
+        <label class="radio-row">
+          <input type="radio" name="deviceRole" value="kasa" checked />
+          <span>Kasa / admin cihaz</span>
+        </label>
+        <label class="radio-row">
+          <input type="radio" name="deviceRole" value="garson" />
+          <span>Garson kiosk</span>
+        </label>
+        <label>
+          <span>Cihaz adı (isteğe bağlı)</span>
+          <input id="deviceLabel" type="text" placeholder="Örn. Garson kiosk 1" />
+        </label>
+        <div class="count-grid">
+          <label>
+            <span>Kasa / admin sayısı</span>
+            <input id="venueKasaCount" type="number" min="1" max="20" value="1" />
+          </label>
+          <label>
+            <span>Garson kiosk sayısı</span>
+            <input id="venueGarsonCount" type="number" min="0" max="50" value="0" />
+          </label>
+        </div>
+      </section>
+
+      <div class="checks">
+        <label class="check-row">
+          <input id="autoChrome" type="checkbox" checked />
+          <span>Uygulama açılınca menüyü Electron ile aç</span>
+        </label>
+        <label class="check-row">
+          <input id="autoPrint" type="checkbox" checked />
+          <span>Uygulama açılınca yazdırma ajanını başlat</span>
+        </label>
+        <label class="check-row">
+          <input id="lanHub" type="checkbox" checked />
+          <span>LAN hub (internetsiz Wi‑Fi / yazıcı)</span>
+        </label>
+        <label class="check-row">
+          <input id="lowGpu" type="checkbox" />
+          <span>Düşük donanım modu (GPU kapalı — sadece bozuk ekran kartında)</span>
+        </label>
+      </div>
+
+      <label>
+        <span>Performans (zayıf kiosk)</span>
+        <select id="perfSaver">
+          <option value="auto">Otomatik (8GB / az çekirdek algıla)</option>
+          <option value="on">Zorla aç — daha az önbellek / arka plan</option>
+          <option value="off">Kapalı — güçlü PC</option>
+        </select>
+      </label>
+      <p class="section-hint" style="margin-top:-8px;margin-bottom:12px" id="perfSaverHint"></p>
+
+      <label>
+        <span>LAN port (telefon aynı Wi‑Fi)</span>
+        <input id="lanPort" type="number" min="1" max="65535" value="8787" />
+      </label>
+      <p class="section-hint" style="margin-top:-8px;margin-bottom:12px">
+        PC internete bağlanınca IP otomatik veritabanına yazılır. LAN yazdırma token ister; kasa localhost muaf.
+      </p>
+
+      <section class="display-section">
+        <p class="section-title">Pencere görünümü</p>
+        <p class="section-hint">Programı tam ekranda veya normal pencerede kullanın.</p>
+        <label class="radio-row">
+          <input type="radio" name="windowMode" value="fullscreen" checked />
+          <span>Tam ekran (ekranı kapla)</span>
+        </label>
+        <label class="radio-row">
+          <input type="radio" name="windowMode" value="windowed" />
+          <span>Pencerede kullan</span>
+        </label>
+      </section>
+
+      <section id="secondaryDisplaySection" class="display-section">
+        <p class="section-title">2. monitör</p>
+        <p id="displayStatus" class="section-hint">Kontrol ediliyor...</p>
+        <div id="secondaryDisplayOptions" hidden>
+          <label class="radio-row">
+            <input type="radio" name="secondaryDisplay" value="none" checked />
+            <span>Kapalı</span>
+          </label>
+          <label class="radio-row">
+            <input type="radio" name="secondaryDisplay" value="ekran2" />
+            <span>Müşteri ekranı (ekran2)</span>
+          </label>
+          <label class="radio-row">
+            <input type="radio" name="secondaryDisplay" value="boarding" />
+            <span>TV board (boarding)</span>
+          </label>
+        </div>
+      </section>
+
+      <button id="btnSave" type="button">Kaydet</button>
+      <button id="btnSetup" type="button" class="secondary">Kurulumu yeniden yap</button>
+      <p id="status" class="status" hidden></p>
+    </main>
+  </div>
+  <script src="settings.js"></script>
+</body>
+</html>

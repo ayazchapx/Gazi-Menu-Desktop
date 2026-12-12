@@ -1,0 +1,47 @@
+/* Menü alerjen ayarları — web menu-alerjen-ayar birebir (POS chrome + açık zemin) */
+.gm-pro-alerjen .ma-toggle-track {
+  width: 2.75rem;
+  height: 1.5rem;
+  background: #e2e8f0;
+  border-radius: 9999px;
+  position: relative;
+  transition: background 0.2s;
+}
+.gm-pro-alerjen .ma-toggle-track::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 1.25rem;
+  height: 1.25rem;
+  background: #fff;
+  border-radius: 9999px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.15);
+  transition: transform 0.2s;
+}
+.gm-pro-alerjen .peer:checked + .ma-toggle-track {
+  background: #d97706;
+}
+.gm-pro-alerjen .peer:checked + .ma-toggle-track::after {
+  transform: translateX(1.25rem);
+}
+.gm-pro-alerjen .alerjen-gradient {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: #fff !important;
+  border: 0;
+  cursor: pointer;
+}
+body.gm-pro-alerjen-body .gm-al-page,
+body.gm-pro-alerjen-body .gm-al-page h1,
+body.gm-pro-alerjen-body .gm-al-page h3,
+body.gm-pro-alerjen-body .gm-al-page h4,
+body.gm-pro-alerjen-body .gm-al-page p,
+body.gm-pro-alerjen-body .gm-al-page span,
+body.gm-pro-alerjen-body .gm-al-page strong,
+body.gm-pro-alerjen-body .gm-al-page li,
+body.gm-pro-alerjen-body .gm-al-page label {
+  color: inherit;
+}
+body.gm-pro-alerjen-body .gm-al-page {
+  color: #334155 !important;
+}

@@ -1,0 +1,313 @@
+/* Local shell extras (theme-pro.css üzerine) */
+
+/* Üst bar gazimenü logo + Pos + sayfa başlığı (dashboard ile aynı) */
+.gm-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-width: 0;
+  line-height: 1;
+}
+img.gm-brand-logo,
+.gm-brand-logo {
+  display: block !important;
+  height: 28px !important;
+  width: auto;
+  max-width: min(180px, 42vw);
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  flex-shrink: 0;
+}
+
+/* Pos — dashboard .kd-pro-pos ile birebir */
+.gm-brand-pos,
+.kd-pro-pos,
+.gm-pro-ay-logo .pos,
+.gm-pro-ay-logo .gm-brand-pos,
+.gm-pro-ms-brand .pos,
+.gm-pro-ms-brand .gm-brand-pos,
+.pk-header__title .pos,
+.pk-header__title .gm-brand-pos,
+body.gm-pro-hizli-body .logo .pos,
+body.gm-pro-hizli-body .logo .gm-brand-pos {
+  font-family: 'Poppins', 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  font-style: italic !important;
+  font-weight: 300 !important;
+  letter-spacing: 0 !important;
+  opacity: 0.92 !important;
+  text-transform: none !important;
+  font-size: 1.15rem !important;
+  color: #fff !important;
+  line-height: 1 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+/* Sayfa başlığı — dashboard .kd-pro-subtitle ile birebir */
+.gm-brand-sub,
+.kd-pro-subtitle,
+.gm-pro-ay-logo .subtitle,
+.gm-pro-ay-logo .gm-brand-sub,
+.gm-pro-ms-brand .subtitle,
+.gm-pro-ms-brand .gm-brand-sub,
+.pk-header__title .subtitle,
+.pk-header__title .gm-brand-sub,
+body.gm-pro-hizli-body .logo .subtitle,
+body.gm-pro-hizli-body .logo .gm-brand-sub {
+  font-family: 'Poppins', 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  font-size: 0.75rem !important;
+  font-weight: 500 !important;
+  margin-left: 0.45rem !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  opacity: 0.75 !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.28) !important;
+  padding-left: 0.85rem !important;
+  color: #fff !important;
+  white-space: nowrap !important;
+  line-height: 1.2 !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: min(280px, 36vw);
+}
+
+html[data-kiosk-theme="pro"] .kd-pro-logo {
+  gap: 0.55rem;
+  align-items: center;
+}
+html[data-kiosk-theme="pro"] .kd-pro-logo .gm-brand-logo,
+html[data-kiosk-theme="pro"] .kd-pro-logo img.gm-brand-logo {
+  display: block !important;
+  height: 28px !important;
+  max-width: 180px;
+}
+.gm-pro-ms-brand {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.55rem !important;
+}
+.gm-pro-ay-logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.55rem !important;
+  flex-wrap: nowrap !important;
+}
+.gm-pro-ay-logo img.gm-brand-logo,
+.gm-pro-siparisler .gm-pro-ay-logo img.gm-brand-logo,
+.gm-pro-hesap .gm-pro-ay-logo img.gm-brand-logo,
+.gm-pro-garson .gm-pro-ay-logo img.gm-brand-logo,
+.gm-pro-veresiye .gm-pro-ay-logo img.gm-brand-logo,
+.gm-pro-musteriler .gm-pro-ay-logo img.gm-brand-logo,
+.gm-pro-ym .gm-pro-ay-logo img.gm-brand-logo,
+.gm-pro-destek .gm-pro-ay-logo img.gm-brand-logo,
+.gm-pro-istek .gm-pro-ay-logo img.gm-brand-logo,
+.gm-pro-urunler .gm-pro-ay-logo img.gm-brand-logo,
+.gm-pro-toplustok .gm-pro-ay-logo img.gm-brand-logo,
+.gm-pro-ssa .gm-pro-ay-logo img.gm-brand-logo,
+.gm-pro-raporlar .gm-pro-ay-logo img.gm-brand-logo,
+.gm-pro-abonelik .gm-pro-ay-logo img.gm-brand-logo,
+.gm-pro-web .gm-pro-ay-logo img.gm-brand-logo {
+  display: block !important;
+  height: 28px !important;
+}
+
+html[data-kiosk-theme="pro"] .kd-pro-logo-mark {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+html[data-kiosk-theme="pro"] .kd-pro-logo-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+html[data-kiosk-theme="pro"] .kd-pro-logo-fallback {
+  font-weight: 700;
+  color: #fff;
+  font-size: 1.1rem;
+}
+html[data-kiosk-theme="pro"] .kd-pro-logo-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: #fff;
+}
+html[data-kiosk-theme="pro"] .kd-pro-logo-title span {
+  color: #90caf9;
+}
+html[data-kiosk-theme="pro"] .kd-pro-logo-sub {
+  margin-top: 0.35rem;
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+  font-weight: 600;
+}
+html[data-kiosk-theme="pro"] .kd-pro-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+/* Sayfa header'larındaki durum şeridi — dashboard .kd-pro-status ile aynı */
+.gm-pro-ay-header-right .kd-pro-status,
+.gm-pro-ms-header-right .kd-pro-status,
+.pk-header__right .kd-pro-status,
+body.gm-pro-hizli-body .header-right .kd-pro-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: #fff;
+}
+.gm-pro-ay-header-right .kd-pro-status i,
+.gm-pro-ms-header-right .kd-pro-status i,
+.pk-header__right .kd-pro-status i,
+body.gm-pro-hizli-body .header-right .kd-pro-status i {
+  font-size: 1rem;
+  color: var(--kd-online, #10b981);
+  text-shadow: 0 0 8px rgba(16, 185, 129, 0.6);
+}
+.gm-pro-ay-header-right .kd-pro-status small,
+.gm-pro-ms-header-right .kd-pro-status small,
+.pk-header__right .kd-pro-status small,
+body.gm-pro-hizli-body .header-right .kd-pro-status small {
+  display: block;
+  font-size: 0.625rem;
+  color: var(--kd-text-dim, rgba(255, 255, 255, 0.7));
+  letter-spacing: 0.04em;
+  font-weight: 500;
+}
+.gm-pro-ay-header-right,
+.gm-pro-ms-header-right,
+.pk-header__right,
+body.gm-pro-hizli-body .header-right {
+  gap: 0.85rem;
+}
+body.gm-shell-compact .kd-pro-status--lan.is-on i {
+  color: #34d399 !important;
+  text-shadow: 0 0 8px rgba(52, 211, 153, 0.55);
+}
+body.gm-shell-compact .kd-pro-status--lan.is-on small {
+  color: #6ee7b7 !important;
+}
+body.gm-shell-compact .kd-pro-status--lan.is-off i {
+  color: #94a3b8 !important;
+  text-shadow: none;
+}
+body.gm-shell-compact .kd-pro-status--lan.is-off small {
+  color: #cbd5e1 !important;
+}
+@media (max-width: 1100px) {
+  body.gm-shell-compact .kd-pro-status--lan {
+    display: none !important;
+  }
+}
+html[data-kiosk-theme="pro"] .kd-pro-user {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  padding: 0.45rem 0.75rem;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+html[data-kiosk-theme="pro"] .kd-live-kpis {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+html[data-kiosk-theme="pro"] .kd-kpi-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  padding: 0.9rem 1rem;
+}
+html[data-kiosk-theme="pro"] .kd-kpi-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+  font-weight: 600;
+}
+html[data-kiosk-theme="pro"] .kd-kpi-value {
+  margin-top: 0.25rem;
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #fff;
+}
+html[data-kiosk-theme="pro"] .kd-kpi-split {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 0 0.25rem;
+}
+html[data-kiosk-theme="pro"] .kd-quick-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-top: 0.5rem;
+}
+html[data-kiosk-theme="pro"] .kd-quick-links a {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.7rem 0.85rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+html[data-kiosk-theme="pro"] .kd-quick-links a:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+html[data-kiosk-theme="pro"] .kd-mlx-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  width: 100%;
+}
+html[data-kiosk-theme="pro"] .kd-shell-note {
+  margin-top: 1rem;
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.45);
+  font-weight: 500;
+}
+@media (max-width: 1100px) {
+  html[data-kiosk-theme="pro"] .kd-mlx-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.hidden { display: none !important; }
+.gm-access-hide { display: none !important; }
+[data-gm-need][hidden] { display: none !important; }
+html[data-kiosk-theme="pro"] [data-gm-need].gm-access-hide,
+html[data-kiosk-theme="pro"] [data-gm-need][hidden],
+html[data-kiosk-theme="pro"] .kd-settings-btn.gm-access-hide,
+html[data-kiosk-theme="pro"] .kd-settings-btn[hidden],
+html[data-kiosk-theme="pro"] .kd-pro-icon-btn.gm-access-hide,
+html[data-kiosk-theme="pro"] .kd-pro-icon-btn[hidden] {
+  display: none !important;
+}
+body.gm-hide-adisyon-toplam .gm-adisyon-toplam,
+body.gm-hide-adisyon-toplam .cart-total-row,
+body.gm-hide-adisyon-toplam .adisyon-ozet-wrap,
+body.gm-hide-adisyon-toplam #adisyon-taslak-sum,
+body.gm-hide-adisyon-toplam .gm-pro-ms-order-price,
+body.gm-hide-adisyon-toplam .gm-pro-ms-orders-total-row,
+body.gm-hide-adisyon-toplam #gmProMsOrdersTotal {
+  display: none !important;
+}

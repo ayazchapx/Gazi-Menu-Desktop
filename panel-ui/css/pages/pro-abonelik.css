@@ -1,0 +1,623 @@
+/* kiosk-pro-abonelik-styles.php */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body {
+    --pro-ab-accent: #1976d2;
+    --pro-ab-accent-deep: #0d47a1;
+    --pro-ab-bg: #f1f5f9;
+    --pro-ab-card: #ffffff;
+    --pro-ab-line: #e2e8f0;
+    --pro-ab-ink: #0f172a;
+    --pro-ab-muted: #64748b;
+    --pro-ab-soft: #475569;
+    font-family: 'Poppins', system-ui, sans-serif !important;
+    background-color: #0a1f3f !important;
+    background-image:
+        repeating-linear-gradient(-28deg, transparent 0, transparent 18px, rgba(255,255,255,0.025) 18px, rgba(255,255,255,0.025) 19px),
+        radial-gradient(circle at 1px 1px, rgba(255,255,255,0.055) 1px, transparent 0),
+        radial-gradient(ellipse 70% 55% at 12% 18%, rgba(56,140,230,0.4) 0%, transparent 58%),
+        radial-gradient(ellipse 55% 45% at 88% 12%, rgba(25,118,210,0.32) 0%, transparent 55%),
+        linear-gradient(152deg, #1a5bb8 0%, #13407f 28%, #0c2a52 62%, #071428 100%) !important;
+    background-size: auto, 28px 28px, auto, auto, auto !important;
+    background-attachment: fixed !important;
+    color: #fff !important;
+    height: 100vh !important;
+    overflow: hidden !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .kiosk-topbar {
+    display: none !important;
+}
+
+.gm-pro-abonelik {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+    color: #fff;
+}
+
+/* Native / kiosk: kart metinleri koyu (beyaz zemin + beyaz yazı olmasın) */
+body.gm-pro-abonelik-body {
+    color: #fff;
+}
+.gm-pro-abonelik .gm-pro-page-body {
+    color: #0f172a;
+    background: #f1f5f9;
+    border-radius: 18px;
+    margin: 0 14px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 18px 48px rgba(7, 20, 40, 0.35);
+}
+.gm-pro-abonelik .gm-pro-page-body .bg-white,
+.gm-pro-abonelik .gm-pro-page-body article,
+.gm-pro-abonelik .gm-pro-page-body h1,
+.gm-pro-abonelik .gm-pro-page-body h2,
+.gm-pro-abonelik .gm-pro-page-body h3,
+.gm-pro-abonelik .gm-pro-page-body h4 {
+    color: #0f172a;
+}
+/* Açık kartta text-white kaybolmasın; koyu buton / gradient kendi yazısını korur */
+.gm-pro-abonelik .gm-pro-page-body .bg-white .text-white {
+    color: inherit;
+}
+.gm-pro-abonelik .gm-pro-page-body .bg-slate-900.text-white,
+.gm-pro-abonelik .gm-pro-page-body .bg-slate-800.text-white,
+.gm-pro-abonelik .gm-pro-page-body .bg-emerald-600.text-white,
+.gm-pro-abonelik .gm-pro-page-body .bg-indigo-600.text-white,
+.gm-pro-abonelik .gm-pro-page-body .bg-amber-600.text-white,
+.gm-pro-abonelik .gm-pro-page-body [style*="linear-gradient"].text-white,
+.gm-pro-abonelik .gm-pro-page-body [style*="linear-gradient"] .text-white {
+    color: #fff;
+}
+
+.gm-pro-abonelik .gm-pro-ay-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 28px;
+    height: 78px;
+    flex-shrink: 0;
+    gap: 1rem;
+}
+.gm-pro-abonelik .gm-pro-ay-header-left {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-width: 0;
+}
+.gm-pro-abonelik .gm-pro-ay-back {
+    color: #fff;
+    font-size: 22px;
+    text-decoration: none;
+    transition: transform 0.25s ease;
+    line-height: 1;
+}
+.gm-pro-abonelik .gm-pro-ay-back:hover { transform: scale(1.08) translateX(-3px); color: #fff; }
+.gm-pro-abonelik .gm-pro-ay-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    min-width: 0;
+}
+.gm-pro-abonelik .gm-pro-ay-logo img { display: none !important; }
+.gm-pro-abonelik .gm-pro-ay-logo img.gm-brand-logo { display: block !important; }
+.gm-pro-abonelik .gm-pro-ay-brand {
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: #fff;
+    line-height: 1;
+}
+.gm-pro-abonelik .gm-pro-ay-brand span { color: #93c5fd; font-weight: 800; }
+.gm-pro-abonelik .gm-pro-ay-logo .pos {
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1.15rem;
+    opacity: 0.92;
+}
+.gm-pro-abonelik .gm-pro-ay-logo .subtitle {
+    font-size: 0.75rem;
+    font-weight: 500;
+    margin-left: 0.45rem;
+    opacity: 0.75;
+    border-left: 1px solid rgba(255,255,255,0.28);
+    padding-left: 0.85rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.gm-pro-abonelik .gm-pro-ay-header-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-shrink: 0;
+}
+.gm-pro-abonelik .gm-pro-ay-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+.gm-pro-abonelik .gm-pro-ay-status i {
+    font-size: 15px;
+    color: #10b981;
+    text-shadow: 0 0 8px rgba(16,185,129,0.6);
+}
+.gm-pro-abonelik .gm-pro-ay-status small {
+    font-size: 9px;
+    color: rgba(255,255,255,0.7);
+    display: block;
+}
+.gm-pro-abonelik .gm-pro-ay-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.2;
+    border-left: 1px solid rgba(255,255,255,0.2);
+    padding-left: 18px;
+    background: none;
+    border-top: 0;
+    border-right: 0;
+    border-bottom: 0;
+    color: #fff;
+    cursor: pointer;
+}
+.gm-pro-abonelik .gm-pro-ay-user small {
+    font-size: 10px;
+    color: rgba(255,255,255,0.7);
+    display: block;
+}
+.gm-pro-abonelik .gm-pro-ay-time {
+    font-size: 16px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+/* —— İçerik paneli —— */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .gm-pro-abonelik .main-content,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .gm-pro-abonelik .paket-sayfa-main {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    margin: 0 14px 14px !important;
+    padding: 16px 18px 22px !important;
+    max-width: none !important;
+    width: auto !important;
+    overflow-y: auto !important;
+    background: var(--pro-ab-bg) !important;
+    border-radius: 18px !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    box-shadow: 0 18px 48px rgba(7, 20, 40, 0.35) !important;
+    color: var(--pro-ab-soft) !important;
+}
+
+/* Header zaten “ABONELİK & FATURA” — sayfa başlığını kaldır */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-baslik {
+    display: none !important;
+}
+
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-wrap {
+    gap: 0 !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-wrap.space-y-6 > :not([hidden]) ~ :not([hidden]),
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-wrap.sm\:space-y-8 > :not([hidden]) ~ :not([hidden]),
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-wrap.lg\:space-y-10 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 12px !important;
+}
+
+/* Tüm panel metinleri — koyu, okunaklı (body beyazını ezer) */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main p,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main span,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main li,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main h1,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main h2,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main h3,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main h4,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main label {
+    color: inherit;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .text-slate-900,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .text-slate-800,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .text-slate-700,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .text-indigo-900 {
+    color: var(--pro-ab-ink) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .text-slate-600,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .text-slate-500 {
+    color: var(--pro-ab-soft) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .text-slate-400,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .text-slate-300 {
+    color: var(--pro-ab-muted) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .text-indigo-600,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .text-indigo-500,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .text-blue-500,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .text-violet-600,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .text-violet-700 {
+    color: var(--pro-ab-accent) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .bg-white {
+    background: var(--pro-ab-card) !important;
+    color: var(--pro-ab-soft) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .bg-indigo-50,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .bg-indigo-50\/60,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .bg-violet-50,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .bg-blue-50 {
+    background: #eff6ff !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .border-violet-100,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .border-indigo-100,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .border-indigo-100\/80 {
+    border-color: #bfdbfe !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .bg-white .text-white {
+    color: inherit !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .bg-slate-900.text-white,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .bg-slate-800.text-white,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .bg-emerald-600.text-white,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .bg-indigo-600.text-white,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main .bg-amber-600.text-white,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main [style*="linear-gradient"].text-white,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-main [style*="linear-gradient"] .text-white {
+    color: #fff !important;
+}
+
+/* Özet kartları */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ozet-grid {
+    gap: 10px !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ozet-grid > .bg-white {
+    background: var(--pro-ab-card) !important;
+    border: 1px solid var(--pro-ab-line) !important;
+    border-radius: 14px !important;
+    padding: 1rem 1.15rem !important;
+    box-shadow: none !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ozet-grid .absolute.-right-6 {
+    display: none !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ozet-grid .bg-indigo-50,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ozet-grid .bg-blue-50 {
+    background: #eff6ff !important;
+    color: var(--pro-ab-accent) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ozet-grid .mb-6 {
+    margin-bottom: 0.75rem !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ozet-grid .mt-6 {
+    margin-top: 0.65rem !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ozet-grid .bg-slate-50 {
+    background: #f8fafc !important;
+    border-color: #eef2f7 !important;
+    padding: 0.65rem 0.8rem !important;
+}
+
+/* Paket seçenekleri */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-secenekleri-section {
+    background: var(--pro-ab-card) !important;
+    border: 1px solid var(--pro-ab-line) !important;
+    border-radius: 14px !important;
+    padding: 1rem 1.1rem 1.15rem !important;
+    box-shadow: none !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-secenekleri-head {
+    margin-bottom: 0.85rem !important;
+    padding-bottom: 0.75rem !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-secenekleri-eyebrow {
+    color: var(--pro-ab-accent) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-secenekleri-title {
+    font-size: 1.05rem !important;
+    color: var(--pro-ab-ink) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-secenekleri-desc {
+    font-size: 0.75rem !important;
+    color: var(--pro-ab-muted) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-secenekleri-badge {
+    color: var(--pro-ab-accent-deep) !important;
+    background: #eff6ff !important;
+    border-color: #bfdbfe !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ozellik-global-toggle[aria-expanded="true"] {
+    background: #eff6ff !important;
+    border-color: #93c5fd !important;
+    color: var(--pro-ab-accent-deep) !important;
+}
+
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-grid {
+    gap: 10px !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-kart {
+    background: #fff !important;
+    border: 1px solid var(--pro-ab-line) !important;
+    border-radius: 12px !important;
+    padding: 0.9rem 1rem !important;
+    box-shadow: none !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-kart:hover {
+    box-shadow: 0 8px 20px -12px rgba(15, 23, 42, 0.12) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-kart--current {
+    border-color: #86efac !important;
+    background: linear-gradient(160deg, #f0fdf4 0%, #fff 55%) !important;
+    box-shadow: none !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-kart--recommended {
+    border-color: #93c5fd !important;
+    box-shadow: 0 0 0 1px rgba(25, 118, 210, 0.18) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-kart--business {
+    border-color: #cbd5e1 !important;
+    background: #fff !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-rozet--recommended {
+    background: linear-gradient(145deg, #1976d2 0%, #0d47a1 100%) !important;
+    color: #fff !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-aktif-serit {
+    background: linear-gradient(180deg, #34d399 0%, #059669 100%) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-title,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-tier {
+    color: var(--pro-ab-ink) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-tier {
+    color: var(--pro-ab-muted) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-price-main,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-price-main.text-indigo-600 {
+    color: var(--pro-ab-accent-deep) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-price-sub {
+    color: var(--pro-ab-muted) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-kart a.bg-slate-900,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-kart button.bg-slate-900 {
+    background: linear-gradient(145deg, #1976d2 0%, #0d47a1 100%) !important;
+    color: #fff !important;
+    box-shadow: 0 6px 14px rgba(13, 71, 161, 0.2) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-kart a.hover\:bg-indigo-600:hover,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-kart button.hover\:bg-indigo-600:hover {
+    background: var(--pro-ab-accent) !important;
+}
+
+/* Özellik satırları — daha koyu */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-kart li.text-slate-600,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-kart .text-slate-600 {
+    color: #334155 !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-kart .text-violet-600 {
+    color: var(--pro-ab-accent) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-plan-kart .border-violet-100 {
+    border-color: #bfdbfe !important;
+}
+
+/* Abonelik süresi kutusu */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-kutu {
+    background: #f8fafc !important;
+    border: 1px solid var(--pro-ab-line) !important;
+    border-radius: 12px !important;
+    box-shadow: none !important;
+    padding: 0.85rem !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-head-icon {
+    background: #eff6ff !important;
+    color: var(--pro-ab-accent) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-label {
+    color: var(--pro-ab-muted) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-hint {
+    color: #94a3b8 !important;
+}
+
+/* Ay chip — Pro mavi */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ay-chip {
+    background: #fff !important;
+    border-color: var(--pro-ab-line) !important;
+    color: #334155 !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ay-chip-title {
+    color: var(--pro-ab-ink) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ay-chip-sub {
+    color: var(--pro-ab-muted) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ay-chip:hover {
+    border-color: #93c5fd !important;
+    background: #f8fafc !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ay-chip.is-active {
+    border-color: var(--pro-ab-accent) !important;
+    background: linear-gradient(180deg, #eff6ff 0%, #fff 100%) !important;
+    box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.12) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ay-chip.is-discount:not(.is-active) {
+    border-color: #bfdbfe !important;
+    background: #fff !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ay-chip.is-recommended.is-active {
+    border-color: var(--pro-ab-accent-deep) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ay-chip.is-discount .paket-ay-chip-sub,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ay-chip.is-recommended .paket-ay-chip-sub {
+    color: var(--pro-ab-accent) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ay-chip-tag {
+    background: var(--pro-ab-accent) !important;
+    color: #fff !important;
+    box-shadow: none !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-ay-chip-tag--sale {
+    background: var(--pro-ab-accent-deep) !important;
+    color: #fff !important;
+}
+
+/* Ödenecek tutar — açık, okunaklı (koyu kutu kaldırıldı) */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-ozet {
+    background: #fff !important;
+    border: 1px solid var(--pro-ab-line) !important;
+    color: var(--pro-ab-ink) !important;
+    border-radius: 12px !important;
+    padding: 0.7rem 0.85rem !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-ozet-label {
+    color: var(--pro-ab-muted) !important;
+    font-size: 0.62rem !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-fiyat {
+    color: var(--pro-ab-accent-deep) !important;
+    font-size: 1.25rem !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-fiyat-ham {
+    color: #94a3b8 !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-efektif,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-efektif-val,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-efektif-unit {
+    color: var(--pro-ab-soft) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-efektif-badge {
+    background: #eff6ff !important;
+    color: var(--pro-ab-accent-deep) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-indirim {
+    background: #eff6ff !important;
+    border: 1px solid #bfdbfe !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-indirim > i {
+    color: var(--pro-ab-accent) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-indirim-bas {
+    color: var(--pro-ab-accent-deep) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-abonelik-indirim-alt {
+    color: var(--pro-ab-muted) !important;
+}
+
+/* Upsell — ince açık şerit, koyu metin */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner {
+    margin-bottom: 0 !important;
+    padding: 0.85rem 1rem !important;
+    border-radius: 12px !important;
+    border: 1px solid #bfdbfe !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    color: var(--pro-ab-soft) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner__icon {
+    background: linear-gradient(145deg, #1976d2 0%, #0d47a1 100%) !important;
+    color: #fff !important;
+    box-shadow: none !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner__eyebrow {
+    color: var(--pro-ab-accent) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner h4,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner .text-slate-900 {
+    font-size: 0.92rem !important;
+    color: var(--pro-ab-ink) !important;
+    line-height: 1.35 !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner p.text-sm,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner .text-slate-600,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner .text-slate-800,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner strong {
+    font-size: 0.78rem !important;
+    color: var(--pro-ab-soft) !important;
+    margin-top: 0.3rem !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner p.text-xs {
+    display: none !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner__cta {
+    background: linear-gradient(145deg, #1976d2 0%, #0d47a1 100%) !important;
+    color: #fff !important;
+    box-shadow: none !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner__cta:hover {
+    background: var(--pro-ab-accent) !important;
+    color: #fff !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner-aksiyon a.bg-white,
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner-aksiyon a.border-slate-200 {
+    background: #fff !important;
+    border: 1px solid var(--pro-ab-line) !important;
+    color: var(--pro-ab-ink) !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-upsell-banner-aksiyon a.border-slate-200:hover {
+    border-color: #93c5fd !important;
+    color: var(--pro-ab-accent-deep) !important;
+}
+
+/* Kampanya */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-kampanya-banner {
+    margin-bottom: 0 !important;
+    border-radius: 10px !important;
+    border: 1px solid var(--pro-ab-line) !important;
+    background: #fff !important;
+    padding: 0.7rem 0.9rem !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-kampanya-banner__icon {
+    background: #eff6ff !important;
+    color: var(--pro-ab-accent) !important;
+}
+
+/* Alt grid */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-alt-grid {
+    gap: 10px !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-alt-grid > .bg-white {
+    background: var(--pro-ab-card) !important;
+    border: 1px solid var(--pro-ab-line) !important;
+    border-radius: 12px !important;
+    padding: 1rem 1.1rem !important;
+    box-shadow: none !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-alt-grid .mb-6 {
+    margin-bottom: 0.75rem !important;
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-alt-grid .py-8 {
+    padding-top: 1.25rem !important;
+    padding-bottom: 1.25rem !important;
+}
+
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .form-input:focus {
+    border-color: var(--pro-ab-accent) !important;
+    box-shadow: 0 0 0 4px rgba(25, 118, 210, 0.14) !important;
+}
+
+@media (max-width: 960px) {
+    html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .gm-pro-abonelik .main-content,
+    html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .gm-pro-abonelik .paket-sayfa-main {
+        margin: 0 8px 8px !important;
+        padding: 12px 10px 16px !important;
+        border-radius: 14px !important;
+    }
+    .gm-pro-abonelik .gm-pro-ay-logo .subtitle,
+    .gm-pro-abonelik .gm-pro-ay-status {
+        display: none;
+    }
+    html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-secenekleri-section {
+        padding: 0.85rem !important;
+    }
+}

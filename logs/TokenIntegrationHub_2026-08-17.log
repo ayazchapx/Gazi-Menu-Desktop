@@ -1,0 +1,118 @@
+----- Log started at 2026-08-17 17:18:59 ------
+Token Integration Hub Version: 2.5.0.1
+-------------------------------------------------
+[2026-08-17 17:18:59] [I] ConnectionWrapper: Connection Started
+[2026-08-17 17:18:59] [I] ConnectionWrapper: DLL Version: 2.5.0.1
+[2026-08-17 17:18:59] [I] ConnectionAndroid: Connected Device Count : 8
+[2026-08-17 17:18:59] [I] ConnectionAndroid: VID: 5075 PID: 13671
+[2026-08-17 17:18:59] [I] ConnectionAndroid: VID: 1032 PID: 21634
+[2026-08-17 17:18:59] [I] ConnectionAndroid: Handle Part Called
+[2026-08-17 17:19:00] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-17 17:19:00] [I] ConnectionAndroid: VID: 3504 PID: 23190
+[2026-08-17 17:19:00] [I] ConnectionAndroid: Handle Part Called
+[2026-08-17 17:19:00] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-17 17:19:00] [I] ConnectionAndroid: VID: 32902 PID: 20973
+[2026-08-17 17:19:00] [I] ConnectionAndroid: VID: 32902 PID: 42782
+[2026-08-17 17:19:00] [I] ConnectionAndroid: VID: 8523 PID: 29280
+[2026-08-17 17:19:00] [I] ConnectionAndroid: VID: 6353 PID: 20193
+[2026-08-17 17:19:00] [I] ConnectionAndroid: Handle Part Called
+[2026-08-17 17:19:00] [I] ConnectionAndroid: Sent getProtocol
+[2026-08-17 17:19:00] [I] ConnectionAndroid: Version Code Device: 2
+[2026-08-17 17:19:01] [I] ConnectionAndroid: Accessory Identification Sent
+[2026-08-17 17:19:01] [I] ConnectionAndroid: Attempted To Put Device Into Accessory Mode
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Android Found:
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Interface 0. altSetting 0. Num of endpoints: 2
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Endpoint type 
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Bulk
+[2026-08-17 17:19:02] [I] ConnectionAndroid: IN
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Address 129
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Endpoint type 
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Bulk
+[2026-08-17 17:19:02] [I] ConnectionAndroid: OUT
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Address 1
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Interface Claimed, Ready To Transfer Data
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Device Added With VID: 5075 PID: 13671
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Device Added With VID: 8523 PID: 29280
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Device Added With VID: 6353 PID: 11520
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Device Added With VID: 1032 PID: 21634
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Device Added With VID: 3504 PID: 23190
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 20973
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Device Added With VID: 8523 PID: 29280
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Device Added With VID: 32902 PID: 42782
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Claim interface result: 0
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Listening in port
+[2026-08-17 17:19:02] [I] Connection: Sending Hello
+[2026-08-17 17:19:02] [I] Connection: Verification key: asdfg
+[2026-08-17 17:19:02] [I] Connection: Request Type: 4 Enqueued 72 bytes to write.
+[2026-08-17 17:19:02] [I] ConnectionAndroid: Device Initialized
+[2026-08-17 17:19:02] [I] ConnectionWrapper: Connection Android Object Created
+[2026-08-17 17:19:02] [I] ConnectionWrapper: Connection Linux Object Created
+[2026-08-17 17:19:02] [I] ConnectionWrapper: setDeviceStateCallback called
+[2026-08-17 17:19:02] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 0
+[2026-08-17 17:19:02] [I] Connection: Device State Callback Is Initialized
+[2026-08-17 17:19:02] [I] ConnectionWrapper: Setting deviceStateCallback for device index: 1
+[2026-08-17 17:19:02] [I] Connection: Device State Callback Is Initialized
+[2026-08-17 17:19:02] [I] ConnectionWrapper: setSerialInCallback called
+[2026-08-17 17:19:02] [I] ConnectionWrapper: Setting serialInCallback for device index: 0
+[2026-08-17 17:19:02] [I] Connection: Serial In Callback Is Initialized
+[2026-08-17 17:19:02] [I] ConnectionWrapper: Setting serialInCallback for device index: 1
+[2026-08-17 17:19:02] [I] Connection: Serial In Callback Is Initialized
+[2026-08-17 17:19:02] [I] TLVProtocol: Type of chunk: 5 - Length of chunk: 928 - Value of chunk: {"certificate":"-----BEGIN CERTIFICATE-----\nMIICpjCCAiygAwIBAgIJAO69YJQcSqz5MAoGCCqGSM49BAMDMIGYMVAwTgYDVQQD\nDEdUb2tlbiBGaW5hbnNhbCBUZWtub2xvamlsZXIgT0tDIEVsZWt0cm9uaWsgU2Vy\ndGlmaWthIEhpem1ldCBTYWdsYXlpY2lzaTEkMCIGA1UECgwbVG9rZW4gRmluYW5z\nYWwgVGVrbm9sb2ppbGVyMQswCQYDVQQGEwJUUjERMA8GA1UEBwwISXN0YW5idWww\nHhcNMjYwMTA2MTE1MDQxWhcNMzcwMTAzMTE1MDQxWjBdMRUwEwYDVQQFEwxBVjAw\nMDAyOTA2MzQxJDAiBgNVBAoMG1Rva2VuIEZpbmFuc2FsIFRla25vbG9qaWxlcjEL\nMAkGA1UEBhMCVFIxETAPBgNVBAcMCElzdGFuYnVsMHYwEAYHKoZIzj0CAQYFK4EE\nACIDYgAEw+Ye\/3pXSfkSC10owR9ZrqcSXMNDrwuxr+4uveCbPexyrFXUEDck0NQh\n+E2hG07KMDdLj36TnSBrQQtVW5TU3nCD9W3cx9D5sH\/ND9h0KAYdoDLYZrO9r19U\n9WEjWm88o3wwejAJBgNVHRMEAjAAMA4GA1UdDwEB\/wQEAwIFoDAdBgNVHQ4EFgQU\nNMWAkZKmeeavppri3NfLv+EwvQgwHwYDVR0jBBgwFoAUr0+S6mYN\/u6PQ33Mn+h1\ntgrrwzYwHQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMAoGCCqGSM49BAMD\nA2gAMGUCMQDOY\/8rU8jSMcl8oyGmfH789GE\/5QfrdiW4092wDCG\/PPYxd6CIeiDj\nWtRVM89Ihk8CMBMkAncURlJsugu\/J\/guaRgZuNqsRzXgyyMAe6jJb\/fzKsiWW\/8a\ncu0xUZSYpmo0zQ==\n-----END CERTIFICATE-----\n","sign":"2b21f89d6f38002ffbbdc22562ae93349700a7c5c36ad105089b659a90428fd2bdd81cea3de595b349d220114947454c34e0205a0ada9598d0cc31a36ad1af3e1360fe22794e83f6da4efb85f9259b7df6e938ecca9cf76babd30f5b791c0472"} - Control of chunk: 19995
+[2026-08-17 17:19:02] [I] Connection: Received Data Type: 49
+[2026-08-17 17:19:02] [I] Connection: Received Data Type: 5
+[2026-08-17 17:19:02] [I] HelperFunctions: Certificate verifying process started
+[2026-08-17 17:19:02] [I] HelperFunctions: Trying to verify certificate
+[2026-08-17 17:19:02] [I] HelperFunctions: -------------------
+[2026-08-17 17:19:02] [I] BIO_Output: Version: 3
+
+[2026-08-17 17:19:02] [I] BIO_Output: Serial: eebd60941c4aacf9
+
+[2026-08-17 17:19:02] [I] X509_Info: Issuer: /CN=Token Finansal Teknolojiler OKC Elektronik Sertifika Hizmet Saglayicisi/O=Token Finansal Teknolojiler/C=TR/L=Istanbul
+[2026-08-17 17:19:02] [I] X509_Info: Valid From: Jan  6 11:50:41 2026 GMT
+[2026-08-17 17:19:02] [I] X509_Info: Valid Until: Jan  6 11:50:41 2026 GMTJan  3 11:50:41 2037 GMT
+[2026-08-17 17:19:02] [I] X509_Info: Subject: /serialNumber=AV0000290634/O=Token Finansal Teknolojiler/C=TR/L=Istanbul
+[2026-08-17 17:19:02] [I] TLVProtocol: Type of chunk: 4 - Length of chunk: 16 - Value of chunk: OK - Control of chunk: 50012
+[2026-08-17 17:19:02] [I] X509_Info: Public Key: Public-Key: (384 bit)
+pub:
+    04:c3:e6:1e:ff:7a:57:49:f9:12:0b:5d:28:c1:1f:
+    59:ae:a7:12:5c:c3:43:af:0b:b1:af:ee:2e:bd:e0:
+    9b:3d:ec:72:ac:55:d4:10:37:24:d0:d4:21:f8:4d:
+    a1:1b:4e:ca:30:37:4b:8f:7e:93:9d:20:6b:41:0b:
+    55:5b:94:d4:de:70:83:f5:6d:dc:c7:d0:f9:b0:7f:
+    cd:0f:d8:74:28:06:1d:a0:32:d8:66:b3:bd:af:5f:
+    54:f5:61:23:5a:6f:3c
+ASN1 OID: secp384r1
+NIST CURVE: P-384
+
+[2026-08-17 17:19:02] [I] HelperFunctions: -------------------
+[2026-08-17 17:19:02] [I] HelperFunctions: device identifier 0
+[2026-08-17 17:19:02] [I] HelperFunctions: Got certificate public key
+[2026-08-17 17:19:02] [I] HelperFunctions: Sign verificator initialized
+[2026-08-17 17:19:02] [I] HelperFunctions: Certificate content verificator initialized
+[2026-08-17 17:19:02] [I] HelperFunctions: Verification result: 1
+[2026-08-17 17:19:02] [I] HelperFunctions: Signature length: 102
+[2026-08-17 17:19:02] [I] HelperFunctions: Certificate verification successful
+[2026-08-17 17:19:02] [I] Connection: Sharing key
+[2026-08-17 17:19:02] [I] Connection: Request Type: 6 Enqueued 104 bytes to write.
+[2026-08-17 17:19:02] [I] Connection: Received Data Type: 50
+[2026-08-17 17:19:02] [I] Connection: Received Data Type: 49
+[2026-08-17 17:19:02] [I] Connection: Received Data Type: 4
+[2026-08-17 17:19:02] [I] Connection: Received Data Type: 50
+[2026-08-17 17:19:02] [I] TLVProtocol: Type of chunk: 6 - Length of chunk: 16 - Value of chunk: OK - Control of chunk: 15044
+[2026-08-17 17:19:02] [I] Connection: Received Data Type: 49
+[2026-08-17 17:19:02] [I] Connection: Received Data Type: 6
+[2026-08-17 17:19:02] [I] Connection: SHARE_KEY Data Received
+[2026-08-17 17:19:02] [I] Connection: SHARE_KEY Data Received And Data Is OK
+[2026-08-17 17:19:02] [I] Connection: DEVICE_INFO Request Sent
+[2026-08-17 17:19:02] [I] Connection: Request Type: 0 Enqueued 136 bytes to write.
+[2026-08-17 17:19:02] [I] Connection: ConnectionState is 1 (Active)
+[2026-08-17 17:19:02] [I] Connection: Received Data Type: 50
+[2026-08-17 17:19:02] [I] TLVProtocol: Type of chunk: 0 - Length of chunk: 32 - Value of chunk: AV0000290634 - Control of chunk: 22016
+[2026-08-17 17:19:02] [I] Connection: Received Data Type: 49
+[2026-08-17 17:19:02] [I] Connection: Received Data Type: 0
+[2026-08-17 17:19:02] [I] Connection: Device State Callback Invoking 1 : AV0000290634
+[2026-08-17 17:19:02] [I] Connection: Request Type: 2 Enqueued 72 bytes to write.
+[2026-08-17 17:19:02] [I] Connection: FISCAL_INFO Request Sent
+[2026-08-17 17:19:02] [I] TLVProtocol: Type of chunk: 0 - Length of chunk: 16 - Value of chunk: OK - Control of chunk: 59058
+[2026-08-17 17:19:02] [I] TLVProtocol: Type of chunk: 2 - Length of chunk: 352 - Value of chunk: {"businessMode":0,"paymentAppInfo":[0],"pluCount":4,"plus":[{"barcode":"123456789008","name":"FUSE TEA LIMON","pluNo":4,"price":3000,"sectionNo":4,"status":1,"taxPercent":1000,"type":0,"unit":"","vatID":1},{"barcode":"123456789003","name":"ULUDAG LIMONATA","pluNo":3,"price":2500,"sectionNo":4,"status":1,"taxPercent":1000,"type":0,"unit":"","vatID":1},{"barcode":"123456789002","name":"ALGIDA MAGNUM","pluNo":2,"price":2500,"sectionNo":1,"status":1,"taxPercent":1000,"type":0,"unit":"","vatID":1},{"barcode":"123456789001","name":"ETI GOFRET","pluNo":1,"price":500,"sectionNo":1,"status":1,"taxPercent":1000,"type":0,"unit":"","vatID":1}],"receiptLimit":null,"sectionCount":6,"sections":[{"limit":0,"name":"YÝYECEK","price":100,"sectionNo":1,"status":1,"taxPercent":1000,"type":0},{"limit":0,"name":"ALKOL","price":200,"sectionNo":2,"status":1,"taxPercent":2000,"type":0},{"limit":0,"name":"TEKEL","price":300,"sectionNo":3,"status":1,"taxPercent":0,"type":0},{"limit":0,"name":"ÝÇECEK","price":400,"sectionNo":4,"status":1,"taxPercent":1000,"type":0},{"limit":0,"name":"EKMEK","price":500,"sectionNo":5,"status":1,"taxPercent":100,"type":0},{"limit":0,"name":"GÝYÝM","price":600,"sectionNo":6,"status":1,"taxPercent":2000,"type":0}]} - Control of chunk: 9767
+[2026-08-17 17:19:02] [I] TLVProtocol: Type of chunk: 2 - Length of chunk: 16 - Value of chunk: OK - Control of chunk: 23935

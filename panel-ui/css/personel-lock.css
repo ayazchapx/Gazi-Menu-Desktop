@@ -1,0 +1,617 @@
+/* Personel PIN kilidi — arama, filtre */
+.gm-personel-lock-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483646;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.72);
+  font-family: 'Poppins', system-ui, sans-serif;
+  pointer-events: auto !important;
+  touch-action: manipulation;
+}
+.gm-personel-lock-overlay.open {
+  display: flex;
+}
+
+html.gm-personel-lock-active,
+html.gm-personel-lock-active body {
+  overflow: hidden !important;
+}
+/* Kilit açıkken diğer her şeyi dondur (Swal / cart / shell / paket-kilit dahil) */
+html.gm-personel-lock-active body > *:not(#gmPersonelLockOverlay):not(.gm-personel-lock-overlay) {
+  pointer-events: none !important;
+  user-select: none !important;
+}
+html.gm-personel-lock-active #gmPersonelLockOverlay,
+html.gm-personel-lock-active .gm-personel-lock-overlay,
+html.gm-personel-lock-active .gm-personel-lock-overlay * {
+  pointer-events: auto !important;
+  user-select: auto !important;
+}
+html.gm-personel-lock-active .gm-personel-lock-search-wrap > i {
+  pointer-events: none !important;
+}
+html.gm-personel-lock-active .swal2-container,
+html.gm-personel-lock-active #gm-paket-kilit-overlay {
+  display: none !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+
+.gm-personel-lock-panel {
+  width: min(760px, 100%);
+  max-height: min(94vh, 860px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.22);
+}
+
+.gm-personel-lock-head {
+  flex-shrink: 0;
+  padding: 18px 18px 14px;
+  border-bottom: 1px solid #f1f5f9;
+}
+.gm-personel-lock-head-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.gm-personel-lock-head-text {
+  min-width: 0;
+  flex: 1;
+}
+.gm-personel-lock-title {
+  margin: 0;
+  color: #0f172a;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+.gm-personel-lock-sub {
+  margin: 4px 0 0;
+  color: #64748b;
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.gm-personel-lock-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.gm-personel-lock-qr-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 10px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.gm-personel-lock-qr-btn:hover {
+  background: #1d4ed8;
+}
+.gm-personel-lock-qr-btn[hidden] {
+  display: none !important;
+}
+
+.gm-personel-lock-qr-modal {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.62);
+  pointer-events: auto;
+}
+.gm-personel-lock-qr-modal .gm-personel-lock-qr-card {
+  pointer-events: auto;
+}
+.gm-personel-lock-qr-modal[hidden] {
+  display: none !important;
+}
+.gm-personel-lock-qr-card {
+  position: relative;
+  width: min(340px, 100%);
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 20px;
+  padding: 28px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.4);
+}
+.gm-personel-lock-qr-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.gm-personel-lock-qr-close:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+.gm-personel-lock-qr-kicker {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #a5b4fc;
+}
+.gm-personel-lock-qr-box {
+  width: 100%;
+  background: #fff;
+  border-radius: 16px;
+  padding: 12px;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.gm-personel-lock-qr-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.gm-personel-lock-qr-box p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.45;
+}
+.gm-personel-lock-qr-hint {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: center;
+  color: #94a3b8;
+}
+.gm-personel-lock-qr-yenile {
+  margin-top: 4px;
+  border: 0;
+  background: transparent;
+  color: #a5b4fc;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.gm-personel-lock-qr-yenile:hover {
+  color: #c7d2fe;
+}
+
+.gm-personel-lock-body {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: 12px 14px 16px;
+}
+
+#gmPersonelLockStepUsers {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  flex: 1;
+  overflow: hidden;
+}
+
+.gm-personel-lock-tools {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.gm-personel-lock-search-wrap {
+  position: relative;
+}
+.gm-personel-lock-search-wrap > i {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94a3b8;
+  font-size: 12px;
+  pointer-events: none;
+}
+.gm-personel-lock-search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px 12px 38px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: inherit;
+  font-weight: 600;
+  color: #0f172a;
+  background: #f8fafc;
+  outline: none;
+}
+.gm-personel-lock-search:focus {
+  border-color: var(--pro-ms-accent, #1976d2);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.12);
+}
+
+.gm-personel-lock-rol-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.gm-personel-rol-tab {
+  padding: 7px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  background: #fff;
+  color: #64748b;
+  font-size: 0.72rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.gm-personel-rol-tab:hover {
+  border-color: #94a3b8;
+  color: #0f172a;
+}
+.gm-personel-rol-tab.is-active {
+  background: var(--pro-ms-accent, #1976d2);
+  border-color: var(--pro-ms-accent, #1976d2);
+  color: #fff;
+}
+
+.gm-personel-lock-users {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  padding-right: 2px;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  align-content: start;
+}
+@media (min-width: 640px) {
+  .gm-personel-lock-users {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.gm-personel-letter {
+  grid-column: 1 / -1;
+  margin: 4px 2px 0;
+  padding: 4px 2px 0;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+.gm-personel-lock-overlay.is-forced .gm-personel-lock-qr-btn[hidden],
+.gm-personel-lock-qr-btn[hidden],
+.gm-personel-lock-qr-modal[hidden],
+#gmPersonelLockStepUsers[hidden],
+#gmPersonelLockStepPin[hidden],
+.gm-personel-lock-step-pin[hidden],
+.gm-personel-lock-empty[hidden] {
+  display: none !important;
+}
+
+.gm-personel-lock-overlay.is-pin .gm-personel-lock-panel {
+  width: min(400px, 100%);
+  max-height: min(92vh, 640px);
+}
+.gm-personel-lock-overlay.is-pin .gm-personel-lock-head {
+  padding: 14px 16px 12px;
+}
+.gm-personel-lock-overlay.is-pin .gm-personel-lock-body {
+  padding: 10px 16px 16px;
+  overflow: hidden;
+}
+
+.gm-personel-user-chip {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #fff;
+  color: #0f172a;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  transition: border-color 0.15s, background 0.15s;
+  flex-shrink: 0;
+}
+.gm-personel-user-chip:hover:not(.is-disabled) {
+  border-color: #94a3b8;
+  background: #f8fafc;
+}
+.gm-personel-user-chip.active {
+  border-color: var(--pro-ms-accent, #1976d2);
+  background: #f0f7ff;
+}
+.gm-personel-user-chip.is-current {
+  border-color: #86efac;
+  background: #f0fdf4;
+}
+.gm-personel-user-chip.is-disabled {
+  opacity: 0.75;
+  cursor: pointer;
+  background: #f8fafc;
+}
+.gm-personel-lock-empty.is-error {
+  color: #b91c1c;
+  font-weight: 700;
+}
+.gm-personel-user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 14px;
+  font-weight: 700;
+  background: #e2e8f0;
+  color: #334155;
+}
+.gm-personel-user-chip.active .gm-personel-user-avatar,
+.gm-personel-user-chip.is-current .gm-personel-user-avatar {
+  background: var(--pro-ms-accent, #1976d2);
+  color: #fff;
+}
+.gm-personel-user-chip.is-current .gm-personel-user-avatar {
+  background: #16a34a;
+}
+.gm-personel-user-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+.gm-personel-user-name {
+  font-size: 0.92rem;
+  font-weight: 650;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.gm-personel-user-role {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.gm-personel-user-chevron {
+  color: #cbd5e1;
+  font-size: 11px;
+  flex-shrink: 0;
+}
+.gm-personel-user-chip:hover:not(.is-disabled) .gm-personel-user-chevron,
+.gm-personel-user-chip.active .gm-personel-user-chevron {
+  color: #64748b;
+}
+
+.gm-personel-lock-empty {
+  color: #64748b;
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-align: center;
+  padding: 28px 12px;
+}
+.gm-personel-lock-hint {
+  flex-shrink: 0;
+  margin: 8px 0 0;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.gm-personel-lock-step-pin:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  justify-content: center;
+}
+.gm-personel-lock-back {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 8px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 0.75rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+.gm-personel-lock-back:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.gm-personel-lock-selected {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.gm-personel-lock-selected-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--pro-ms-accent, #1976d2);
+  color: #fff;
+}
+.gm-personel-lock-selected-name {
+  font-size: 0.9rem;
+  font-weight: 650;
+  color: #0f172a;
+}
+
+.gm-personel-pin-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.gm-personel-pin-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  display: inline-block;
+  transition: background 0.12s, transform 0.12s;
+}
+.gm-personel-pin-dot.filled {
+  background: #0f172a;
+  transform: scale(1.08);
+}
+
+.gm-personel-lock-msg {
+  min-height: 16px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #64748b;
+  text-align: center;
+  margin-bottom: 8px;
+}
+.gm-personel-lock-msg.is-error {
+  color: #dc2626;
+  font-weight: 650;
+}
+
+.gm-personel-numpad {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  width: min(280px, 100%);
+  margin: 0 auto;
+  flex-shrink: 0;
+}
+.gm-personel-numpad-btn {
+  height: clamp(42px, 7.2vh, 52px);
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: 650;
+  font-family: inherit;
+  background: #fff;
+  color: #0f172a;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background 0.12s, border-color 0.12s;
+}
+.gm-personel-numpad-btn:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+.gm-personel-numpad-btn:active {
+  background: #f1f5f9;
+}
+.gm-personel-numpad-btn.ghost {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 1rem;
+}
+.gm-personel-numpad-btn.ghost:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+#kd-user-btn,
+.kd-pro-user,
+.gm-pro-ay-user,
+.gm-pro-ms-user,
+.user-profile-btn,
+.pk-header__user {
+  cursor: pointer;
+}
+
+@media (max-width: 420px) {
+  .gm-personel-lock-panel {
+    width: 100%;
+    border-radius: 14px;
+    max-height: 96vh;
+  }
+  .gm-personel-lock-overlay.is-pin .gm-personel-lock-panel {
+    width: 100%;
+    max-height: 96vh;
+  }
+}
+
+@media (max-height: 700px) {
+  .gm-personel-lock-overlay.is-pin .gm-personel-lock-head {
+    padding: 10px 14px 8px;
+  }
+  .gm-personel-lock-overlay.is-pin .gm-personel-lock-title {
+    font-size: 0.95rem;
+  }
+  .gm-personel-lock-overlay.is-pin .gm-personel-lock-sub {
+    font-size: 0.72rem;
+  }
+  .gm-personel-numpad-btn {
+    height: clamp(38px, 6.4vh, 46px);
+    font-size: 1.08rem;
+  }
+}

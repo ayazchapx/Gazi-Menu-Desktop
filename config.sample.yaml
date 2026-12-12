@@ -1,0 +1,89 @@
+# LAN hub — internetsiz Wi‑Fi (telefon/tablet PC IP ile baglanir, IP elle girilmez).
+# Setup acilinca internet varken lan_ip veritabanina yazilir. Port varsayilan 8787.
+# lanToken uygulama tarafinda otomatik uretilir (app-settings.json); bos birakilamaz.
+lan_hub:
+  enabled: true
+  port: 8787
+# preferred_ip: "192.168.1.50"
+
+# Ornek — config.yaml olarak kopyalayin (GM_PRINT_AGENT_CONFIG).
+# Log: quiet | normal | verbose (veya GM_PRINT_AGENT_LOG_LEVEL). GM_MUTFAK_VERBOSE=1 ise verbose sayilir.
+log_level: normal
+# text = okunabilir satirlar (varsayilan); json = eski NDJSON
+log_format: text
+log_metin_preview: 420
+log_html_preview: 320
+log_print_job_max: 8000
+log_poll_yok_interval_sec: 60
+
+# Kimlik (oncelik):
+# 1) panel_login → her acilista API anahtari (Ayarlar → Guvenlik)
+# 2) GM_PANEL_KULLANICI + GM_PANEL_SIFRE
+# 3) token (JWT veya API anahtari — geriye uyum)
+
+api_url: "https://ORNEK/panel/api/mutfak_ajan.php"
+
+panel_login:
+  kullanici_adi: "PANEL_KULLANICI"
+  sifre: "PANEL_SIFRE"
+
+# Eski yontem (panel_login yoksa):
+# token: "API_ANAHTARI_VEYA_JWT"
+
+# OKC / Pavo (opsiyonel — GM_OKC_* ortam degiskenleri override eder)
+okc:
+  enabled: false
+  api_url: "https://ORNEK/panel/api/okc_ajan.php"
+  token: "PANEL_OKC_AJAN_TOKEN"
+  poll_sec: 2
+  ws: true
+  wake: true
+  wake_sec: 8
+
+poll_sec: 1
+
+# WebSocket (panel-realtime /ws-panel); baglanamazsa asagidaki wake longpoll yedek
+ws: true
+ws_safety_poll_sec: 8
+
+# Faz B: longpoll yedek (varsayilan acik). Kapat: wake: false veya GM_MUTFAK_WAKE=0
+# wake_sec: 8-12 = daha hizli uyari (WS kopunca); 28 = daha az sunucu yuku
+wake: true
+wake_sec: 8
+wake_idle_metrik: false
+
+# G.1: Periyodik mutfak_ajan ?islem=metrik (saniye); stderr JSON event ops_metrik. 0 = kapali.
+metrik_interval_sec: 300
+
+# C.4: surec basinda (ana dongude degil) yerel yazicilari kesfet API'ye gonder.
+# Varsayilan: acik (ortamda GM_MUTFAK_KESFET_ON_START yoksa). Kapatmak: kesfet_on_start: false veya GM_MUTFAK_KESFET_ON_START=0
+# GM_MUTFAK_CIHAZ_KIMLIGI (UUID) veya asagidaki cihaz_kimligi gerekir.
+# Cihaz kimligi: bos birakilirsa agent config.yaml ile ayni dizinde .gm_print_agent_cihaz_kimligi olusturur (UUID).
+# Elle vermek icin: GM_MUTFAK_CIHAZ_KIMLIGI veya asagidaki satir.
+kesfet_on_start: true
+cihaz_kimligi: ""
+
+# pdf: sunucu Dompdf ile sablon HTML->PDF (onizleme ile ayni CSS); Windows'ta yazdir, sonra sil.
+# escpos: termal ESC/POS (pdf kapaliysa veya render basarisizsa yedek).
+render: pdf
+
+# auto: API yazici_ip doluysa TCP; degilse Windows RAW (win32_printer veya GM_MUTFAK_PRINTER)
+transport: auto
+tcp_fallback_win32: true
+tcp_timeout_sec: 12
+
+# ESC/POS satir genisligi (24-64). mutfak_ajan `son` yanitinda paper_chars varsa sunucu baskin (D.2).
+paper_chars: 42
+
+# PDF/RAW: Bos birakin — yazici paneldeki "Masa adisyon yazicisi" + kuyruk yazici_id ile gelir.
+# Yalnizca yerel override icin: win32_printer: "Yedek Yazici Adi"
+win32_printer: ""
+# Istege SumatraPDF.exe yolu (yoksa otomatik aranir)
+# GM_SUMATRA_PDF: "C:\\Program Files\\SumatraPDF\\SumatraPDF.exe"
+
+# Panel yanitinda IP bos ise yazici_id bazli sabit adres (opsiyonel)
+printer_overrides: {}
+# printer_overrides:
+#   "7":
+#     host: "192.168.1.50"
+#     port: 9100

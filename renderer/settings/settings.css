@@ -1,0 +1,21 @@
+@import url('../setup/setup.css');
+
+.checks { margin: 8px 0 16px; }
+.check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  cursor: pointer;
+}
+.check-row input { width: auto; margin-top: 3px; }
+button.secondary {
+  margin-top: 10px;
+  background: transparent;
+  border: 1px solid #475569;
+  color: #e2e8f0;
+}
+button.secondary:hover { background: #1e293b; border-color: #64748b; }
+.status { font-size: 0.85rem; color: #4ade80; margin-top: 12px; }

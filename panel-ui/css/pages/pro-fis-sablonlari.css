@@ -1,0 +1,355 @@
+/* Fiş şablonları — Pro chrome (ayarlar / yazıcılar ile aynı arka plan) */
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-fis-body,
+html[data-kiosk-theme="pro"] body.gm-pro-fis-body {
+  font-family: 'Poppins', 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  background-color: #0a1f3f !important;
+  background-image:
+    repeating-linear-gradient(-28deg, transparent 0, transparent 18px, rgba(255, 255, 255, 0.025) 18px, rgba(255, 255, 255, 0.025) 19px),
+    radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.055) 1px, transparent 0),
+    radial-gradient(ellipse 70% 55% at 12% 18%, rgba(56, 140, 230, 0.4) 0%, transparent 58%),
+    radial-gradient(ellipse 55% 45% at 88% 12%, rgba(25, 118, 210, 0.32) 0%, transparent 55%),
+    linear-gradient(152deg, var(--kd-accent, #1a5bb8) 0%, var(--kd-brand-blue, #13407f) 28%, #0c2a52 62%, #071428 100%) !important;
+  background-size: auto, 28px 28px, auto, auto, auto !important;
+  background-attachment: fixed !important;
+  color: #fff !important;
+  height: 100vh !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  user-select: none;
+}
+
+html[data-kiosk-theme="pro"] body.gm-pro-fis-body .kiosk-topbar,
+html[data-kiosk-theme="pro"] body.gm-pro-fis-body .kd-default-header {
+  display: none !important;
+}
+
+html[data-kiosk-theme="pro"] body.gm-pro-fis-body .main-content,
+html[data-kiosk-theme="pro"] body.gm-pro-fis-body #gm-app {
+  margin: 0 !important;
+  padding: 0 !important;
+  max-width: none !important;
+  width: 100% !important;
+  height: 100vh !important;
+  overflow: hidden !important;
+  background: transparent !important;
+}
+
+.gm-fis-root {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  max-height: 100vh;
+  overflow: hidden;
+  color: #fff;
+  box-sizing: border-box;
+}
+
+.gm-fis-root .gm-pro-ay-header {
+  flex-shrink: 0;
+}
+
+.gm-fis-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 4px 18px 10px;
+  flex-shrink: 0;
+}
+
+.gm-fis-tab {
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  color: #fff;
+}
+
+.gm-fis-tab:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.gm-fis-tab.is-active {
+  background: #fff;
+  border-color: #fff;
+  color: #0f172a;
+}
+
+/* Asıl kaydırılabilir alan — body overflow:hidden olduğu için burada scroll */
+.gm-fis-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto !important;
+  -webkit-overflow-scrolling: touch;
+  padding: 0 18px 28px;
+  box-sizing: border-box;
+}
+
+.gm-fis-body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+  box-sizing: border-box;
+  padding-bottom: 24px;
+}
+
+.gm-fis-panel {
+  flex: 1;
+  min-width: 300px;
+  background: #f4f6fc;
+  color: #1a202c;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+  padding: 16px 18px;
+}
+
+.gm-fis-panel h2 {
+  margin: 0 0 4px;
+  font-size: 17px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.gm-fis-sub {
+  font-size: 12px;
+  color: #64748b;
+  margin: 0 0 10px;
+  line-height: 1.45;
+}
+
+.gm-fis-hint {
+  font-size: 11px;
+  color: #475569;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+}
+
+.gm-fis-hint code {
+  font-size: 10px;
+  background: #e2e8f0;
+  padding: 1px 5px;
+  border-radius: 4px;
+  margin-right: 4px;
+}
+
+.gm-fis-addbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.gm-fis-add {
+  border: 1px dashed #94a3b8;
+  background: #fff;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #0f172a;
+}
+
+.gm-fis-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.gm-fis-block {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px;
+  cursor: grab;
+}
+
+.gm-fis-block.dragging {
+  opacity: 0.45;
+  border-style: dashed;
+}
+
+.gm-fis-block-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.gm-fis-block-title {
+  font-weight: 700;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #0f172a;
+}
+
+.gm-fis-badge {
+  font-size: 10px;
+  font-weight: 800;
+  color: #b91c1c;
+  background: #fee2e2;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.gm-fis-del {
+  border: none;
+  background: #fee2e2;
+  color: #b91c1c;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.gm-fis-ctrls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed #cbd5e1;
+  align-items: center;
+}
+
+.gm-fis-grp {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: #475569;
+  flex-wrap: wrap;
+}
+
+.gm-fis-chip {
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #0f172a;
+}
+
+.gm-fis-chip.active {
+  background: #0f172a;
+  color: #fff;
+  border-color: #0f172a;
+}
+
+.gm-fis-input,
+.gm-fis-num {
+  width: 100%;
+  margin-top: 8px;
+  box-sizing: border-box;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 13px;
+  color: #0f172a;
+  background: #fff;
+}
+
+.gm-fis-num {
+  width: 72px;
+  margin-top: 0;
+}
+
+.gm-fis-preview-wrap {
+  width: 340px;
+  max-width: 100%;
+  background: rgba(15, 23, 42, 0.92);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  position: sticky;
+  top: 0;
+  align-self: flex-start;
+}
+
+.gm-fis-preview-title {
+  color: #e2e8f0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 0 0 12px;
+  text-align: center;
+}
+
+.gm-fis-paper {
+  background: #fff;
+  width: 100%;
+  min-height: 420px;
+  padding: 14px 12px;
+  box-sizing: border-box;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 13px;
+  color: #000;
+  line-height: 1.45;
+  border-radius: 4px;
+}
+
+.gm-fis-paper [data-gm-fs] {
+  /* inline font-size !important ile gelir; tablo hücreleri miras alsın */
+}
+
+.gm-fis-paper table {
+  font-size: inherit;
+}
+
+.gm-fis-paper table th,
+.gm-fis-paper table td {
+  font-size: inherit;
+}
+
+.gm-fis-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 9px 14px;
+  font-weight: 800;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.gm-fis-btn--save {
+  background: #15803d;
+  color: #fff;
+}
+
+.gm-fis-btn--ghost {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.gm-fis-btn:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.gm-fis-status {
+  font-size: 11px;
+  color: #94a3b8;
+  margin-top: 10px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .gm-fis-preview-wrap {
+    position: static;
+    width: 100%;
+  }
+}

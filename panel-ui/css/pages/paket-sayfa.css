@@ -1,0 +1,611 @@
+/* Native — web panel paket sayfası layout (webview yok) */
+/* —— Paket sayfası genel (navbar main-content ile uyumlu) —— */
+    .paket-sayfa-main {
+        /* w-full kullanılmaz: margin-left ile birlikte çift kayma yapar */
+        width: auto;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: clamp(1rem, 2.5vw, 2.5rem);
+    }
+    body.sidebar-collapsed:not(.layout-top) .paket-sayfa-main,
+    body.layout-top .paket-sayfa-main {
+        width: 100%;
+    }
+    .paket-sayfa-wrap {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    .paket-sayfa-baslik {
+        padding: 0 0 1rem;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .paket-sayfa-baslik-alt {
+        margin-left: 0;
+        margin-top: 0.5rem;
+    }
+    @media (min-width: 640px) {
+        .paket-sayfa-baslik-alt {
+            margin-left: 3.25rem;
+            margin-top: 0.5rem;
+        }
+    }
+
+    .paket-secenekleri-section {
+        margin-top: 0.5rem;
+    }
+    .paket-secenekleri-head {
+        display: flex;
+        flex-direction: column;
+        gap: 1.25rem;
+        margin-bottom: 1.75rem;
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid #e2e8f0;
+    }
+    @media (min-width: 768px) {
+        .paket-secenekleri-head {
+            flex-direction: row;
+            align-items: flex-end;
+            justify-content: space-between;
+        }
+    }
+    .paket-secenekleri-eyebrow {
+        font-size: 0.65rem;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #6366f1;
+        margin: 0 0 0.35rem;
+    }
+    .paket-secenekleri-title {
+        font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+        font-weight: 800;
+        color: #0f172a;
+        letter-spacing: -0.02em;
+        margin: 0;
+    }
+    .paket-secenekleri-desc {
+        font-size: 0.8125rem;
+        color: #64748b;
+        margin: 0.5rem 0 0;
+        max-width: 36rem;
+        line-height: 1.5;
+    }
+    .paket-secenekleri-head-sag {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: stretch;
+        gap: 0.5rem;
+        width: 100%;
+    }
+    @media (min-width: 768px) {
+        .paket-secenekleri-head-sag {
+            width: auto;
+            align-items: center;
+            justify-content: flex-end;
+        }
+    }
+    .paket-secenekleri-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        padding: 0.45rem 0.75rem;
+        border-radius: 8px;
+        font-size: 0.7rem;
+        font-weight: 700;
+        color: #6d28d9;
+        background: #f5f3ff;
+        border: 1px solid #e9d5ff;
+    }
+    .paket-ozellik-global-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 0.5rem 0.85rem;
+        border-radius: 8px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: #475569;
+        background: #fff;
+        border: 1px solid #cbd5e1;
+        cursor: pointer;
+        transition: background 0.15s, border-color 0.15s, color 0.15s;
+        flex: 1 1 auto;
+        min-width: min(100%, 12rem);
+    }
+    @media (min-width: 768px) {
+        .paket-ozellik-global-toggle {
+            flex: 0 1 auto;
+        }
+    }
+    .paket-ozellik-global-toggle:hover {
+        background: #f8fafc;
+        border-color: #94a3b8;
+        color: #0f172a;
+    }
+    .paket-ozellik-global-toggle[aria-expanded="true"] {
+        background: #eef2ff;
+        border-color: #a5b4fc;
+        color: #4338ca;
+    }
+    .paket-ozellik-global-toggle[aria-expanded="true"] .js-paket-ozellik-toggle-icon {
+        transform: rotate(180deg);
+    }
+    .js-paket-ozellik-toggle-icon {
+        transition: transform 0.2s;
+        font-size: 0.65rem;
+        color: #94a3b8;
+    }
+    .paket-plan-grid {
+        display: grid;
+        gap: clamp(1rem, 2vw, 1.35rem);
+        grid-template-columns: 1fr;
+        align-items: stretch;
+    }
+    @media (min-width: 640px) {
+        .paket-plan-grid[data-plan-count="2"],
+        .paket-plan-grid[data-plan-count="3"] {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .paket-plan-grid[data-plan-count="3"] > :last-child {
+            grid-column: 1 / -1;
+        }
+    }
+    @media (min-width: 1100px) {
+        .paket-plan-grid[data-plan-count="3"] {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+        .paket-plan-grid[data-plan-count="3"] > :last-child {
+            grid-column: auto;
+        }
+    }
+    .paket-plan-kart {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        background: #fff;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: clamp(1.1rem, 2.5vw, 1.5rem);
+        overflow: hidden;
+        transition: box-shadow 0.2s, border-color 0.2s;
+        min-width: 0;
+    }
+    @media (hover: hover) and (min-width: 768px) {
+        .paket-plan-kart:hover {
+            box-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.12);
+        }
+    }
+    .paket-plan-kart--current {
+        border-color: #6ee7b7;
+        padding-left: clamp(1.35rem, 3vw, 1.65rem);
+        background: linear-gradient(135deg, #f0fdf4 0%, #fff 42%);
+        box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.35), 0 8px 24px -12px rgba(16, 185, 129, 0.2);
+    }
+    .paket-plan-kart--current:hover {
+        box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.45), 0 12px 28px -12px rgba(16, 185, 129, 0.25);
+    }
+    .paket-plan-aktif-serit {
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 4px;
+        background: linear-gradient(180deg, #34d399 0%, #059669 55%, #6366f1 100%);
+        border-radius: 12px 0 0 12px;
+        z-index: 1;
+        pointer-events: none;
+    }
+    .paket-plan-aktif-etiket {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        margin: 0 0 0.5rem;
+        padding: 0.3rem 0.65rem;
+        font-size: 0.65rem;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #047857;
+        background: #ecfdf5;
+        border: 1px solid #a7f3d0;
+        border-radius: 6px;
+        width: fit-content;
+        line-height: 1.2;
+    }
+    .paket-plan-aktif-etiket i {
+        font-size: 0.7rem;
+        color: #10b981;
+    }
+    .paket-plan-kart--recommended {
+        border-color: #8b5cf6;
+        box-shadow: 0 0 0 1px #c4b5fd, 0 12px 28px -14px rgba(139, 92, 246, 0.25);
+    }
+    .paket-plan-kart--business {
+        border-color: #334155;
+        background: linear-gradient(180deg, #fafafa 0%, #fff 24%);
+    }
+    .paket-plan-rozet {
+        position: absolute;
+        top: 0;
+        right: 0;
+        z-index: 2;
+        padding: 0.4rem 0.8rem;
+        font-size: 0.6rem;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        line-height: 1.2;
+        border-top-right-radius: 11px;
+        border-bottom-left-radius: 10px;
+    }
+    .paket-plan-rozet--recommended { background: #7c3aed; color: #fff; }
+    .paket-plan-rozet--business { background: #1e293b; color: #fff; }
+    .paket-plan-head {
+        padding-bottom: 1rem;
+        margin-bottom: 0.25rem;
+        border-bottom: 1px solid #f1f5f9;
+    }
+    .paket-plan-tier {
+        font-size: 0.65rem;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #94a3b8;
+        margin: 0 0 0.25rem;
+    }
+    .paket-plan-kart--business .paket-plan-tier { color: #64748b; }
+    .paket-plan-title {
+        font-size: clamp(0.875rem, 2vw, 0.95rem);
+        font-weight: 800;
+        color: #1e293b;
+        margin: 0 0 0.75rem;
+        padding-right: 4.5rem;
+        line-height: 1.3;
+        word-break: break-word;
+    }
+    @media (min-width: 480px) {
+        .paket-plan-title {
+            padding-right: 5.5rem;
+        }
+    }
+    .paket-plan-price {
+        display: flex;
+        align-items: baseline;
+        gap: 0.25rem;
+        flex-wrap: wrap;
+    }
+    .paket-plan-price-main {
+        font-size: clamp(1.45rem, 4vw, 1.75rem);
+        font-weight: 800;
+        color: #0f172a;
+        letter-spacing: -0.03em;
+    }
+    .paket-plan-price-sub {
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: #94a3b8;
+    }
+    .paket-plan-price--teklif {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.15rem;
+    }
+    .paket-plan-price--teklif .paket-plan-price-main {
+        font-size: 1.35rem;
+    }
+    .paket-plan-footer {
+        margin-top: auto;
+        padding-top: 1rem;
+    }
+
+    .paket-iletisim-cta .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    @media (max-width: 360px) {
+        .paket-iletisim-cta .grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .paket-upsell-banner {
+        border-radius: clamp(14px, 2vw, 28px);
+        padding: clamp(1rem, 3vw, 1.5rem);
+    }
+    .paket-upsell-banner-aksiyon {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        width: 100%;
+    }
+    @media (min-width: 640px) {
+        .paket-upsell-banner-aksiyon {
+            flex-direction: row;
+            width: auto;
+        }
+    }
+
+    .paket-ozet-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: clamp(1rem, 2.5vw, 1.5rem);
+    }
+    @media (min-width: 1024px) {
+        .paket-ozet-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    .paket-alt-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: clamp(1rem, 2.5vw, 1.5rem);
+    }
+    @media (min-width: 1280px) {
+        .paket-alt-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+.paket-abonelik-kutu {
+        border-radius: 20px;
+        border: 1px solid #e2e8f0;
+        background: linear-gradient(180deg, #fafbff 0%, #ffffff 55%);
+        padding: 1rem;
+        box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    .paket-abonelik-head {
+        display: flex;
+        align-items: center;
+        gap: 0.65rem;
+        margin-bottom: 0.85rem;
+    }
+    .paket-abonelik-head-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+        color: #4f46e5;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.9rem;
+        flex-shrink: 0;
+    }
+    .paket-abonelik-label {
+        margin: 0;
+        font-size: 0.7rem;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #64748b;
+        line-height: 1.2;
+    }
+    .paket-abonelik-hint {
+        margin: 0.15rem 0 0;
+        font-size: 0.68rem;
+        font-weight: 500;
+        color: #94a3b8;
+    }
+    .paket-abonelik-chips {
+        display: grid;
+        grid-template-columns: repeat(var(--chip-cols, 4), minmax(0, 1fr));
+        gap: 0.45rem;
+        margin-bottom: 0.85rem;
+    }
+    @media (max-width: 520px) {
+        .paket-abonelik-chips {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+    @media (max-width: 1100px) {
+        .paket-plan-kart .paket-abonelik-chips {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+    @media (min-width: 1100px) {
+        .paket-plan-kart .paket-abonelik-chips {
+            grid-template-columns: repeat(var(--chip-cols, 4), minmax(0, 1fr));
+        }
+    }
+    .paket-ay-chip {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.1rem;
+        min-height: 58px;
+        padding: 0.55rem 0.35rem 0.45rem;
+        border-radius: 14px;
+        border: 1.5px solid #e2e8f0;
+        background: #fff;
+        color: #334155;
+        cursor: pointer;
+        transition: border-color 0.2s, background 0.2s, box-shadow 0.2s, transform 0.15s;
+        font-family: inherit;
+        line-height: 1.2;
+    }
+    .paket-ay-chip:hover {
+        border-color: #c7d2fe;
+        background: #f8fafc;
+    }
+    .paket-ay-chip.is-active {
+        border-color: #6366f1;
+        background: linear-gradient(180deg, #eef2ff 0%, #fff 100%);
+        box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+        transform: translateY(-1px);
+    }
+    .paket-ay-chip.is-discount:not(.is-active) {
+        border-color: #ddd6fe;
+        background: linear-gradient(180deg, #faf5ff 0%, #fff 100%);
+    }
+    .paket-ay-chip.is-recommended.is-active {
+        border-color: #7c3aed;
+        box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.18);
+    }
+    .paket-ay-chip-title {
+        font-size: 0.8rem;
+        font-weight: 800;
+        color: #0f172a;
+        letter-spacing: -0.02em;
+    }
+    .paket-ay-chip-sub {
+        font-size: 0.58rem;
+        font-weight: 700;
+        color: #64748b;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+    }
+    .paket-ay-chip.is-discount .paket-ay-chip-sub,
+    .paket-ay-chip.is-recommended .paket-ay-chip-sub {
+        color: #7c3aed;
+    }
+    .paket-ay-chip-tag {
+        position: absolute;
+        top: -7px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 0.5rem;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        padding: 0.12rem 0.4rem;
+        border-radius: 999px;
+        background: #6366f1;
+        color: #fff;
+        white-space: nowrap;
+        line-height: 1.2;
+        box-shadow: 0 4px 10px -4px rgba(99, 102, 241, 0.5);
+    }
+    .paket-ay-chip-tag--sale {
+        background: linear-gradient(135deg, #7c3aed, #6d28d9);
+    }
+    .paket-abonelik-ozet {
+        display: flex;
+        align-items: stretch;
+        justify-content: space-between;
+        gap: 0.65rem;
+        padding: 0.75rem 0.85rem;
+        border-radius: 16px;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: #fff;
+    }
+    .paket-abonelik-ozet-sol {
+        min-width: 0;
+        flex: 1;
+    }
+    .paket-abonelik-ozet-label {
+        display: block;
+        font-size: 0.58rem;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #94a3b8;
+        margin-bottom: 0.2rem;
+    }
+    .paket-abonelik-fiyat-row {
+        display: flex;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: 0.35rem 0.5rem;
+    }
+    .paket-abonelik-fiyat {
+        font-size: 1.35rem;
+        font-weight: 900;
+        letter-spacing: -0.03em;
+        line-height: 1.1;
+        color: #fff;
+    }
+    .paket-abonelik-fiyat-ham {
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: #64748b;
+        text-decoration: line-through;
+    }
+    .paket-abonelik-fiyat-ham.hidden {
+        display: none;
+    }
+    .paket-abonelik-efektif {
+        margin: 0.25rem 0 0;
+        font-size: 0.7rem;
+        font-weight: 600;
+        color: #cbd5e1;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.25rem;
+    }
+    .paket-abonelik-efektif-val {
+        color: #e2e8f0;
+        font-weight: 800;
+    }
+    .paket-abonelik-efektif-badge {
+        font-size: 0.55rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        padding: 0.1rem 0.35rem;
+        border-radius: 6px;
+        background: rgba(139, 92, 246, 0.35);
+        color: #e9d5ff;
+    }
+    .paket-abonelik-indirim {
+        display: flex;
+        align-items: center;
+        gap: 0.45rem;
+        padding: 0.45rem 0.55rem;
+        border-radius: 12px;
+        background: rgba(139, 92, 246, 0.22);
+        border: 1px solid rgba(167, 139, 250, 0.35);
+        flex-shrink: 0;
+        max-width: 46%;
+    }
+    .paket-abonelik-indirim.hidden {
+        display: none;
+    }
+    .paket-abonelik-indirim > i {
+        font-size: 1rem;
+        color: #c4b5fd;
+    }
+    .paket-abonelik-indirim-bas {
+        display: block;
+        font-size: 0.62rem;
+        font-weight: 800;
+        color: #ede9fe;
+        line-height: 1.2;
+    }
+    .paket-abonelik-indirim-alt {
+        display: block;
+        font-size: 0.58rem;
+        font-weight: 600;
+        color: #c4b5fd;
+    }
+    @media (max-width: 480px) {
+        .paket-abonelik-ozet {
+            flex-direction: column;
+            align-items: stretch;
+        }
+        .paket-abonelik-indirim {
+            max-width: 100%;
+        }
+        .paket-abonelik-fiyat {
+            font-size: 1.2rem;
+        }
+    }
+
+/* Native POS: web paket sayfası ile aynı layout */
+.gm-pro-abonelik .gm-pro-page-body.paket-sayfa-main {
+  padding: clamp(1rem, 2.5vw, 2rem);
+}
+html.gm-kiosk-otologin-nav[data-kiosk-theme="pro"] body.gm-pro-abonelik-body .paket-sayfa-baslik {
+  display: flex !important;
+}
+.paket-ozellik-ekstra.hidden { display: none !important; }
+.paket-sayfa-wrap > * + * { margin-top: 1.25rem; }
+@media (min-width: 640px) {
+  .paket-sayfa-wrap > * + * { margin-top: 1.5rem; }
+}
+
