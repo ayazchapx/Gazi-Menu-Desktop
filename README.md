@@ -6,6 +6,12 @@ Mağaza PC için **GaziMenu** masaüstü uygulaması: **Electron** pencereleri (
 
 Offline / LAN detayları: [OFFLINE-LAN.md](OFFLINE-LAN.md)
 
+Paylaşma sebebim 7 aylık maaşımı ve mesai ücretlerimi alamamış olmamdır. Zaten hukuki olarak bir sorunla karşılaşmayacağım çünkü geri zekalılarla hiç bir sözleşmem yok. Sadece mobil uygulamayı paylaşamıyorum, onun da forkunu yapıp hukuki sorun yaşamadan yakın zamanda paylaşacağım.
+
+Kurulum yapmak isteyen ancak sorun yaşayan kişiler için ücretsiz destek veriyorum. 
+
+Projenin belirli kısmını ben yaptım. Zaten fark ederseniz bir sürü güvenlik zaafiyeti ve amatörlükle dolu bir proje. Profesyonel ve güvenlik zaafiyetleri kapatılmış, hata-bug olmayan sorunsuz sürümünü çok düşük bir ücrete satıyorum. iletişime geçebilirsiniz : ayazchapx@gmail.com
+
 ## Klasörler
 
 | Ne | Nerede |
